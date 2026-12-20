@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!--                 Extension Pack                  -->
+    <!--              Vision 1 Black Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1B.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 Black)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1B_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 Black)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1B_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 Black)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1B_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 Black)</visible>
+    </control>
+   <!--           End Vision 1 Black Clock           -->
+
+    <!--              Vision 1 White Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1W.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 White)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1W_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 White)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1W_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 White)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision1W_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 1 White)</visible>
+    </control>
+   <!--           End Vision 1 White Clock           -->
+
+    <!--              Vision 2 Black Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 Black)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandMinute.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 Black)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandHour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 Black)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandSecond.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 Black)</visible>
+    </control>
+    <control>
+      <description>Clock BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1_center_dot.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 Black)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+   <!--           End Vision 2 Black Clock           -->
+
+    <!--              Vision 2 White Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 White)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandMinute.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 White)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandHour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 White)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandSecond.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 White)</visible>
+    </control>
+    <control>
+      <description>Clock BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1_center_dot.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 2 White)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+   <!--           End Vision 2 White Clock           -->
+
+    <!--              Vision 3 Black Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3B.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 Black)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3B_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 Black)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3B_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 Black)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3B_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 Black)</visible>
+    </control>
+   <!--           End Vision 3 Black Clock           -->
+
+    <!--              Vision 3 White Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3W.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 White)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3W_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 White)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3W_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 White)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Vision3W_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 3 White)</visible>
+    </control>
+   <!--           End Vision 3 White Clock           -->
+
+    <!--              Vision 4 Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 4)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandMinute.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 4)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandHour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 4)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandSecond.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 4)</visible>
+    </control>
+    <control>
+      <description>Clock BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1_center_dot.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 4)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+   <!--           End Vision 4 Clock           -->
+
+    <!--              Vision 5 Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 5)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandMinute.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 5)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandHour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 5)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1HandSecond.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Vision 5)</visible>
+    </control>
+    <control>
+      <description>Clock BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\clock1_center_dot.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Vision 5)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+   <!--           End Vision 5 Clock           -->
+
+    <!--              Boss 1 Clock             -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Boss.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Boss 1)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Boss_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Boss 1)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Boss_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Boss 1)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Boss_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Boss 1)</visible>
+    </control>
+   <!--           End Boss 1 Clock           -->
+
+    <!--             Calibre 1 Clock               -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Calibre1.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Calibre 1)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Calibre1_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Calibre 1)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Calibre1_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Calibre 1)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Calibre1_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+      <visible>string.equals(#skin.topleft.clock,Calibre 1)</visible>
+    </control>
+    <control>
+      <description>Clock BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>7</posY>
+      <width>135</width>
+      <height>135</height>
+      <texture>AnaClocks\Calibre1_dot.png</texture>
+      <visible>string.equals(#skin.topleft.clock,Calibre 1)</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="800">WindowClose</animation>
+    </control>
+    <!--          End Calibre 1 Clock            -->
+
+  </controls>
+</window>

@@ -1,0 +1,2647 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<window>
+<!-- OverlayLabel = "HTPC Info Dashboard" -->
+	<controls>
+
+    <!--             HTPC Info Dashboard Visibility Code            -->
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item1</description>
+      <type>label</type>
+      <id>310001</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item1.Overlay,HTPCInfo)+[Control.isvisible(1000)|Control.isvisible(10000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item2</description>
+      <type>label</type>
+      <id>310002</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item2.Overlay,HTPCInfo)+[Control.isvisible(1001)|Control.isvisible(20000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item3</description>
+      <type>label</type>
+      <id>310003</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item3.Overlay,HTPCInfo)+[Control.isvisible(1002)|Control.isvisible(30000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item4</description>
+      <type>label</type>
+      <id>310004</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item4.Overlay,HTPCInfo)+[Control.isvisible(1003)|Control.isvisible(40000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard on item5</description>
+      <type>label</type>
+      <id>310005</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item5.Overlay,HTPCInfo)+[Control.isvisible(1004)|Control.isvisible(50000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item6</description>
+      <type>label</type>
+      <id>310006</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item6.Overlay,HTPCInfo)+[Control.isvisible(1005)|Control.isvisible(60000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item7</description>
+      <type>label</type>
+      <id>210007</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item7.Overlay,HTPCInfo)+[Control.isvisible(1006)|Control.isvisible(70000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item8</description>
+      <type>label</type>
+      <id>310008</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item8.Overlay,HTPCInfo)+[Control.isvisible(1007)|Control.isvisible(80000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item9</description>
+      <type>label</type>
+      <id>310009</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item9.Overlay,HTPCInfo)+[Control.isvisible(1008)|Control.isvisible(90000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility on item10</description>
+      <type>label</type>
+      <id>310010</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(HTPC Info)+string.equals(#skin.CustomMenu.Items.Item10.Overlay,HTPCInfo)+[Control.isvisible(1009)|Control.isvisible(100000)]</visible>
+    </control>
+    <control>
+      <description>dummy for HTPC Info dashboard visibility</description>
+      <type>label</type>
+      <id>310000</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>control.isvisible(310001)|control.isvisible(310002)|control.isvisible(310003)|control.isvisible(310004)|control.isvisible(310005)|control.isvisible(310006)|control.isvisible(310007)|control.isvisible(310008)|control.isvisible(310009)|control.isvisible(310010)</visible>
+    </control>
+
+    <!-- *** Processor Gauge *** -->
+    <control>
+      <description>background for CPU dashboard</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>285</posX>
+      <posY>185</posY>
+      <width>515</width>
+      <height>245</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Processor Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>305</posX>
+      <posY>245</posY>
+      <width>166</width>
+      <height>153</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.ProcessorGauge</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>195</posY>
+      <width>505</width>
+      <height>15</height>
+      <label>#HTPCInfo.TranslationProcessor</label>
+      <font>font11tc</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>290</posX>
+      <posY>230</posY>
+      <width>510</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>CPU Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>HTPC_Info_CPU.png</texture>
+      <posX>300</posX>
+      <posY>185</posY>
+      <width>70</width>
+      <height>70</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>242</posY>
+      <width>310</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorUsage</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>262</posY>
+      <width>310</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCurrentClock / #HTPCInfo.ProcessorMaximumClock / #HTPCInfo.ProcessorUsage%</label>
+      <font>font9</font>
+      <align>left</align>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>287</posY>
+      <width>310</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorCore</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>307</posY>
+      <width>310</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer (#HTPCInfo.SensorTemperatureCPU/#HTPCInfo.SensorVoltageVcore/#HTPCInfo.SensorFan2)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!string.equals(#HTPCInfo.SensorTemperatureCPU,#HTPCInfo.SensorTemperatureCPU)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>307</posY>
+      <width>310</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>332</posY>
+      <width>310</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorType</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>textbox</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>352</posY>
+      <width>310</width>
+      <height>55</height>
+      <label>#HTPCInfo.ProcessorName</label>
+      <font>font9</font>
+      <lineSpacing>0.6</lineSpacing>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Memory Gauge *** -->
+    <control>
+      <description>background for Memory dashboard</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>185</posY>
+      <width>520</width>
+      <height>245</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Memory Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>820</posX>
+      <posY>245</posY>
+      <width>166</width>
+      <height>153</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.MemoryGauge</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>890</posX>
+      <posY>195</posY>
+      <width>330</width>
+      <height>30</height>
+      <label>#HTPCInfo.TranslationMemory</label>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>805</posX>
+      <posY>230</posY>
+      <width>510</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>RAM Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>HTPC_Info_RAM.png</texture>
+      <posX>815</posX>
+      <posY>185</posY>
+      <width>60</width>
+      <height>60</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1000</posX>
+      <posY>252</posY>
+      <label>#HTPCInfo.TranslationMemoryUsage</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <width>292</width>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1000</posX>
+      <posY>272</posY>
+      <width>320</width>
+      <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryUsed/#HTPCInfo.MemoryPhysical)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1000</posX>
+      <posY>297</posY>
+      <label>#HTPCInfo.TranslationMemoryPagefileUsage</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <width>292</width>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1000</posX>
+      <posY>317</posY>
+      <label>#HTPCInfo.PagefileUsed%</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Available Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1000</posX>
+      <posY>342</posY>
+      <label>#(L(158))</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <width>292</width>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Available</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1000</posX>
+      <posY>362</posY>
+      <label>#HTPCInfo.MemoryAvailable (#HTPCInfo.MemoryPercentAvailable%)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 1 *** -->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>285</posX>
+      <posY>415</posY>
+      <width>515</width>
+      <height>155</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>HDD Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>htpcinfo_device.png</texture>
+      <posX>300</posX>
+      <posY>430</posY>
+      <width>80</width>
+      <height>80</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>385</posX>
+      <posY>425</posY>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive1Name</label>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>382</posX>
+      <posY>456</posY>
+      <width>395</width>
+      <height>30</height>
+      <texture>osdprogressback.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>371</posX>
+      <posY>463</posY>
+      <width>405</width>
+      <height>16</height>
+      <innerheight>16</innerheight>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive1PercentUsedSpace</label>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>385</posX>
+      <posY>480</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive1PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>385</posX>
+      <posY>505</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive1Model (#HTPCInfo.Drive1InterfaceType)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 1 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>385</posX>
+			<posY>530</posY>
+      <width>410</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive1SMARTHealthStatus (#HTPCInfo.Drive1SMARTHealthPercent)</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>347</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Normal)]+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>347</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,d'alerte)]+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>347</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,échec)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>347</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critique)]+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 2 *** -->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>415</posY>
+      <width>520</width>
+      <height>155</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>HDD Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>htpcinfo_device.png</texture>
+      <posX>815</posX>
+      <posY>430</posY>
+      <width>80</width>
+      <height>80</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>900</posX>
+      <posY>425</posY>
+      <width>410</width>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive2Name</label>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>897</posX>
+      <posY>456</posY>
+      <width>395</width>
+      <height>30</height>
+      <texture>osdprogressback.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>886</posX>
+      <posY>463</posY>
+      <width>405</width>
+      <height>16</height>
+      <innerheight>16</innerheight>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive2PercentUsedSpace</label>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>900</posX>
+      <posY>480</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive2PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>900</posX>
+      <posY>505</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive2Model (#HTPCInfo.Drive2InterfaceType)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 2 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>900</posX>
+			<posY>530</posY>
+      <width>410</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive2SMARTHealthStatus (#HTPCInfo.Drive2SMARTHealthPercent)</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>862</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Normal)]+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>862</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,d'alerte)]+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>862</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,échec)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>862</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critique)]+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Graphic Card Infos *** -->
+    <control>
+      <description>background for Generic dashboard</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1318</posX>
+      <posY>189</posY>
+      <width>315</width>
+      <height>375</height>
+      <texture>dialogprogressbg3.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>VideoCard Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1292</posX>
+      <posY>168</posY>
+      <width>70</width>
+      <height>70</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_videocard.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Name</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1345</posX>
+      <posY>195</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#HTPCInfo.TranslationDisplayDevice</label>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>1325</posX>
+      <posY>230</posY>
+      <width>305</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1345</posX>
+      <posY>235</posY>
+      <width>280</width>
+      <height>25</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1Description</label>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1345</posX>
+      <posY>255</posY>
+      <width>280</width>
+      <height>25</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1MemoryPhysical</label>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1345</posX>
+      <posY>280</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#HTPCInfo.TranslationDriverVersion:</label>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1345</posX>
+      <posY>300</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1DriverVersion</label>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1345</posX>
+      <posY>325</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#(L(169))</label>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1345</posX>
+      <posY>345</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1Resolution (#HTPCInfo.DisplayDevice1MinimumRefreshRate / #HTPCInfo.DisplayDevice1MaximumRefreshRate)</label>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>1355</posX>
+      <posY>380</posY>
+      <width>270</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+		<!-- *** Label Alert Status Info *** -->
+    <control>
+      <description>System Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1330</posX>
+      <posY>372</posY>
+      <width>80</width>
+      <height>80</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_system.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>Uptime Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1415</posX>
+			<posY>390</posY>
+			<label>#HTPCInfo.TranslationUpTime:</label>
+			<align>left</align>
+			<font>font9</font>
+			<textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>Uptime Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1415</posX>
+			<posY>410</posY>
+			<width>210</width>
+			<label>#HTPCInfo.Uptime</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>Alert Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1340</posX>
+			<posY>445</posY>
+			<label>#HTPCInfo.TranslationAlert:</label>
+			<align>left</align>
+			<font>font9</font>
+			<textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>System Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1365</posX>
+			<posY>470</posY>
+			<width>260</width>
+			<label>#HTPCInfo.TranslationSystem - #HTPCInfo.AlertSystemSensorStatus</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,normal)|string.equals(#HTPCInfo.AlertSystemSensorStatus,normale)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Normal)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,warning)|string.equals(#HTPCInfo.AlertSystemSensorStatus,avviso)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Warnung)|string.equals(#HTPCInfo.AlertSystemSensorStatus,waarschuwing)|string.equals(#HTPCInfo.AlertSystemSensorStatus,d'alerte)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,failure)|string.equals(#HTPCInfo.AlertSystemSensorStatus,fallimento)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Fehler)|string.equals(#HTPCInfo.AlertSystemSensorStatus,falen)]|string.equals(#HTPCInfo.AlertSystemSensorStatus,échec)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,critical)|string.equals(#HTPCInfo.AlertSystemSensorStatus,critico)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Kritisch)|string.equals(#HTPCInfo.AlertSystemSensorStatus,kritische)|string.equals(#HTPCInfo.AlertSystemSensorStatus,critique)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>Graphic Card Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1365</posX>
+			<posY>500</posY>
+			<width>260</width>
+			<label>#HTPCInfo.TranslationDisplayDevice - #HTPCInfo.AlertGraphicCardSensorStatus</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,normal)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,normale)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Normal)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,warning)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,avviso)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Warnung)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,waarschuwing)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,d'alerte)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,failure)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,fallimento)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Fehler)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,falen)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,échec)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critical)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critico)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Kritisch)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,kritische)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critique)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>Disk Capacity Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1365</posX>
+			<posY>530</posY>
+			<width>260</width>
+			<label>#HTPCInfo.TranslationDrive #HTPCInfo.TranslationDriveCapacity - #HTPCInfo.AlertDiskCapacityStatus</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+!player.hasmedia+!string.equals(#HTPCInfo.AlertDiskCapacityStatus,)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>Disk Capacity Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1365</posX>
+			<posY>530</posY>
+			<width>260</width>
+			<label>#(L(736))</label>
+			<font>font9</font>
+			<textcolor>ffFFA280</textcolor>
+      <visible>control.isvisible(310000)+!player.hasmedia+string.equals(#HTPCInfo.AlertDiskCapacityStatus,)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,normal)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,normale)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Normal)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,warning)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,avviso)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Warnung)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,waarschuwing)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,d'alerte)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,failure)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,fallimento)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Fehler)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,falen)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,échec)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1335</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+!player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,critical)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,critico)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Kritisch)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,kritische)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,critique)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** VIEWS WHEN MEDIA PLAYING *** -->
+    <!-- *** Processor Gauge *** -->
+    <control>
+      <description>background for CPU dashboard</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>455</posX>
+      <posY>185</posY>
+      <width>515</width>
+      <height>245</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Processor Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>475</posX>
+      <posY>245</posY>
+      <width>166</width>
+      <height>153</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.ProcessorGauge</texture>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>545</posX>
+      <posY>195</posY>
+      <width>505</width>
+      <height>15</height>
+      <label>#HTPCInfo.TranslationProcessor</label>
+      <font>font11tc</font>
+      <align>left</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>460</posX>
+      <posY>230</posY>
+      <width>510</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>CPU Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>HTPC_Info_CPU.png</texture>
+      <posX>470</posX>
+      <posY>180</posY>
+      <width>70</width>
+      <height>70</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>655</posX>
+      <posY>242</posY>
+      <width>310</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorUsage</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>655</posX>
+      <posY>262</posY>
+      <width>310</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCurrentClock / #HTPCInfo.ProcessorMaximumClock / #HTPCInfo.ProcessorUsage%</label>
+      <font>font9</font>
+      <align>left</align>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>655</posX>
+      <posY>287</posY>
+      <width>310</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorCore</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>655</posX>
+      <posY>307</posY>
+      <width>310</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer (#HTPCInfo.SensorTemperatureCPU/#HTPCInfo.SensorVoltageVcore/#HTPCInfo.SensorFan2)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+!string.equals(#HTPCInfo.SensorTemperatureCPU,#HTPCInfo.SensorTemperatureCPU)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>655</posX>
+      <posY>307</posY>
+      <width>310</width>
+      <height>30</height>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Usage Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>655</posX>
+      <posY>332</posY>
+      <width>310</width>
+      <height>28</height>
+      <label>#HTPCInfo.TranslationProcessorType</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <align>left</align>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>textbox</type>
+      <id>1</id>
+      <posX>655</posX>
+      <posY>352</posY>
+      <width>310</width>
+      <height>55</height>
+      <label>#HTPCInfo.ProcessorName</label>
+      <font>font9</font>
+      <lineSpacing>0.6</lineSpacing>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Memory Gauge *** -->
+    <control>
+      <description>background for Memory dashboard</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>970</posX>
+      <posY>185</posY>
+      <width>520</width>
+      <height>245</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Memory Gauge</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>990</posX>
+      <posY>245</posY>
+      <width>166</width>
+      <height>153</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#HTPCInfo.MemoryGauge</texture>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1060</posX>
+      <posY>195</posY>
+      <width>330</width>
+      <height>30</height>
+      <label>#HTPCInfo.TranslationMemory</label>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>975</posX>
+      <posY>230</posY>
+      <width>510</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>RAM Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>HTPC_Info_RAM.png</texture>
+      <posX>985</posX>
+      <posY>185</posY>
+      <width>60</width>
+      <height>60</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1170</posX>
+      <posY>252</posY>
+      <label>#HTPCInfo.TranslationMemoryUsage</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <width>292</width>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1170</posX>
+      <posY>272</posY>
+      <width>310</width>
+      <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryUsed/#HTPCInfo.MemoryPhysical)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1170</posX>
+      <posY>297</posY>
+      <label>#HTPCInfo.TranslationMemoryPagefileUsage</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <width>292</width>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1170</posX>
+      <posY>317</posY>
+      <label>#HTPCInfo.PagefileUsed%</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Available Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1170</posX>
+      <posY>342</posY>
+      <label>#(L(158))</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <width>292</width>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Memory Available</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1170</posX>
+      <posY>362</posY>
+      <label>#HTPCInfo.MemoryAvailable (#HTPCInfo.MemoryPercentAvailable%)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 1 *** -->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>455</posX>
+      <posY>415</posY>
+      <width>515</width>
+      <height>155</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>HDD Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>htpcinfo_device.png</texture>
+      <posX>465</posX>
+      <posY>425</posY>
+      <width>90</width>
+      <height>90</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>555</posX>
+      <posY>425</posY>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive1Name</label>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>552</posX>
+      <posY>456</posY>
+      <width>395</width>
+      <height>30</height>
+      <texture>osdprogressback.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>541</posX>
+      <posY>463</posY>
+      <width>405</width>
+      <height>16</height>
+      <innerheight>16</innerheight>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive1PercentUsedSpace</label>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>555</posX>
+      <posY>480</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive1PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 1 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>555</posX>
+      <posY>505</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive1Model (#HTPCInfo.Drive1InterfaceType)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 1 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>555</posX>
+			<posY>530</posY>
+      <width>410</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive1SMARTHealthStatus (#HTPCInfo.Drive1SMARTHealthPercent)</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Normal)]+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,d'alerte)]+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,échec)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive1SMARTHealthStatus,critique)]+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Drive 2 *** -->
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>970</posX>
+      <posY>415</posY>
+      <width>520</width>
+      <height>155</height>
+      <texture>dialogprogressbg2.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>HDD Icon</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>htpcinfo_device.png</texture>
+      <posX>980</posX>
+      <posY>425</posY>
+      <width>90</width>
+      <height>90</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Name Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1070</posX>
+      <posY>425</posY>
+      <width>410</width>
+      <label>#HTPCInfo.TranslationDrive #HTPCInfo.Drive2Name</label>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1067</posX>
+      <posY>456</posY>
+      <width>395</width>
+      <height>30</height>
+      <texture>osdprogressback.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>1056</posX>
+      <posY>463</posY>
+      <width>405</width>
+      <height>16</height>
+      <innerheight>16</innerheight>
+      <texturebg>-</texturebg>
+      <righttexture>-</righttexture>
+      <label>#HTPCInfo.Drive2PercentUsedSpace</label>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1070</posX>
+      <posY>480</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive2PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Drive 2 Model</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1070</posX>
+      <posY>505</posY>
+      <width>410</width>
+      <height>27</height>
+      <label>#HTPCInfo.Drive2Model (#HTPCInfo.Drive2InterfaceType)</label>
+      <font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>SMART Status Disk 2 Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1070</posX>
+			<posY>530</posY>
+      <width>410</width>
+      <height>27</height>
+			<label>#HTPCInfo.TranslationSMART #HTPCInfo.Drive2SMARTHealthStatus (#HTPCInfo.Drive2SMARTHealthPercent)</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>SMART Status green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1032</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,normal)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,normale)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Normal)]+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1032</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,warning)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,avviso)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Warnung)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,waarschuwing)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,d'alerte)]+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1032</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,failure)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,fallimento)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Fehler)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,falen)]|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,échec)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1032</posX>
+      <posY>532</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+[string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critical)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critico)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,Kritisch)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,kritische)|string.equals(#HTPCInfo.Drive2SMARTHealthStatus,critique)]+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- *** Graphic Card Infos *** -->
+    <control>
+      <description>background for Generic dashboard</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1488</posX>
+      <posY>189</posY>
+      <width>315</width>
+      <height>375</height>
+      <texture>dialogprogressbg3.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" time="450">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" delay="600" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>VideoCard Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1455</posX>
+      <posY>170</posY>
+      <width>70</width>
+      <height>70</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_videocard.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Name</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1515</posX>
+      <posY>195</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#HTPCInfo.TranslationDisplayDevice</label>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>1495</posX>
+      <posY>230</posY>
+      <width>305</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1515</posX>
+      <posY>235</posY>
+      <width>280</width>
+      <height>25</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1Description</label>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1515</posX>
+      <posY>255</posY>
+      <width>280</width>
+      <height>25</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1MemoryPhysical</label>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1515</posX>
+      <posY>280</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#HTPCInfo.TranslationDriverVersion:</label>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1515</posX>
+      <posY>300</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1DriverVersion</label>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1515</posX>
+      <posY>325</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#(L(169))</label>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Graphic Device Value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1515</posX>
+      <posY>345</posY>
+      <width>280</width>
+      <height>27</height>
+      <font>font9</font>
+      <label>#HTPCInfo.DisplayDevice1Resolution (#HTPCInfo.DisplayDevice1MinimumRefreshRate / #HTPCInfo.DisplayDevice1MaximumRefreshRate)</label>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Separator</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>seperator.png</texture>
+      <posX>1525</posX>
+      <posY>380</posY>
+      <width>270</width>
+      <height>4</height>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+		<!-- *** Label Alert Status Info *** -->
+    <control>
+      <description>System Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1500</posX>
+      <posY>372</posY>
+      <width>80</width>
+      <height>80</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_system.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>Uptime Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1585</posX>
+			<posY>390</posY>
+			<label>#HTPCInfo.TranslationUpTime:</label>
+			<align>left</align>
+			<font>font9</font>
+			<textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>Uptime Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1585</posX>
+			<posY>410</posY>
+			<width>210</width>
+			<label>#HTPCInfo.Uptime</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>Alert Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1510</posX>
+			<posY>445</posY>
+			<label>#HTPCInfo.TranslationAlert:</label>
+			<align>left</align>
+			<font>font9</font>
+			<textcolor>khaki</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>System Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1535</posX>
+			<posY>470</posY>
+			<width>260</width>
+			<label>#HTPCInfo.TranslationSystem - #HTPCInfo.AlertSystemSensorStatus</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,normal)|string.equals(#HTPCInfo.AlertSystemSensorStatus,normale)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Normal)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,warning)|string.equals(#HTPCInfo.AlertSystemSensorStatus,avviso)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Warnung)|string.equals(#HTPCInfo.AlertSystemSensorStatus,waarschuwing)|string.equals(#HTPCInfo.AlertSystemSensorStatus,d'alerte)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,failure)|string.equals(#HTPCInfo.AlertSystemSensorStatus,fallimento)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Fehler)|string.equals(#HTPCInfo.AlertSystemSensorStatus,falen)]|string.equals(#HTPCInfo.AlertSystemSensorStatus,échec)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>474</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertSystemSensorStatus,critical)|string.equals(#HTPCInfo.AlertSystemSensorStatus,critico)|string.equals(#HTPCInfo.AlertSystemSensorStatus,Kritisch)|string.equals(#HTPCInfo.AlertSystemSensorStatus,kritische)|string.equals(#HTPCInfo.AlertSystemSensorStatus,critique)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>Graphic Card Sensor Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1535</posX>
+			<posY>500</posY>
+			<width>260</width>
+			<label>#HTPCInfo.TranslationDisplayDevice - #HTPCInfo.AlertGraphicCardSensorStatus</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,normal)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,normale)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Normal)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,warning)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,avviso)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Warnung)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,waarschuwing)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,d'alerte)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,failure)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,fallimento)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Fehler)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,falen)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,échec)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>503</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critical)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critico)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,Kritisch)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,kritische)|string.equals(#HTPCInfo.AlertGraphicCardSensorStatus,critique)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+		<control>
+			<description>Disk Capacity Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1535</posX>
+			<posY>530</posY>
+			<width>260</width>
+			<label>#HTPCInfo.TranslationDrive #HTPCInfo.TranslationDriveCapacity - #HTPCInfo.AlertDiskCapacityStatus</label>
+			<font>font9</font>
+      <visible>control.isvisible(310000)+player.hasmedia+!string.equals(#HTPCInfo.AlertDiskCapacityStatus,)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+		<control>
+			<description>Disk Capacity Alert Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1535</posX>
+			<posY>530</posY>
+			<width>260</width>
+			<label>#(L(736))</label>
+			<font>font9</font>
+			<textcolor>ffFFA280</textcolor>
+      <visible>control.isvisible(310000)+player.hasmedia+string.equals(#HTPCInfo.AlertDiskCapacityStatus,)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+		</control>
+    <control>
+      <description>System Sensor Alert green Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_greenflag.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,normal)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,normale)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Normal)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert yellow Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>remote_yellow.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,warning)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,avviso)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Warnung)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,waarschuwing)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,d'alerte)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,failure)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,fallimento)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Fehler)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,falen)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,échec)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>System Sensor Alert red Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1505</posX>
+      <posY>531</posY>
+      <width>22</width>
+      <height>22</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>htpcinfo_redflag2.png</texture>
+      <visible>control.isvisible(310000)+player.hasmedia+[string.equals(#HTPCInfo.AlertDiskCapacityStatus,critical)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,critico)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,Kritisch)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,kritische)|string.equals(#HTPCInfo.AlertDiskCapacityStatus,critique)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+	</controls>
+</window>

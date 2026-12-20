@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Weather Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1584</posX>
+      <posY>0</posY>
+      <width>315</width>
+      <height>192</height>
+      <texture>Weather\LG3DWeather\#WorldWeather.TodayIconNumber.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Hour</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1614</posX>
+      <posY>82</posY>
+      <width>75</width>
+      <height>75</height>
+      <label>#SkinInfo.Hour</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>black</textcolor>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Minute</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1686</posX>
+      <posY>77</posY>
+      <width>75</width>
+      <height>75</height>
+      <label>#SkinInfo.MinuteLZ</label>
+      <font>font16</font>
+      <align>center</align>
+      <textcolor>black</textcolor>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1605</posX>
+      <posY>67</posY>
+      <width>162</width>
+      <label>#date</label>
+      <font>font8</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>1455</posX>
+      <posY>0</posY>
+      <width>270</width>
+      <height>57</height>
+      <texture>#WorldWeather.ProviderImage</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <colordiffuse>33ffffff</colordiffuse>
+      <animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather location</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1530</posX>
+      <posY>27</posY>
+      <width>312</width>
+      <height>21</height>
+      <label>#WorldWeather.Location</label>
+      <font>font11</font>
+      <align>left</align>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>condition</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1563</posX>
+      <posY>145</posY>
+      <width>342</width>
+      <height>75</height>
+      <font>font9</font>
+      <lineSpacing>0.8</lineSpacing>
+      <textalign>center</textalign>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>1</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <label>#WorldWeather.TodayCondition</label>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1867</posX>
+      <posY>112</posY>
+      <width>600</width>
+      <height>75</height>
+      <align>right</align>
+      <font>font14</font>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <label>#WorldWeather.TodayTemperature</label>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:247cc5a99427097705ef2782d3f81cc7-->
+

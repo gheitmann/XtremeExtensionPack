@@ -1,0 +1,3145 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!--          GENERAL SKIN SETTINGS          -->
+    <control>
+      <description>dummy for general settings buttons visibility</description>
+      <type>label</type>
+      <id>1004</id>
+      <label>
+      </label>
+      <visible>Control.HasFocus(104)|Control.HasFocus(105)|Control.HasFocus(106)|Control.HasFocus(107)|Control.HasFocus(108)|Control.HasFocus(109)</visible>
+    </control>
+    <control>
+      <description>General Settings</description>
+      <type>button</type>
+      <id>104</id>
+      <posX>210</posX>
+      <posY>690</posY>
+      <width>780</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.GeneralSettings.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>10</textYOff>
+      <onup>14</onup>
+      <ondown>110</ondown>
+      <onright>105</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',104))</onfocus>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>840</posX>
+      <posY>702</posY>
+      <width>36</width>
+      <height>36</height>
+      <visible>control.isvisible(1004)|control.isvisible(400)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>small_vbutton_nofocus.png</texture>
+      <posX>1712</posX>
+      <posY>667</posY>
+      <width>34</width>
+      <height>340</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.isvisible(1004)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>1715</posX>
+      <posY>802</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>Control.HasFocus(104)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>1715</posX>
+      <posY>802</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>Control.HasFocus(105)|Control.HasFocus(106)|Control.HasFocus(107)|Control.HasFocus(108)|Control.HasFocus(109)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Transparent Main Topbar enable</description>
+      <type>checkbutton</type>
+      <id>105</id>
+      <posX>925</posX>
+      <posY>670</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.TransparentTopbar.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>15</textYOff>
+      <onup>108</onup>
+      <ondown>106</ondown>
+      <onleft>104</onleft>
+      <onright>411</onright>
+		  <selected>#(skin.hassetting('#skin.topbar.transparent'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.topbar.transparent'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible allowhiddenfocus="true">control.isvisible(1004)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Transparent Topbar Backdrop enable</description>
+      <type>checkbutton</type>
+      <id>106</id>
+      <posX>925</posX>
+      <posY>738</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.TransparentTopbarBackdrop.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>15</textYOff>
+      <onup>105</onup>
+      <ondown>107</ondown>
+      <onleft>104</onleft>
+      <onright>411</onright>
+		  <selected>#(skin.hassetting('#skin.barback.transparent'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.barback.transparent'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1004)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+	    <description>General Layout Style</description>
+	    <type>menubutton</type>
+	    <id>107</id>
+      <posX>925</posX>
+      <posY>806</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.FanartLayout.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.FanartLayout.Label         </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.layout',#selectedlabel107))</onclick>
+	    <binding>#skin.layout</binding>
+	    <spinalign>right</spinalign>
+	    <subitems>
+	      <subitem>Standard</subitem>
+	      <subitem>Fanart Oriented</subitem>
+	      <subitem>Simple and Clean</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>106</onup>
+      <ondown>108</ondown>
+      <onleft>104</onleft>
+      <onright>411</onright>
+      <visible>control.isvisible(1004)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+    <control>
+      <description>Hyde NaviDock Option</description>
+      <type>checkbutton</type>
+      <id>108</id>
+      <posX>925</posX>
+      <posY>874</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.HydeNaviDock.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>15</textYOff>
+      <onup>107</onup>
+      <ondown>109</ondown>
+      <onleft>104</onleft>
+      <onright>411</onright>
+		  <selected>#(skin.hassetting('#skin.NaviDock.hyde'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.NaviDock.hyde'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1004)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Hyde Topbar Option</description>
+      <type>checkbutton</type>
+      <id>109</id>
+      <posX>925</posX>
+      <posY>942</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.HydeTopbar.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>15</textYOff>
+      <onup>108</onup>
+      <ondown>105</ondown>
+      <onleft>104</onleft>
+      <onright>411</onright>
+		  <selected>#(skin.hassetting('#skin.hyde.topbar'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.hyde.topbar'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1004)+!skin.hassetting(#skin.fanart.layout)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--          GENERAL SKIN SETTINGS PAGE 2          -->
+    <control>
+      <description>Right arrow BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>small_vbutton_nofocus.png</texture>
+      <posX>927</posX>
+      <posY>667</posY>
+      <width>34</width>
+      <height>340</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.isvisible(400)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Left arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_left_white.png</texture>
+      <posX>913</posX>
+      <posY>802</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>control.isvisible(400)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>dummy for general settings buttons visibility</description>
+      <type>label</type>
+      <id>400</id>
+      <label>
+      </label>
+      <visible>Control.HasFocus(401)|Control.HasFocus(402)|Control.HasFocus(403)|Control.HasFocus(404)|Control.HasFocus(405)|Control.HasFocus(406)|Control.HasFocus(407)|Control.HasFocus(408)|Control.HasFocus(409)|Control.HasFocus(410)|Control.HasFocus(411)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>955</posX>
+      <posY>670</posY>
+      <layout>StackLayout(8,Vertical,true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  <control>
+	    <description>Digital Clocks Time Format</description>
+	    <type>menubutton</type>
+	    <id>411</id>
+		  <posX>955</posX>
+		  <posY>817</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.DigitalClocksTimeFormatLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.DigitalClocksTimeFormat.Label         </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.clock.timeformat',#selectedlabel411))</onclick>
+	    <binding>#skin.clock.timeformat</binding>
+	    <spinalign>right</spinalign>
+	    <subitems>
+	      <subitem>12-hour</subitem>
+	      <subitem>24-hour</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>410</onup>
+      <ondown>401</ondown>
+      <onleft>105</onleft>
+      <onright>411</onright>
+      <visible allowhiddenfocus="true">control.isvisible(400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+    <control>
+      <description>Show TopRight Weather-Clock</description>
+      <type>checkbutton</type>
+      <id>401</id>
+      <posX>955</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.ShowTopRightWClock.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>410</onup>
+      <ondown>402</ondown>
+      <onleft>105</onleft>
+      <onright>401</onright>
+		  <selected>#(skin.hassetting('#skin.toprightWclock.show'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.toprightWclock.show'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible allowhiddenfocus="true">control.isvisible(400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+	    <description>Topright WeatherClock Type</description>
+	    <type>menubutton</type>
+	    <id>402</id>
+		  <posX>955</posX>
+		  <posY>817</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ToprightWeatherClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.ToprightWeatherClock.Label         </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topright.wclockType',#selectedlabel402))</onclick>
+	    <binding>#skin.topright.wclockType</binding>
+	    <spinalign>right</spinalign>
+	    <subitems>
+	      <subitem>Hero Style</subitem>
+	      <subitem>LG 3D Style</subitem>
+	      <subitem>Samurize Style</subitem>
+	      <subitem>Minimal Style</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>401</onup>
+      <ondown>403</ondown>
+      <onleft>105</onleft>
+      <onright>402</onright>
+      <visible>control.isvisible(400)+skin.hassetting(#skin.toprightWclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+    <control>
+      <description>Show TopLeft Small Analog Clock</description>
+      <type>checkbutton</type>
+      <id>403</id>
+      <posX>955</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.ShowTopLeftAnaClock.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>402</onup>
+      <ondown>404</ondown>
+      <onleft>105</onleft>
+      <onright>403</onright>
+		  <selected>#(skin.hassetting('#skin.smallAnaclock.show'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.smallAnaclock.show'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+	    <description>TopLeft Clock Type (XXP)</description>
+	    <type>menubutton</type>
+	    <id>404</id>
+      <posX>955</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.TopleftAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TopleftAnalogClock.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topleft.clock',#selectedlabel404))</onclick>
+	    <binding>#skin.topleft.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Day 1</subitem>
+	      <subitem>Hero Day 2</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Hero Night 2</subitem>
+	      <subitem>Hero Racer 1</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Travel Day</subitem>
+	      <subitem>Travel Night 2</subitem>
+	      <subitem>Bell and Ross 1</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Old Style 1</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 1 White</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 3 White</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>403</onup>
+      <ondown>405</ondown>
+      <onleft>105</onleft>
+      <onright>404</onright>
+      <visible>control.isvisible(400)+[string.equals(#skin.currenttheme,Skin default)|string.equals(#skin.currenttheme,Hero Xmas)]+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>TopLeft Clock Type Hero Day Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>405</id>
+      <posX>955</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.TopleftAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TopleftAnalogClock.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topleft.clock',#selectedlabel405))</onclick>
+	    <binding>#skin.topleft.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Day 2</subitem>
+	      <subitem>Travel Day</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Old Style 1</subitem>
+	      <subitem>Vision 1 White</subitem>
+	      <subitem>Vision 2 White</subitem>
+	      <subitem>Vision 3 White</subitem>
+	      <subitem>Vision 5</subitem>
+	      <subitem>Bell and Ross 1</subitem>
+	      <subitem>Boss 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>404</onup>
+      <ondown>406</ondown>
+      <onleft>105</onleft>
+      <onright>405</onright>
+      <visible>control.isvisible(400)+string.equals(#skin.currenttheme,Hero Day)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>TopLeft Clock Type Hero Night Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>406</id>
+      <posX>955</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.TopleftAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TopleftAnalogClock.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topleft.clock',#selectedlabel406))</onclick>
+	    <binding>#skin.topleft.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Night 2</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Travel Night 2</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>405</onup>
+      <ondown>407</ondown>
+      <onleft>105</onleft>
+      <onright>406</onright>
+      <visible>control.isvisible(400)+string.equals(#skin.currenttheme,Hero Night)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>TopLeft Clock Type Hero Racer Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>407</id>
+      <posX>955</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.TopleftAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TopleftAnalogClock.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topleft.clock',#selectedlabel407))</onclick>
+	    <binding>#skin.topleft.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Tag Heuer Calibre</subitem>
+	      <subitem>Ferrari California</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 2 White</subitem>
+	      <subitem>Vision 5</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>406</onup>
+      <ondown>408</ondown>
+      <onleft>105</onleft>
+      <onright>407</onright>
+      <visible>control.isvisible(400)+string.equals(#skin.currenttheme,Hero Racer)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>TopLeft Clock Type Horus Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>408</id>
+      <posX>955</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.TopleftAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TopleftAnalogClock.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topleft.clock',#selectedlabel408))</onclick>
+	    <binding>#skin.topleft.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Travel Day</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Travel Night 2</subitem>
+	      <subitem>Tag Heuer Calibre</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Old Style 1</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>407</onup>
+      <ondown>409</ondown>
+      <onleft>105</onleft>
+      <onright>408</onright>
+      <visible>control.isvisible(400)+string.equals(#skin.currenttheme,Horus)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>TopLeft Clock Type Horus Vision Theme</description>
+	    <type>menubutton</type>
+	    <id>409</id>
+      <posX>955</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.TopleftAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TopleftAnalogClock.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topleft.clock',#selectedlabel409))</onclick>
+	    <binding>#skin.topleft.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Travel Day</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Travel Night 2</subitem>
+	      <subitem>Bell and Ross 1</subitem>
+	      <subitem>Tag Heuer Calibre</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Old Style 1</subitem>
+	      <subitem>Vision 1 White</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 2 White</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 3 White</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Vision 5</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>408</onup>
+      <ondown>410</ondown>
+      <onleft>105</onleft>
+      <onright>409</onright>
+      <visible>control.isvisible(400)+string.equals(#skin.currenttheme,Horus Vision)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>TopLeft Clock Type Hero Vision Theme</description>
+	    <type>menubutton</type>
+	    <id>410</id>
+      <posX>955</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.TopleftAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TopleftAnalogClock.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.topleft.clock',#selectedlabel410))</onclick>
+	    <binding>#skin.topleft.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Travel Day</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Travel Night 2</subitem>
+	      <subitem>Bell and Ross 1</subitem>
+	      <subitem>Tag Heuer Calibre</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Old Style 1</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 1 White</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 2 White</subitem>
+	      <subitem>Vision 3 White</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Vision 5</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>409</onup>
+      <ondown>411</ondown>
+      <onleft>105</onleft>
+      <onright>410</onright>
+      <visible>control.isvisible(400)+string.equals(#skin.currenttheme,Hero Vision)+skin.hassetting(#skin.smallAnaclock.show)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+  </control>
+    <!--          General Skin Settings Labels          -->
+    <control>
+      <description>Current Layout Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>814</posY>
+      <width>620</width>
+      <height>30</height>
+      <label>Layout</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(1004)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current Layout</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1690</posX>
+      <posY>814</posY>
+      <width>343</width>
+      <height>30</height>
+      <label>#skin.layout</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(1004)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Digital clocks time format Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>680</posY>
+      <width>620</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.DigitalClocksTimeFormat.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(400)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current digital clocks time format</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>680</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.clock.timeformat</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(400)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>TopRight Weather Clock type Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>815</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.ToprightWeatherClock.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(400)+skin.hassetting(#skin.toprightWclock.show)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TopRight Weather clock type</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>815</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.topright.wclockType</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(400)+skin.hassetting(#skin.toprightWclock.show)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>TopLeft Analog Clock type Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>950</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.TopleftAnalogClock.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(400)+skin.hassetting(#skin.smallAnaclock.show)+skin.hassetting(#skin.toprightWclock.show)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TopLeft Analog clock type</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>950</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.topleft.clock</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(400)+skin.hassetting(#skin.smallAnaclock.show)+skin.hassetting(#skin.toprightWclock.show)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TopLeft Analog Clock type Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>880</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.TopleftAnalogClock.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(400)+skin.hassetting(#skin.smallAnaclock.show)+!skin.hassetting(#skin.toprightWclock.show)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TopLeft Analog clock type</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>880</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.topleft.clock</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(400)+skin.hassetting(#skin.smallAnaclock.show)+!skin.hassetting(#skin.toprightWclock.show)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <!--          TV SECTION SKIN SETTINGS          -->
+    <control>
+      <description>dummy for TV section settings buttons visibility</description>
+      <type>label</type>
+      <id>1100</id>
+      <label>
+      </label>
+      <visible>Control.HasFocus(110)|Control.HasFocus(111)|Control.HasFocus(112)|Control.HasFocus(113)</visible>
+    </control>
+    <control>
+      <description>TV Settings</description>
+      <type>button</type>
+      <id>110</id>
+      <posX>210</posX>
+      <posY>765</posY>
+      <width>780</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.TVSettings.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>10</textYOff>
+      <onup>104</onup>
+      <ondown>120</ondown>
+      <onright>111</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',110))</onfocus>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>840</posX>
+      <posY>777</posY>
+      <width>36</width>
+      <height>36</height>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+	    <description>TV Guide rows number</description>
+	    <type>menubutton</type>
+	    <id>111</id>
+		  <posX>925</posX>
+		  <posY>690</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ChooseTVGuideRows.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TVGuideWith.Label  </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.tvguide.rows',#selectedlabel111))</onclick>
+	    <binding>#skin.tvguide.rows</binding>
+	    <subitems>
+	      <subitem> 7</subitem>
+	      <subitem> 9</subitem>
+	      <subitem> 12</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>112</onup>
+      <ondown>112</ondown>
+      <onleft>110</onleft>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>TV Mini Guide rows number</description>
+	    <type>menubutton</type>
+	    <id>112</id>
+		  <posX>925</posX>
+		  <posY>765</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ChooseTVMiniGuideRows.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TVMiniGuideWith.Label  </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.tvminiguide.rows',#selectedlabel112))</onclick>
+	    <binding>#skin.tvminiguide.rows</binding>
+	    <subitems>
+	      <subitem> 7</subitem>
+	      <subitem> 5</subitem>
+	      <subitem> 3</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>111</onup>
+      <ondown>113</ondown>
+      <onleft>110</onleft>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>Radio Guide rows number</description>
+	    <type>menubutton</type>
+	    <id>113</id>
+		  <posX>925</posX>
+		  <posY>840</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ChooseRadioGuideRows.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.RadioGuideWith.Label  </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.radioguide.rows',#selectedlabel113))</onclick>
+	    <binding>#skin.radioguide.rows</binding>
+	    <subitems>
+	      <subitem> 7</subitem>
+	      <subitem> 9</subitem>
+	      <subitem> 12</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>112</onup>
+      <ondown>111</ondown>
+      <onleft>110</onleft>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+    <!--          TV Section labels          -->
+    <control>
+      <description>TV Guide rows Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>940</posX>
+      <posY>700</posY>
+      <width>520</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.TVGuideWith.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TV Guide number of rows</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1690</posX>
+      <posY>700</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.tvguide.rows</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TV Mini Guide rows Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>940</posX>
+      <posY>775</posY>
+      <width>520</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.TVMiniGuideWith.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TV Mini Guide number of rows</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1690</posX>
+      <posY>775</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.tvminiguide.rows</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Radio Guide rows Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>940</posX>
+      <posY>850</posY>
+      <width>520</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.RadioGuideWith.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current Radio Guide number of rows</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1690</posX>
+      <posY>850</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.radioguide.rows</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(1100)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--          BASICHOME SKIN SETTINGS          -->
+    <control>
+      <description>dummy for BasicHome settings buttons visibility</description>
+      <type>label</type>
+      <id>1200</id>
+      <label>
+      </label>
+      <visible>Control.HasFocus(120)|Control.HasFocus(121)|Control.HasFocus(122)|Control.HasFocus(123)|Control.HasFocus(124)|Control.HasFocus(125)|Control.HasFocus(126)</visible>
+    </control>
+    <control>
+      <description>BasicHome Settings</description>
+      <type>button</type>
+      <id>120</id>
+      <posX>210</posX>
+      <posY>840</posY>
+      <width>780</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.BasicHomeSettings.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>10</textYOff>
+      <onup>110</onup>
+      <ondown>140</ondown>
+      <onright>121</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',120))</onfocus>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>840</posX>
+      <posY>852</posY>
+      <width>36</width>
+      <height>36</height>
+      <visible>control.isvisible(1200)|control.isvisible(600)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>small_vbutton_nofocus.png</texture>
+      <posX>1712</posX>
+      <posY>665</posY>
+      <width>34</width>
+      <height>350</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.isvisible(1200)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>1715</posX>
+      <posY>815</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>Control.HasFocus(120)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>1715</posX>
+      <posY>815</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>Control.HasFocus(121)|Control.HasFocus(122)|Control.HasFocus(123)|Control.HasFocus(124)|Control.HasFocus(125)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>925</posX>
+      <posY>670</posY>
+      <layout>StackLayout(10,Vertical,true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    <control>
+      <description>Smaller font in BasicHome</description>
+      <type>checkbutton</type>
+      <id>121</id>
+      <posX>925</posX>
+      <posY>670</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.SmallerFontForBasicHome.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>121</onup>
+      <ondown>122</ondown>
+      <onleft>120</onleft>
+      <onright>609</onright>
+		  <selected>#(skin.hassetting('#skin.menufont.small'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.menufont.small'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible allowhiddenfocus="true">control.isvisible(1200)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather related BG in BasicHome</description>
+      <type>checkbutton</type>
+      <id>122</id>
+      <posX>925</posX>
+      <posY>740</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.WeatherRelatedBackgrounds.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>121</onup>
+      <ondown>123</ondown>
+      <onleft>120</onleft>
+      <onright>609</onright>
+		  <selected>#(skin.hassetting('#skin.weatherbg.inbasichome'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.weatherbg.inbasichome'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1200)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather Forecast with Backdrop in BasicHome</description>
+      <type>checkbutton</type>
+      <id>123</id>
+      <posX>925</posX>
+      <posY>810</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.WeatherForecastBackdrop.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>122</onup>
+      <ondown>124</ondown>
+      <onleft>120</onleft>
+      <onright>609</onright>
+		  <selected>#(skin.hassetting('#skin.weatherforecast.backdrop'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.weatherforecast.backdrop'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1200)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+	    <description>Latest Media Overlays Position</description>
+	    <type>menubutton</type>
+	    <id>124</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ChooseLatestAddedPosition.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.LatestAddedOverlaysPosition.Label  </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.basichome.overlay.position',#selectedlabel124))</onclick>
+	    <binding>#skin.basichome.overlay.position</binding>
+	    <subitems>
+	      <subitem>Bottom</subitem>
+	      <subitem>Right</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>123</onup>
+      <ondown>125</ondown>
+      <onleft>120</onleft>
+      <onright>609</onright>
+      <visible>control.isvisible(1200)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+    <control>
+      <description>Show Now Playing Overlays in BasicHome</description>
+      <type>checkbutton</type>
+      <id>125</id>
+      <posX>925</posX>
+      <posY>950</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.ShowNowPlayingOverlay.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>124</onup>
+      <ondown>121</ondown>
+      <onleft>120</onleft>
+      <onright>609</onright>
+		  <selected>#(skin.hassetting('#skin.BasicHomeNowPlayingOverlay.show'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.BasicHomeNowPlayingOverlay.show'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1200)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+  </control>
+    <!--          BASICHOME SKIN SETTINGS PAGE 2          -->
+    <control>
+      <description>Left arrow BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>small_vbutton_nofocus.png</texture>
+      <posX>927</posX>
+      <posY>665</posY>
+      <width>34</width>
+      <height>350</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.isvisible(600)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Left arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_left_white.png</texture>
+      <posX>913</posX>
+      <posY>815</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>control.isvisible(600)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>dummy for BasicHome settings buttons visibility</description>
+      <type>label</type>
+      <id>600</id>
+      <label>
+      </label>
+      <visible>Control.HasFocus(601)|Control.HasFocus(602)|Control.HasFocus(603)|Control.HasFocus(604)|Control.HasFocus(605)|Control.HasFocus(606)|Control.HasFocus(607)|Control.HasFocus(608)|Control.HasFocus(609)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>955</posX>
+      <posY>670</posY>
+      <layout>StackLayout(10,Vertical,true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    <control>
+      <description>Rounded BasicHome Menu Backslide</description>
+      <type>checkbutton</type>
+      <id>609</id>
+      <posX>955</posX>
+      <posY>670</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.RoundedMenuBack.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>604</onup>
+      <ondown>601</ondown>
+      <onleft>121</onleft>
+      <onright>609</onright>
+		  <selected>#(skin.hassetting('#skin.basichome.roundedmenu'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.basichome.roundedmenu'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible allowhiddenfocus="true">control.isvisible(600)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Show TopLeft Small Analog Clock in BasicHome</description>
+      <type>checkbutton</type>
+      <id>601</id>
+      <posX>955</posX>
+      <posY>740</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.ShowTopLeftAnaClock.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>609</onup>
+      <ondown>602</ondown>
+      <onleft>121</onleft>
+      <onright>601</onright>
+		  <selected>#(skin.hassetting('#skin.bhsmallclock.show'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.bhsmallclock.show'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible allowhiddenfocus="true">control.isvisible(600)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Show TopRight WeatherClock in BasicHome</description>
+      <type>checkbutton</type>
+      <id>602</id>
+      <posX>955</posX>
+      <posY>810</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.ShowTopRightWClock.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>601</onup>
+      <ondown>603</ondown>
+      <onleft>121</onleft>
+      <onright>602</onright>
+		  <selected>#(skin.hassetting('#skin.bhtopright.show'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.bhtopright.show'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(600)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+	    <description>BasicHome Big Clock Type</description>
+	    <type>menubutton</type>
+	    <id>603</id>
+      <posX>955</posX>
+      <posY>880</posY>
+      <width>897</width>
+      <height>55</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.BasicHomeBigClockTypeLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>BasicHome Big Clock Type          </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.basichome.wclocktype',#selectedlabel603))</onclick>
+	    <binding>#skin.basichome.wclocktype</binding>
+	    <subitems>
+	      <subitem>Digital</subitem>
+	      <subitem>Analog</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>602</onup>
+      <ondown>604</ondown>
+      <onleft>121</onleft>
+      <onright>603</onright>
+      <visible>control.isvisible(600)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+
+	  <control>
+	    <description>Big Analog Clock Type Hero Day Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>604</id>
+      <posX>955</posX>
+      <posY>950</posY>
+      <width>897</width>
+      <height>55</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.BigAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.BigAnalogClock.Label          </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.biganalog.clock',#selectedlabel604))</onclick>
+	    <binding>#skin.biganalog.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Day 1</subitem>
+	      <subitem>Travel Day</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Old Style 1</subitem>
+	      <subitem>Vision 1 White</subitem>
+	      <subitem>Vision 2 White</subitem>
+	      <subitem>Vision 3 White</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Vision 5</subitem>
+	      <subitem>Boss 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>603</onup>
+      <ondown>605</ondown>
+      <onleft>121</onleft>
+      <onright>604</onright>
+      <visible>control.isvisible(600)+string.equals(#skin.currenttheme,Hero Day)+string.equals(#skin.basichome.wclocktype,Analog)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>Big Analog Clock Type Hero Night Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>605</id>
+      <posX>955</posX>
+      <posY>950</posY>
+      <width>897</width>
+      <height>55</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.BigAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.BigAnalogClock.Label          </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.biganalog.clock',#selectedlabel605))</onclick>
+	    <binding>#skin.biganalog.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Hero Serenity</subitem>
+	      <subitem>Travel Night 2</subitem>
+	      <subitem>Bell and Ross 1</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 1 White</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>604</onup>
+      <ondown>606</ondown>
+      <onleft>121</onleft>
+      <onright>605</onright>
+      <visible>control.isvisible(600)+string.equals(#skin.currenttheme,Hero Night)+string.equals(#skin.basichome.wclocktype,Analog)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>Big Analog Clock Type Hero Racer Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>606</id>
+      <posX>955</posX>
+      <posY>950</posY>
+      <width>897</width>
+      <height>55</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.BigAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.BigAnalogClock.Label          </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.biganalog.clock',#selectedlabel606))</onclick>
+	    <binding>#skin.biganalog.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Racer 1</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Hero Ted</subitem>
+	      <subitem>Tag Heuer Calibre</subitem>
+	      <subitem>Ferrari California</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 2 White</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Vision 5</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>605</onup>
+      <ondown>607</ondown>
+      <onleft>121</onleft>
+      <onright>606</onright>
+      <visible>control.isvisible(600)+string.equals(#skin.currenttheme,Hero Racer)+string.equals(#skin.basichome.wclocktype,Analog)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>Big Analog Clock Type Standard Theme (XXP)</description>
+	    <type>menubutton</type>
+	    <id>607</id>
+      <posX>955</posX>
+      <posY>950</posY>
+      <width>897</width>
+      <height>55</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.BigAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.BigAnalogClock.Label          </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.biganalog.clock',#selectedlabel607))</onclick>
+	    <binding>#skin.biganalog.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Travel Night</subitem>
+	      <subitem>Travel Day</subitem>
+	      <subitem>Hero Night 2</subitem>
+	      <subitem>Bell and Ross 1</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Old Style 1</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 1 White</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 3 White</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Boss 1</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>606</onup>
+      <ondown>608</ondown>
+      <onleft>121</onleft>
+      <onright>607</onright>
+      <visible>control.isvisible(600)+[string.equals(#skin.currenttheme,Skin default)|string.equals(#skin.currenttheme,Hero Xmas)]+string.equals(#skin.basichome.wclocktype,Analog)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>Big Analog Clock Type Hero Vision Theme</description>
+	    <type>menubutton</type>
+	    <id>608</id>
+      <posX>955</posX>
+      <posY>950</posY>
+      <width>897</width>
+      <height>55</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.BigAnalogClockLabel.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.BigAnalogClock.Label          </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.biganalog.clock',#selectedlabel608))</onclick>
+	    <binding>#skin.biganalog.clock</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>Hero Night 1</subitem>
+	      <subitem>Travel Night</subitem>
+	      <subitem>Travel Night 2</subitem>
+	      <subitem>Hero Racer 2</subitem>
+	      <subitem>Bell and Ross 1</subitem>
+	      <subitem>Tag Heuer Calibre</subitem>
+	      <subitem>Rolex 1</subitem>
+	      <subitem>Ferrari California</subitem>
+	      <subitem>Vision 1 Black</subitem>
+	      <subitem>Vision 2 Black</subitem>
+	      <subitem>Vision 3 Black</subitem>
+	      <subitem>Vision 4</subitem>
+	      <subitem>Calibre 1</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>607</onup>
+      <ondown>601</ondown>
+      <onleft>121</onleft>
+      <onright>608</onright>
+      <visible>control.isvisible(600)+string.equals(#skin.currenttheme,Hero Vision)+string.equals(#skin.basichome.wclocktype,Analog)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+  </control>
+    <!--          BasicHome Skin Settings Labels          -->
+    <control>
+      <description>Latest Added Overlays Position Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>945</posX>
+      <posY>890</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.LatestAddedOverlayPosition.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(1200)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Latest Added Overlays Position Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1690</posX>
+      <posY>890</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.basichome.overlay.position</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(1200)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>BasicHome Big Clock type Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>886</posY>
+      <width>580</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.BasicHomeBigClockType.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(600)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current BasicHome Big Analog clock type</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>886</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.basichome.wclocktype</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(600)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>BasicHome Big Analog Clock type Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>951</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.BigAnalogClock.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(600)+string.equals(#skin.basichome.wclocktype,Analog)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current BasicHome Big Analog clock type</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>951</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.biganalog.clock</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(600)+string.equals(#skin.basichome.wclocktype,Analog)+!string.equals(#skin.currenttheme,Horus)+!string.equals(#skin.currenttheme,Horus Vision)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <!--          OTHER SKIN SETTINGS          -->
+    <control>
+      <description>dummy for latest media settings buttons visibility</description>
+      <type>label</type>
+      <id>1400</id>
+      <label>
+      </label>
+      <visible>Control.HasFocus(140)|Control.HasFocus(141)|Control.HasFocus(142)|Control.HasFocus(143)|Control.HasFocus(144)|Control.HasFocus(145)|Control.HasFocus(146)|Control.HasFocus(147)|Control.HasFocus(148)|Control.HasFocus(149)|Control.HasFocus(150)|Control.HasFocus(151)|Control.HasFocus(152)|Control.HasFocus(153)|Control.HasFocus(154)|Control.HasFocus(155)|Control.HasFocus(160)|Control.HasFocus(161)|Control.HasFocus(162)|Control.HasFocus(163)|Control.HasFocus(164)|Control.HasFocus(165)</visible>
+    </control>
+    <control>
+      <description>Other Settings</description>
+      <type>button</type>
+      <id>140</id>
+      <posX>210</posX>
+      <posY>915</posY>
+      <width>780</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.OtherSettings.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>10</textYOff>
+      <onup>120</onup>
+      <ondown>10</ondown>
+      <onright>141</onright>
+      <onleft>99000</onleft>
+      <onfocus>#(skin.setstring('#skin.NaviBack',140))</onfocus>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>840</posX>
+      <posY>927</posY>
+      <width>36</width>
+      <height>36</height>
+      <visible>control.isvisible(1400)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>small_vbutton_nofocus.png</texture>
+      <posX>1712</posX>
+      <posY>665</posY>
+      <width>34</width>
+      <height>350</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.isvisible(1400)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>1715</posX>
+      <posY>815</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>Control.HasFocus(140)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Right arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_right_white.png</texture>
+      <posX>1715</posX>
+      <posY>815</posY>
+      <width>34</width>
+      <height>50</height>
+      <visible>Control.HasFocus(141)|Control.HasFocus(142)|Control.HasFocus(143)|Control.HasFocus(144)|Control.HasFocus(145)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>925</posX>
+      <posY>670</posY>
+      <layout>StackLayout(10,Vertical,true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    <control>
+      <description>Use CDArt-ClearArt in myVideos</description>
+      <type>checkbutton</type>
+      <id>141</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.UseCdartMyVideos.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>154</onup>
+      <ondown>142</ondown>
+      <onleft>140</onleft>
+      <onright>701</onright>
+		  <selected>#(skin.hassetting('#skin.UseCDArt.myVideos'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.UseCDArt.myVideos'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible allowhiddenfocus="true">control.isvisible(1400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+      <description>CD rotation animation in myVideos</description>
+      <type>checkbutton</type>
+      <id>142</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.CDRotationMyVideos.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>141</onup>
+      <ondown>143</ondown>
+      <onleft>140</onleft>
+      <onright>701</onright>
+		  <selected>#(skin.hassetting('#skin.CDRotation.myVideos'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.CDRotation.myVideos'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+    <control>
+      <description>Use CDArt-ClearArt in myMusic</description>
+      <type>checkbutton</type>
+      <id>143</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.UseCdartMyMusic.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>142</onup>
+      <ondown>144</ondown>
+      <onleft>140</onleft>
+      <onright>701</onright>
+		  <selected>#(skin.hassetting('#skin.UseCDArt.myMusic'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.UseCDArt.myMusic'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+	  <control>
+      <description>CD rotation animation in myMusic</description>
+      <type>checkbutton</type>
+      <id>144</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.CDRotationMyMusic.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>143</onup>
+      <ondown>145</ondown>
+      <onleft>140</onleft>
+      <onright>701</onright>
+		  <selected>#(skin.hassetting('#skin.CDRotation.myMusic'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.CDRotation.myMusic'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+      <description>CD rotation animation in MovingPictures</description>
+      <type>checkbutton</type>
+      <id>145</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.CDRotationMovingPicture.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>144</onup>
+      <ondown>141</ondown>
+      <onleft>140</onleft>
+      <onright>701</onright>
+		  <selected>#(skin.hassetting('#skin.CDRotation.MovingPicture'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.CDRotation.MovingPicture'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(1400)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+  </control>
+    <!--          OTHER SKIN SETTINGS PAGE 2          -->
+    <control>
+      <description>Left arrow BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>small_vbutton_nofocus.png</texture>
+      <posX>927</posX>
+      <posY>665</posY>
+      <width>34</width>
+      <height>350</height>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Left arrow</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>arrow_round_left_white.png</texture>
+      <posX>913</posX>
+      <posY>815</posY>
+      <width>34</width>
+      <height>50</height>
+      <valign>top</valign>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="zoom" start="100,100" end="101,101" time="50">focus</animation>
+      <animation effect="zoom" start="101,101" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>dummy for BasicHome settings buttons visibility</description>
+      <type>label</type>
+      <id>700</id>
+      <label>
+      </label>
+      <visible>Control.HasFocus(701)|Control.HasFocus(702)|Control.HasFocus(703)|Control.HasFocus(704)|Control.HasFocus(705)|Control.HasFocus(706)|Control.HasFocus(707)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>955</posX>
+      <posY>670</posY>
+      <layout>StackLayout(10,Vertical,true)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  <control>
+	    <description>TV Series Widebanner layout</description>
+	    <type>menubutton</type>
+	    <id>701</id>
+      <posX>925</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ChooseTVSeriesWBLayout.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TVSeriesWideBannerLayout.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.TVSeries.WBlayout',#selectedlabel701))</onclick>
+	    <binding>#skin.TVSeries.WBlayout</binding>
+	    <subitems>
+	      <subitem>Default</subitem>
+	      <subitem>2 Col</subitem>
+	      <subitem>3 Col</subitem>
+	      <subitem>4 Col</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>705</onup>
+      <ondown>702</ondown>
+      <onleft>141</onleft>
+      <onright>701</onright>
+      <visible allowhiddenfocus="true">control.isvisible(700)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>Use Cover or CDArt for Series</description>
+	    <type>menubutton</type>
+	    <id>702</id>
+      <posX>925</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ChooseTVSeriesSeriesImage.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TVSeriesSeriesImage.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.TVSeries.SeriesImage',#selectedlabel702))</onclick>
+	    <binding>#skin.TVSeries.SeriesImage</binding>
+	    <subitems>
+	      <subitem>Cover</subitem>
+	      <subitem>CDArt</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>701</onup>
+      <ondown>703</ondown>
+      <onleft>141</onleft>
+      <onright>702</onright>
+      <visible allowhiddenfocus="true">control.isvisible(700)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+	    <description>Use Cover or CDArt for Season</description>
+	    <type>menubutton</type>
+	    <id>703</id>
+      <posX>925</posX>
+      <posY>885</posY>
+      <width>897</width>
+      <height>60</height>
+	    <mode>dialoglist</mode>
+	    <dialogTitle>#SkinTranslation.Translations.ChooseTVSeriesSeasonImage.Label</dialogTitle>
+	    <valueTextInButton>no</valueTextInButton>
+	    <valuePrefixText>#SkinTranslation.Translations.TVSeriesSeasonImage.Label    </valuePrefixText>
+	    <onclick>#(skin.setstring('#skin.TVSeries.SeasonImage',#selectedlabel703))</onclick>
+	    <binding>#skin.TVSeries.SeasonImage</binding>
+	    <subitems>
+	      <subitem>Cover</subitem>
+	      <subitem>CDArt</subitem>
+	    </subitems>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <font>font13b</font>
+      <textYOff>12</textYOff>
+      <onup>702</onup>
+      <ondown>704</ondown>
+      <onleft>141</onleft>
+      <onright>703</onright>
+      <visible allowhiddenfocus="true">control.isvisible(700)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+      <description>CD rotation animation in TV Series</description>
+      <type>checkbutton</type>
+      <id>704</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.CDRotationTVSeries.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>703</onup>
+      <ondown>705</ondown>
+      <onleft>140</onleft>
+      <onright>704</onright>
+		  <selected>#(skin.hassetting('#skin.CDRotation.TVSeries'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.CDRotation.TVSeries'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+	  <control>
+      <description>CD rotation animation in myFilms</description>
+      <type>checkbutton</type>
+      <id>705</id>
+      <posX>925</posX>
+      <posY>880</posY>
+      <width>820</width>
+      <height>60</height>
+      <label>#SkinTranslation.Translations.CDRotationMyFilms.Label</label>
+      <font>font13b</font>
+      <textXOff>18</textXOff>
+      <textYOff>12</textYOff>
+      <onup>704</onup>
+      <ondown>701</ondown>
+      <onleft>141</onleft>
+      <onright>705</onright>
+		  <selected>#(skin.hassetting('#skin.CDRotation.myFilms'))</selected>
+		  <onclick>#(skin.togglesetting('#skin.CDRotation.myFilms'))</onclick>
+      <textureFocus>settings_list_focus.png</textureFocus>
+      <textureNoFocus>settings_list_nofocus.png</textureNoFocus>
+      <textureCheckmark>check-box2.png</textureCheckmark>
+      <textureCheckmarkNoFocus>check-boxNF2.png</textureCheckmarkNoFocus>
+      <markWidth>60</markWidth>
+      <markHeight>60</markHeight>
+      <markXOff>44</markXOff>
+      <markYOff>0</markYOff>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="zoom" start="100,100" end="100,100" time="50">focus</animation>
+      <animation effect="zoom" start="100,100" end="100,100" time="0">unfocus</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+	  </control>
+  </control>
+    <!--          Other Skin Settings Labels          -->
+    <control>
+      <description>TV Series WideBanners layout Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>680</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.TVSeriesWideBannerLayout.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TV Series WideBanners layout</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>680</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.TVSeries.WBlayout</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>TV Series Series Image Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>750</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.TVSeriesSeriesImage.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TV Series Series Image</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>750</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.TVSeries.SeriesImage</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>TV Series Season Image Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>820</posY>
+      <width>500</width>
+      <height>30</height>
+      <label>#SkinTranslation.Translations.TVSeriesSeasonImage.Label</label>
+      <font>font13b</font>
+      <align>left</align>
+      <textcolor>gainsboro</textcolor>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current TV Series Season Image</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1720</posX>
+      <posY>820</posY>
+      <width>243</width>
+      <height>30</height>
+      <label>#skin.TVSeries.SeasonImage</label>
+      <font>font13b</font>
+      <align>right</align>
+      <textcolor>khaki</textcolor>
+      <visible>control.isvisible(700)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+    <!--          Previews          -->
+    <control>
+      <description>TV Settings Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>938</posX>
+      <posY>208</posY>
+      <width>753</width>
+      <height>493</height>
+      <texture>Settings\LCD_TV2.png</texture>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+      <colordiffuse>eeffffff</colordiffuse>
+    </control>
+    <control>
+      <description>Skin Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>preview.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--          General Settings Previews          -->
+    <control>
+      <description>Topbar Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\Topbar.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(105)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Topbar Backdrop Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\TopbarBackdrop.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(106)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Fanart Oriented Layout Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\Layout.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(107)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Hyde Topbar Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\HydeTopbar.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(109)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Digital Clocks Time Format Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\DigitalClockTimeFormat.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(411)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Hyde Navigation Dock Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\NaviDock.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(108)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--          TV Section Previews          -->
+    <control>
+      <description>TV Guide rows Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\GuideRows.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(111)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TV MiniGuide rows Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\MiniGuideRows.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(112)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Radio Guide rows Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\GuideRows.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(113)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--          BasicHome Settings Previews          -->
+    <control>
+      <description>Smaller Font Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\SmallerFont.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(121)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather Related Backgrounds Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\WeatherRelatedBG.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(122)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Weather Backdrops Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\WeatherBackdrops.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(123)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Show Top-Left Clock Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ShowTopLeftClock_BasicHome.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(601)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Show Top-Right Clock Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ShowTopRightClock_BasicHome.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(602)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Latest Added Overlay Position</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\LatestAddedPosition.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(124)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BasicHome Menù without TV Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\BasicHomeMenuNoTV.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(126)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>BasicHome Menù Backdrop Style</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\BackdropMenuStyle.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(609)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <!--          Other Settings Previews          -->
+    <control>
+      <description>Show Top-Right WeatherClock Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ShowTopRightClock.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(401)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>ShowTop-Left Clock Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ShowTopLeftClock.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(403)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TopRight WeatherClocks Preview</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ToprightClock.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(402)+[string.equals(#skin.currenttheme,Skin default)|string.equals(#skin.currenttheme,Horus)|string.equals(#skin.currenttheme,Hero Vision)|string.equals(#skin.currenttheme,Horus Vision)]</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TopRight WeatherClocks Preview Hero Day</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ToprightClockDay.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(402)+string.equals(#skin.currenttheme,Hero Day)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TopRight WeatherClocks Preview Hero Night</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ToprightClockNight.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(402)+string.equals(#skin.currenttheme,Hero Night)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>TopRight WeatherClocks Preview Hero Racer</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\ToprightClockRacer.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(402)+string.equals(#skin.currenttheme,Hero Racer)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+		<control>
+      <description>TopLeft Clocks Preview Default Theme (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\Clock4Std.jpg;Settings\Clock4Std_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(404)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>TopLeft Clocks Preview Hero Day (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\Clock4Day.jpg;Settings\Clock4Day_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(405)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>TopLeft Clocks Preview Hero Night (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\Clock4Night.jpg;Settings\Clock4Night-Horus_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(406)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>TopLeft Clocks Preview Hero Racer (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\Clock4Racer.jpg;Settings\Clock4Racer_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(407)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>TopLeft Clocks Preview Horus Theme (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\Clock4Horus.jpg;Settings\Clock4Night-Horus_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(408)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>TopLeft Clocks Preview Horus Vision Theme</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\Clock4HorusVision1.jpg;Settings\Clock4Visions2.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(409)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>TopLeft Clocks Preview Hero Vision Theme</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\Clock4HeroVision1.jpg;Settings\Clock4Visions2.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(410)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+
+    <control>
+      <description>Big Clocks Type Preview Standard theme</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\BigClockType4Std.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(603)+string.equals(#skin.currenttheme,Skin default)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Big Clocks Type Preview Hero Day</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\BigClockType4Day.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(603)+string.equals(#skin.currenttheme,Hero Day)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Big Clocks Type Preview Hero Night</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\BigClockType4Night.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(603)+string.equals(#skin.currenttheme,Hero Night)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Big Clocks Type Preview Hero Racer</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\BigClockType4Racer.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(603)+string.equals(#skin.currenttheme,Hero Racer)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Big Clocks Type Preview Hero Vision</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+      <texture>Settings\BigClockType4Vision.jpg</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(603)+string.equals(#skin.currenttheme,Hero Vision)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+    </control>
+
+		<control>
+      <description>Big Analog Clocks Preview Hero Day (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\BigClock4Day.jpg;Settings\BigClock4Day_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(604)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>Big Analog Clocks Preview Hero Night (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\BigClock4Night.jpg;Settings\BigClock4Night_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(605)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>Big Analog Clocks Preview Hero Racer (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\BigClock4Racer.jpg;Settings\BigClock4Racer_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(606)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>Big Analog Clocks Preview Standard theme (XXP)</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\BigClock4Std.jpg;Settings\BigClock4Std_Ext.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(607)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+		<control>
+      <description>Big Analog Clocks Preview Hero Vision</description>
+			<type>animation</type>
+			<id>0</id>
+      <posX>947</posX>
+      <posY>215</posY>
+      <width>735</width>
+      <height>414</height>
+			<textures>Settings\BigClock4Vision1.jpg;Settings\BigClock4Vision2.jpg</textures>
+			<Duration>0:0:10.0</Duration>
+			<keepaspectratio>no</keepaspectratio>
+      <visible>Control.HasFocus(608)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,465" time="550">WindowOpen</animation>
+		</control>
+
+  </controls>
+</window>

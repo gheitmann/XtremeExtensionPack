@@ -1,0 +1,1556 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <define evaluateNow="true">#skin.ondown.item1:#(iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestVideosFilmstrip'),919198710,10001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item2:#(iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestVideosFilmstrip'),919198710,20001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item3:#(iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestVideosFilmstrip'),919198710,30001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item4:#(iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestVideosFilmstrip'),919198710,40001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item5:#(iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestVideosFilmstrip'),919198710,50001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item6:#(iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestVideosFilmstrip'),919198710,60001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item7:#(iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item7.Overlay,'LatestVideosFilmstrip'),919198710,70001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item8:#(iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item8.Overlay,'LatestVideosFilmstrip'),919198710,80001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item9:#(iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item9.Overlay,'LatestVideosFilmstrip'),919198710,90001))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.item10:#(iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item10.Overlay,'LatestVideosFilmstrip'),919198710,100001))))))))))</define>
+
+  <define evaluateNow="true">#skin.posx.item1:#(iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item2:#(iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item3:#(iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item4:#(iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item5:#(iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item6:#(iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item7:#(iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item8:#(iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item9:#(iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'5'),10,0))))))</define>
+  <define evaluateNow="true">#skin.posx.item10:#(iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'1'),710,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'2'),500,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'3'),315,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'4'),160,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'5'),10,0))))))</define>
+
+  <define evaluateNow="true">#skin.width.item1:#(iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item1.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item2:#(iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item2.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item3:#(iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item3.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item4:#(iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item4.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item5:#(iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item5.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item6:#(iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item6.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item7:#(iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item7.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item8:#(iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item8.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item9:#(iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item9.SubItems.Count,'5'),380,0))))))</define>
+  <define evaluateNow="true">#skin.width.item10:#(iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'1'),500,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'2'),460,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'3'),430,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'4'),400,iif(eq(#skin.CustomMenu.Items.Item10.SubItems.Count,'5'),380,0))))))</define>
+	<controls>
+    <!--             Lateral Blade Submenu Code            -->
+    <control>
+      <description>Level 1 - Lateral blade control item</description>
+      <type>label</type>
+      <id>4242</id>
+      <label>
+      </label>
+      <!-- Set 'visible' to YES if you wanna have home labels displayed when lateral blade is active  -->
+      <!-- Set 'visible' to FALSE if you don't wanna have inactive home labels displayed when lateral blade is active  -->
+      <visible>yes</visible>
+    </control>
+    <control>
+      <description>Sub Menu Indicator item1</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1700)|control.hasfocus(1800)|control.hasfocus(1900)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="350" time="250">Visible</animation>
+      <animation effect="slide" start="0,300" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item2</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1701)|control.hasfocus(1801)|control.hasfocus(1901)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item3</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1702)|control.hasfocus(1802)|control.hasfocus(1902)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item4</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1703)|control.hasfocus(1803)|control.hasfocus(1903)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item5</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1704)|control.hasfocus(1804)|control.hasfocus(1904)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item6</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1705)|control.hasfocus(1805)|control.hasfocus(1905)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item7</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1706)|control.hasfocus(1806)|control.hasfocus(1906)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item8</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1707)|control.hasfocus(1807)|control.hasfocus(1907)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item9</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,0)+[control.isvisible(33333)|Control.HasFocus(1708)|control.hasfocus(1808)|control.hasfocus(1908)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator item10</description>
+      <type>image</type>
+      <posX>937</posX>
+      <posY>933</posY>
+      <align>right</align>
+      <width>42</width>
+      <height>42</height>
+      <visible>!string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,0)+[control.isvisible(11111)|Control.HasFocus(1709)|control.hasfocus(1809)|control.hasfocus(1909)]</visible>
+      <texture>arrow_round_down_white.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <animation effect="zoom" start="100,100" end="120,120" time="500" condition="true" pulse="true">conditional</animation>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+    </control>
+
+    <control>
+      <description>Sub Menu Indicator (Level1)</description>
+      <type>image</type>
+      <posX>817</posX>
+      <posY>507</posY>
+      <align>right</align>
+      <width>24</width>
+      <height>24</height>
+      <visible>control.isvisible(22222)</visible>
+      <texture>arrow_round_right_focus.png</texture>
+      <colordiffuse>77ffffff</colordiffuse>
+      <animation effect="fade" time="400">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" time="400">WindowClose</animation>
+    </control>
+
+    <!--             item1 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>10000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1000)|Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10005)|control.isvisible(110100)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item1</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>10001</id>
+        <label>#skin.CustomMenu.Items.Item1.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item1</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item1.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>10005</onleft>
+        <onright>10002</onright>
+        <ondown>7777</ondown>
+        <onup>1900</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,0)+control.isvisible(10000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>10002</id>
+        <label>#skin.CustomMenu.Items.Item1.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item1</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item1.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>10001</onleft>
+        <onright>10003</onright>
+        <ondown>7777</ondown>
+        <onup>1900</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,5)]+control.isvisible(10000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>10003</id>
+        <label>#skin.CustomMenu.Items.Item1.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item1</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item1.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>10002</onleft>
+        <onright>10004</onright>
+        <ondown>7777</ondown>
+        <onup>1900</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,5)]+control.isvisible(10000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>10004</id>
+        <label>#skin.CustomMenu.Items.Item1.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item1</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item1.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>10003</onleft>
+        <onright>10005</onright>
+        <ondown>7777</ondown>
+        <onup>1900</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,5)]+control.isvisible(10000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>10005</id>
+        <label>#skin.CustomMenu.Items.Item1.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item1</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item1.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>10004</onleft>
+        <onright>10001</onright>
+        <ondown>7777</ondown>
+        <onup>1900</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item1.SubItems.Count,5)+control.isvisible(10000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item1 Submenu Code            -->
+
+    <!--             item2 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>20000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1001)|Control.HasFocus(20001)|Control.HasFocus(20002)|Control.HasFocus(20003)|Control.HasFocus(20004)|Control.HasFocus(20005)|Control.HasFocus(20006)|control.isvisible(110200)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item2</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="250" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>20001</id>
+        <label>#skin.CustomMenu.Items.Item2.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item2</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item2.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>20005</onleft>
+        <onright>20002</onright>
+        <ondown>7777</ondown>
+        <onup>1901</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,0)+control.isvisible(20000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>20002</id>
+        <label>#skin.CustomMenu.Items.Item2.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item2</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item2.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>20001</onleft>
+        <onright>20003</onright>
+        <ondown>7777</ondown>
+        <onup>1901</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,5)]+control.isvisible(20000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>20003</id>
+        <label>#skin.CustomMenu.Items.Item2.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item2</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item2.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>20002</onleft>
+        <onright>20004</onright>
+        <ondown>7777</ondown>
+        <onup>1901</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,5)]+control.isvisible(20000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>20004</id>
+        <label>#skin.CustomMenu.Items.Item2.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item2</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item2.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>20003</onleft>
+        <onright>20005</onright>
+        <ondown>7777</ondown>
+        <onup>1901</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,5)]+control.isvisible(20000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>20005</id>
+        <label>#skin.CustomMenu.Items.Item2.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item2</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item2.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>20004</onleft>
+        <onright>20001</onright>
+        <ondown>7777</ondown>
+        <onup>1901</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item2.SubItems.Count,5)+control.isvisible(20000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item2 Submenu Code            -->
+
+    <!--             item3 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>30000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1002)|Control.HasFocus(30001)|Control.HasFocus(30002)|Control.HasFocus(30003)|Control.HasFocus(30004)|Control.HasFocus(30005)|control.isvisible(110300)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item3</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>30001</id>
+        <label>#skin.CustomMenu.Items.Item3.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item3</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item3.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>30005</onleft>
+        <onright>30002</onright>
+        <ondown>7777</ondown>
+        <onup>1902</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,0)+control.isvisible(30000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>30002</id>
+        <label>#skin.CustomMenu.Items.Item3.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item3</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item3.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>30001</onleft>
+        <onright>30003</onright>
+        <ondown>7777</ondown>
+        <onup>1902</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,5)]+control.isvisible(30000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>30003</id>
+        <label>#skin.CustomMenu.Items.Item3.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item3</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item3.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>30002</onleft>
+        <onright>30004</onright>
+        <ondown>7777</ondown>
+        <onup>1902</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,5)]+control.isvisible(30000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>30004</id>
+        <label>#skin.CustomMenu.Items.Item3.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item3</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item3.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>30003</onleft>
+        <onright>30005</onright>
+        <ondown>7777</ondown>
+        <onup>1902</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,5)]+control.isvisible(30000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>30005</id>
+        <label>#skin.CustomMenu.Items.Item3.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item3</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item3.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>30004</onleft>
+        <onright>30001</onright>
+        <ondown>7777</ondown>
+        <onup>1902</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item3.SubItems.Count,5)+control.isvisible(30000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item3 Submenu Code            -->
+
+    <!--             item4 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>40000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1003)|Control.HasFocus(40001)|Control.HasFocus(40002)|Control.HasFocus(40003)|Control.HasFocus(40004)|Control.HasFocus(40005)|control.isvisible(110400)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item4</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>40001</id>
+        <label>#skin.CustomMenu.Items.Item4.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item4</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item4.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>40005</onleft>
+        <onright>40002</onright>
+        <ondown>7777</ondown>
+        <onup>1903</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,0)+control.isvisible(40000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>40002</id>
+        <label>#skin.CustomMenu.Items.Item4.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item4</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item4.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>40001</onleft>
+        <onright>40003</onright>
+        <ondown>7777</ondown>
+        <onup>1903</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,5)]+control.isvisible(40000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>40003</id>
+        <label>#skin.CustomMenu.Items.Item4.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item4</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item4.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>40002</onleft>
+        <onright>40004</onright>
+        <ondown>7777</ondown>
+        <onup>1903</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,5)]+control.isvisible(40000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>40004</id>
+        <label>#skin.CustomMenu.Items.Item4.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item4</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item4.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>40003</onleft>
+        <onright>40005</onright>
+        <ondown>7777</ondown>
+        <onup>1903</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,5)]+control.isvisible(40000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>40005</id>
+        <label>#skin.CustomMenu.Items.Item4.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item4</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item4.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>40004</onleft>
+        <onright>40001</onright>
+        <ondown>7777</ondown>
+        <onup>1903</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item4.SubItems.Count,5)+control.isvisible(40000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item4 Submenu Code            -->
+
+    <!--             item5 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>50000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1004)|Control.HasFocus(50001)|Control.HasFocus(50002)|Control.HasFocus(50003)|Control.HasFocus(50004)|Control.HasFocus(50005)|Control.HasFocus(50006)|Control.HasFocus(50007)|control.isvisible(110500)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item5</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>50001</id>
+        <label>#skin.CustomMenu.Items.Item5.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item5</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item5.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>50005</onleft>
+        <onright>50002</onright>
+        <ondown>7777</ondown>
+        <onup>1904</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,0)+control.isvisible(50000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>50002</id>
+        <label>#skin.CustomMenu.Items.Item5.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item5</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item5.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>50001</onleft>
+        <onright>50003</onright>
+        <ondown>7777</ondown>
+        <onup>1904</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,5)]+control.isvisible(50000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>50003</id>
+        <label>#skin.CustomMenu.Items.Item5.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item5</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item5.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>50002</onleft>
+        <onright>50004</onright>
+        <ondown>7777</ondown>
+        <onup>1904</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,5)]+control.isvisible(50000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>50004</id>
+        <label>#skin.CustomMenu.Items.Item5.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item5</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item5.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>50003</onleft>
+        <onright>50005</onright>
+        <ondown>7777</ondown>
+        <onup>1904</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,5)]+control.isvisible(50000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>50005</id>
+        <label>#skin.CustomMenu.Items.Item5.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item5</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item5.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>50004</onleft>
+        <onright>50001</onright>
+        <ondown>7777</ondown>
+        <onup>1904</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item5.SubItems.Count,5)+control.isvisible(50000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item5 Submenu Code            -->
+
+    <!--             item6 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>60000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1005)|Control.HasFocus(60001)|Control.HasFocus(60002)|Control.HasFocus(60003)|Control.HasFocus(60004)|Control.HasFocus(60005)|control.isvisible(110600)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item6</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>60001</id>
+        <label>#skin.CustomMenu.Items.Item6.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item6</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item6.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>60003</onleft>
+        <onright>60002</onright>
+        <ondown>7777</ondown>
+        <onup>1905</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,0)+control.isvisible(60000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>60002</id>
+        <label>#skin.CustomMenu.Items.Item6.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item6</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item6.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>60001</onleft>
+        <onright>60003</onright>
+        <ondown>7777</ondown>
+        <onup>1905</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,5)]+control.isvisible(60000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>60003</id>
+        <label>#skin.CustomMenu.Items.Item6.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item6</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item6.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>60002</onleft>
+        <onright>60004</onright>
+        <ondown>7777</ondown>
+        <onup>1905</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,5)]+control.isvisible(60000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>60004</id>
+        <label>#skin.CustomMenu.Items.Item6.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item6</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item6.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>60003</onleft>
+        <onright>60005</onright>
+        <ondown>7777</ondown>
+        <onup>1905</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,5)]+control.isvisible(60000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>60005</id>
+        <label>#skin.CustomMenu.Items.Item6.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item6</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item6.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>60004</onleft>
+        <onright>60001</onright>
+        <ondown>7777</ondown>
+        <onup>1905</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item6.SubItems.Count,5)+control.isvisible(60000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item6 Submenu Code            -->
+
+    <!--             item7 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>70000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1006)|Control.HasFocus(70001)|Control.HasFocus(70002)|Control.HasFocus(70003)|Control.HasFocus(70004)|Control.HasFocus(70005)|control.isvisible(110700)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item7</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>70001</id>
+        <label>#skin.CustomMenu.Items.Item7.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item7</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item7.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item7.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>70005</onleft>
+        <onright>70002</onright>
+        <ondown>7777</ondown>
+        <onup>1906</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,0)+control.isvisible(70000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>70002</id>
+        <label>#skin.CustomMenu.Items.Item7.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item7</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item7.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item7.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>70001</onleft>
+        <onright>70003</onright>
+        <ondown>7777</ondown>
+        <onup>1906</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,5)]+control.isvisible(70000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>70003</id>
+        <label>#skin.CustomMenu.Items.Item7.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item7</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item7.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item7.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>70002</onleft>
+        <onright>70004</onright>
+        <ondown>7777</ondown>
+        <onup>1906</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,5)]+control.isvisible(70000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>70004</id>
+        <label>#skin.CustomMenu.Items.Item7.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item7</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item7.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item7.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>70003</onleft>
+        <onright>70005</onright>
+        <ondown>7777</ondown>
+        <onup>1906</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,5)]+control.isvisible(70000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>70005</id>
+        <label>#skin.CustomMenu.Items.Item7.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item7</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item7.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item7.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>70004</onleft>
+        <onright>70001</onright>
+        <ondown>7777</ondown>
+        <onup>1906</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item7.SubItems.Count,5)+control.isvisible(70000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item7 Submenu Code            -->
+
+    <!--             item8 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>80000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1007)|Control.HasFocus(80001)|Control.HasFocus(80002)|Control.HasFocus(80003)|Control.HasFocus(80004)|Control.HasFocus(80005)|Control.HasFocus(80006)|Control.HasFocus(80007)|Control.HasFocus(80008)|control.isvisible(110800)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item8</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal,true)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>80001</id>
+        <label>#skin.CustomMenu.Items.Item8.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item8</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item8.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item8.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>80008</onleft>
+        <onright>80002</onright>
+        <ondown>7777</ondown>
+        <onup>1907</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,0)+control.isvisible(80000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>80002</id>
+        <label>#skin.CustomMenu.Items.Item8.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item8</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item8.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item8.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>80001</onleft>
+        <onright>80003</onright>
+        <ondown>7777</ondown>
+        <onup>1907</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,5)]+control.isvisible(80000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>80003</id>
+        <label>#skin.CustomMenu.Items.Item8.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item8</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item8.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item8.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>80002</onleft>
+        <onright>80004</onright>
+        <ondown>7777</ondown>
+        <onup>1907</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,5)]+control.isvisible(80000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>80004</id>
+        <label>#skin.CustomMenu.Items.Item8.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item8</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item8.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item8.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>80003</onleft>
+        <onright>80005</onright>
+        <ondown>7777</ondown>
+        <onup>1907</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,5)]+control.isvisible(80000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>80005</id>
+        <label>#skin.CustomMenu.Items.Item8.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item8</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item8.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item8.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <textalign>center</textalign>
+        <textvalign>middle</textvalign>
+        <onleft>80004</onleft>
+        <onright>80001</onright>
+        <ondown>7777</ondown>
+        <onup>1907</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item8.SubItems.Count,5)+control.isvisible(80000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item8 Submenu Code            -->
+
+    <!--             item9 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>90000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1008)|Control.HasFocus(90001)|Control.HasFocus(90002)|Control.HasFocus(90003)|Control.HasFocus(90004)|Control.HasFocus(90005)|Control.HasFocus(90006)|Control.HasFocus(90007)|Control.HasFocus(90008)|control.isvisible(110900)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item9</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>90001</id>
+        <label>#skin.CustomMenu.Items.Item9.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item9</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item9.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item9.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <onleft>90003</onleft>
+        <onright>90002</onright>
+        <ondown>7777</ondown>
+        <onup>1908</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,0)+control.isvisible(90000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>90002</id>
+        <label>#skin.CustomMenu.Items.Item9.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item9</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item9.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item9.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <onleft>90001</onleft>
+        <onright>90003</onright>
+        <ondown>7777</ondown>
+        <onup>1908</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,5)]+control.isvisible(90000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>90003</id>
+        <label>#skin.CustomMenu.Items.Item9.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item9</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item9.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item9.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <onleft>90002</onleft>
+        <onright>90004</onright>
+        <ondown>7777</ondown>
+        <onup>1908</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,5)]+control.isvisible(90000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>90004</id>
+        <label>#skin.CustomMenu.Items.Item9.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item9</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item9.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item9.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <onleft>90003</onleft>
+        <onright>90005</onright>
+        <ondown>7777</ondown>
+        <onup>1908</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,5)]+control.isvisible(90000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>90005</id>
+        <label>#skin.CustomMenu.Items.Item9.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item9</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item9.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item9.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <onleft>90004</onleft>
+        <onright>90001</onright>
+        <ondown>7777</ondown>
+        <onup>1908</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item9.SubItems.Count,5)+control.isvisible(90000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item9 Submenu Code            -->
+
+    <!--             item10 Submenu Code            -->
+    <control>
+      <description>dummy for lateral blade visibility</description>
+      <type>label</type>
+      <id>100000</id>
+      <label>
+      </label>
+      <visible>control.isvisible(1009)|Control.HasFocus(100001)|Control.HasFocus(100002)|Control.HasFocus(100003)|Control.HasFocus(100004)|Control.HasFocus(100005)|control.isvisible(111000)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>#skin.posx.item10</posX>
+      <posY>964</posY>
+      <width>1920</width>
+      <height>20</height>
+      <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0,Horizontal)</layout>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.2" reversible="false">windowclose</animation>
+      <animation effect="fade" start="0" end="100" delay="400" time="250" acceleration="-0.1" reversible="false">visible</animation>
+      <control>
+        <description>SUB ITEM 1</description>
+        <type>button</type>
+        <id>100001</id>
+        <label>#skin.CustomMenu.Items.Item10.SubItems.SubItem1.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item10</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item10.SubItems.SubItem1.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item10.SubItems.SubItem1.HyperlinkParameter</hyperlinkParameter>
+        <onleft>100003</onleft>
+        <onright>100002</onright>
+        <ondown>7777</ondown>
+        <onup>1909</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>!string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,0)+control.isvisible(100000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 2</description>
+        <type>button</type>
+        <id>100002</id>
+        <label>#skin.CustomMenu.Items.Item10.SubItems.SubItem2.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item10</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item10.SubItems.SubItem2.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item10.SubItems.SubItem2.HyperlinkParameter</hyperlinkParameter>
+        <onleft>100001</onleft>
+        <onright>100003</onright>
+        <ondown>7777</ondown>
+        <onup>1909</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,2)|string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,5)]+control.isvisible(100000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 3</description>
+        <type>button</type>
+        <id>100003</id>
+        <label>#skin.CustomMenu.Items.Item10.SubItems.SubItem3.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item10</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item10.SubItems.SubItem3.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item10.SubItems.SubItem3.HyperlinkParameter</hyperlinkParameter>
+        <onleft>100002</onleft>
+        <onright>100004</onright>
+        <ondown>7777</ondown>
+        <onup>1909</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,3)|string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,5)]+control.isvisible(100000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 4</description>
+        <type>button</type>
+        <id>100004</id>
+        <label>#skin.CustomMenu.Items.Item10.SubItems.SubItem4.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item10</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item10.SubItems.SubItem4.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item10.SubItems.SubItem4.HyperlinkParameter</hyperlinkParameter>
+        <onleft>100003</onleft>
+        <onright>100005</onright>
+        <ondown>7777</ondown>
+        <onup>1909</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>[string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,4)|string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,5)]+control.isvisible(100000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+      <control>
+        <description>SUB ITEM 5</description>
+        <type>button</type>
+        <id>100005</id>
+        <label>#skin.CustomMenu.Items.Item10.SubItems.SubItem5.Caption</label>
+        <font>font14tc</font>
+        <width>#skin.width.item10</width>
+        <hyperlink>#(cint(#skin.CustomMenu.Items.Item10.SubItems.SubItem5.Hyperlink))</hyperlink>
+        <hyperlinkParameter>#skin.CustomMenu.Items.Item10.SubItems.SubItem5.HyperlinkParameter</hyperlinkParameter>
+        <onleft>100004</onleft>
+        <onright>100001</onright>
+        <ondown>7777</ondown>
+        <onup>1909</onup>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>khaki</textcolor>
+        <visible>string.equals(#skin.CustomMenu.Items.Item10.SubItems.Count,5)+control.isvisible(100000)</visible>
+        <animation effect="zoom" start="100,100" end="120,120" time="50">focus</animation>
+        <animation effect="zoom" start="120,120" end="100,100" time="0">unfocus</animation>
+      </control>
+    </control>
+    <!--             End of Item10 Submenu Code            -->
+
+    <!--             End of Submenu Code            -->
+	</controls>
+</window>

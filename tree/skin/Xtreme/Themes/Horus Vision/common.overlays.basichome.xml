@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<!--  :: DUMMY / BACKGROUND ::  -->
+		<control>
+			<description>dummy (visible when music is playing)</description>
+			<type>label</type>
+			<id>3337</id>
+			<posX>3000</posX>
+			<label>#Play.Current.Album</label>
+			<visible>player.hasmedia+control.hastext(3337)</visible>
+		</control>
+		<control>
+			<description>dummy (visible when there is a next track)</description>
+			<type>label</type>
+			<id>3338</id>
+			<posX>2700</posX>
+			<label>#Play.Next.Title</label>
+			<visible>player.hasmedia+control.hastext(3338)</visible>
+		</control>
+		<control>
+			<description>Overlay bg</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>335</posY>
+			<width>423</width>
+			<height>290</height>
+			<texture>dialogprogressbg3.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>Overlay bg</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>332</posY>
+			<width>422</width>
+			<height>280</height>
+			<texture>dialogprogressbg3.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+
+		<!--  :: MUSIC OVERLAY ::  -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>137</posX>
+      <posY>189</posY>
+      <width>207</width>
+      <height>181</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">CDcase1.png</texture>
+      <visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+	  <control>
+			<description>music logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>164</posX>
+			<posY>199</posY>
+			<width>171</width>
+			<height>171</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>missing_Coverart.png</texture>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>music logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>164</posX>
+			<posY>199</posY>
+			<width>171</width>
+			<height>171</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>no</zoom>
+			<texture>#Play.Current.Thumb</texture>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>137</posX>
+      <posY>189</posY>
+      <width>207</width>
+      <height>181</height>
+      <texture>CDcase2.png</texture>
+      <visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+		<control>
+			<description>Selectable Button</description>
+			<type>button</type>
+			<id>0</id>
+			<posX>142</posX>
+			<posY>192</posY>
+			<width>207</width>
+			<height>186</height>
+			<textureFocus>thumbborder5.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>510</hyperlink>
+			<colordiffuse>f1ffffff</colordiffuse>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+   <control>
+      <description>Now Playing background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>21</posX>
+      <posY>285</posY>
+      <width>435</width>
+      <height>121</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Music_Playing.png</texture>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+    </control>
+   <control>
+      <description>music rectangle</description>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>165</posX>
+      <posY>324</posY>
+      <width>58</width>
+      <height>21</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+player.playing+!player.forwarding+!player.rewinding+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>165</posX>
+      <posY>324</posY>
+      <width>58</width>
+      <height>21</height>
+      <texture>logo_pause.png</texture>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+player.paused+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>165</posX>
+      <posY>324</posY>
+      <width>58</width>
+      <height>21</height>
+      <texture>logo_fastforward.png</texture>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+player.forwarding+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>165</posX>
+      <posY>324</posY>
+      <width>58</width>
+      <height>21</height>
+      <texture>logo_rewind.png</texture>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+player.rewinding+!control.isvisible(77777)</visible>
+    </control>
+
+		<control>
+			<description>artist info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>395</width>
+			<height>60</height>
+			<posX>45</posX>
+			<posY>402</posY>
+			<label>#Play.Current.Artist</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11tc</font>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>album info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>395</width>
+			<height>60</height>
+			<posX>45</posX>
+			<posY>429</posY>
+			<label>#Play.Current.Album</label>
+			<textcolor>khaki</textcolor>
+			<font>font12</font>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>title info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>395</width>
+			<height>60</height>
+			<posX>45</posX>
+			<posY>459</posY>
+			<label>#Play.Current.Title</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11tc</font>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>next song label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>213</width>
+			<height>60</height>
+			<posX>45</posX>
+			<posY>486</posY>
+			<label>#(L(209)):</label>
+			<textcolor>khaki</textcolor>
+			<font>font11</font>
+			<visible>player.hasmedia+control.isvisible(3337)+control.isvisible(3338)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>next song info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>45</posX>
+			<posY>506</posY>
+			<width>395</width>
+			<height>60</height>
+			<label>#Play.Next.Title</label>
+			<textcolor>ffFFFFFF</textcolor>
+			<font>font12</font>
+			<visible>player.hasmedia+control.isvisible(3337)+control.isvisible(3338)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+    <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>14</posX>
+      <posY>548</posY>
+      <width>420</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+		<control>
+			<description>play time / duration label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>423</width>
+			<height>60</height>
+			<posX>30</posX>
+			<posY>547</posY>
+			<label>#currentplaytime / #duration</label>
+      <textcolor>FFc0c0c0</textcolor>
+			<font>font13</font>
+			<align>center</align>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+    <control>
+      <description>progress background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>54</posX>
+      <posY>591</posY>
+      <width>375</width>
+      <height>27</height>
+      <texture>osdprogressback.png</texture>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>progress bar</description>
+      <type>progress</type>
+      <id>0</id>
+      <posX>43</posX>
+      <posY>593</posY>
+      <width>395</width>
+      <height>23</height>
+      <innerheight>16</innerheight>
+      <label>#percentage</label>
+      <visible>yes</visible>
+      <lefttexture>osd_progress_left.png</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+			<visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+    </control>
+
+		<!--  :: VIDEO OVERLAY ::  -->
+    <control>
+      <description>video rectangle</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>82</posX>
+      <posY>209</posY>
+      <width>319</width>
+      <height>210</height>
+      <texture>LCD_TV3.png</texture>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+		<control>
+			<description>video preview window</description>
+			<type>videowindow</type>
+			<id>99</id>
+			<posX>88</posX>
+			<posY>214</posY>
+			<width>307</width>
+			<height>174</height>
+			<action>18</action>
+			<onleft>1701</onleft>
+			<textureFocus>thumbborder5.png</textureFocus>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>Title</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>395</width>
+			<height>24</height>
+			<posX>45</posX>
+			<posY>416</posY>
+			<label>#Play.Current.Title</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11tc</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)+!string.equals(#Play.Current.Genre,)+!string.equals(#Play.Current.Year,)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>Title</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<width>395</width>
+			<height>93</height>
+			<posX>45</posX>
+			<posY>416</posY>
+			<label>#Play.Current.Title</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11tc</font>
+      <lineSpacing>0.75</lineSpacing>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)+string.equals(#Play.Current.Genre,)+string.equals(#Play.Current.Year,)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>Genre</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>395</width>
+			<height>24</height>
+			<posX>45</posX>
+			<posY>440</posY>
+			<label>#Play.Current.Genre</label>
+			<textcolor>khaki</textcolor>
+			<font>font12</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>Year</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>395</width>
+			<height>24</height>
+			<posX>45</posX>
+			<posY>470</posY>
+			<label>#Play.Current.Year</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11tc</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+     <control>
+      <description>Separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>14</posX>
+      <posY>510</posY>
+      <width>450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <visible>!control.isvisible(3337)+player.hasmedia+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+		<control>
+			<description>play time / duration label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>292</width>
+			<height>30</height>
+			<posX>127</posX>
+			<posY>525</posY>
+			<label>#currentplaytime / #duration</label>
+      <textcolor>FFc0c0c0</textcolor>
+			<font>font13</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+		</control>
+    <control>
+      <description>play logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>52</posX>
+      <posY>515</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>play_enabled.png</texture>
+      <visible>player.hasmedia+!control.isvisible(3337)+!player.paused+!player.forwarding+!player.rewinding+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>52</posX>
+      <posY>515</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>pause_enabled.png</texture>
+      <visible>player.paused+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>52</posX>
+      <posY>515</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>fastforward_enabled.png</texture>
+      <visible>player.forwarding+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>52</posX>
+      <posY>515</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>fastrew_enabled.png</texture>
+      <visible>player.rewinding+!control.isvisible(3337)+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+     <control>
+      <description>progress background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>53</posX>
+      <posY>575</posY>
+      <width>375</width>
+      <height>27</height>
+      <texture>osdprogressback.png</texture>
+      <visible>!control.isvisible(3337)+player.hasmedia+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>progress bar</description>
+      <type>progress</type>
+      <id>0</id>
+      <posX>42</posX>
+      <posY>577</posY>
+      <width>395</width>
+      <height>23</height>
+      <innerheight>16</innerheight>
+      <label>#percentage</label>
+      <visible>yes</visible>
+      <lefttexture>osd_progress_left.png</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <visible>!control.isvisible(3337)+player.hasmedia+!control.isvisible(110000)+!control.isvisible(210000)+!control.isvisible(77777)</visible>
+      <animation effect="fade" delay="200" time="300" reversible="false">visible</animation>
+      <animation effect="fade" time="300" reversible="false">hidden</animation>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+	</controls>
+</window>

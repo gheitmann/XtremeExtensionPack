@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<!-- OverlayLabel = "Latest added Movies" -->
+  <controls>
+    <!--     ***********************************************************************************************************  -->
+    <!--     *************************   INFOS ON BASIC HOME (RECENTLY ADDED)   ************************  -->
+    <!--     ***********************************************************************************************************  -->
+    <!--     **********************************************************************************************************  -->
+    <!--     *************************   RECENTLY ADDED - MOVING PICTURES   ****************************  -->
+    <!--     **********************************************************************************************************  -->
+    <!--             Latest Added MovingPictures Visibility Code            -->
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item1</description>
+      <type>label</type>
+      <id>100021</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1000)|control.isvisible(10000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item2</description>
+      <type>label</type>
+      <id>100022</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1001)|control.isvisible(20000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item3</description>
+      <type>label</type>
+      <id>100023</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1002)|control.isvisible(30000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item4</description>
+      <type>label</type>
+      <id>100024</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1003)|control.isvisible(40000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item5</description>
+      <type>label</type>
+      <id>100025</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1004)|control.isvisible(50000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item6</description>
+      <type>label</type>
+      <id>100026</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1005)|control.isvisible(60000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item7</description>
+      <type>label</type>
+      <id>100027</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item7.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1006)|control.isvisible(70000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item8</description>
+      <type>label</type>
+      <id>100028</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item8.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1007)|control.isvisible(80000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item9</description>
+      <type>label</type>
+      <id>100029</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item9.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1008)|control.isvisible(90000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures visibility on item10</description>
+      <type>label</type>
+      <id>100030</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Moving Pictures)+string.equals(#skin.CustomMenu.Items.Item10.Overlay,LatestMovingPictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[control.isvisible(1009)|control.isvisible(100000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added MovingPictures buttons focus</description>
+      <type>label</type>
+      <id>1000301</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)</visible>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>background for recently added files</description>
+      <type>image</type>
+      <id>98764</id>
+      <posX>1420</posX>
+      <posY>187</posY>
+      <width>500</width>
+      <height>525</height>
+      <texture>dialogprogressbg3.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[!string.equals(#latestMediaHandler.movingpicture.latest1.title,)|!string.equals(#latestMediaHandler.movingpicture.latest2.title,)|!string.equals(#latestMediaHandler.movingpicture.latest3.title,)]</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Updates label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1410</posX>
+      <posY>217</posY>
+      <width>510</width>
+      <label>4558</label>
+      <align>center</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[!string.equals(#latestMediaHandler.movingpicture.latest1.title,)|!string.equals(#latestMediaHandler.movingpicture.latest2.title,)|!string.equals(#latestMediaHandler.movingpicture.latest3.title,)]</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1432</posX>
+      <posY>443</posY>
+      <width>450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+[!string.equals(#latestMediaHandler.movingpicture.latest1.title,)|!string.equals(#latestMediaHandler.movingpicture.latest2.title,)|!string.equals(#latestMediaHandler.movingpicture.latest3.title,)]</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 1</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>445</posY>
+      <width>435</width>
+      <label>#latestMediaHandler.movingpicture.latest1.title</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest1.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 1</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>472</posY>
+      <width>435</width>
+      <height>67</height>
+      <label>#latestMediaHandler.movingpicture.latest1.genre</label>
+      <align>left</align>
+      <font>font11</font>
+      <lineSpacing>0.7</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest1.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 1</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>491</posY>
+      <width>455</width>
+      <height>67</height>
+      <label>#latestMediaHandler.movingpicture.latest1.year - #latestMediaHandler.movingpicture.latest1.runtimemin</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest1.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>ffB9CFC4</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 2</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>530</posY>
+      <width>435</width>
+      <label>#latestMediaHandler.movingpicture.latest2.title</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest2.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 2</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>557</posY>
+      <width>435</width>
+      <height>67</height>
+      <label>#latestMediaHandler.movingpicture.latest2.genre</label>
+      <align>left</align>
+      <font>font10</font>
+      <lineSpacing>0.7</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest2.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 2</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>576</posY>
+      <width>455</width>
+      <height>67</height>
+      <label>#latestMediaHandler.movingpicture.latest2.year - #latestMediaHandler.movingpicture.latest2.runtimemin</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest2.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>ffB9CFC4</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 3</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>613</posY>
+      <width>435</width>
+      <label>#latestMediaHandler.movingpicture.latest3.title</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest3.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 3</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>639</posY>
+      <width>435</width>
+      <height>67</height>
+      <label>#latestMediaHandler.movingpicture.latest3.genre</label>
+      <align>left</align>
+      <font>font10</font>
+      <lineSpacing>0.7</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest3.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Moving Pictures updates 3</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>658</posY>
+      <width>455</width>
+      <height>67</height>
+      <label>#latestMediaHandler.movingpicture.latest3.year - #latestMediaHandler.movingpicture.latest3.runtimemin</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)+!string.equals(#latestMediaHandler.movingpicture.latest3.title,)+!control.isvisible(1000301)</visible>
+      <textcolor>ffB9CFC4</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+
+    <control Style="BasicHomeFade">
+      <description>Cover1</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1458</posX>
+      <posY>247</posY>
+      <width>124</width>
+      <height>187</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#latestMediaHandler.movingpicture.latest1.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover2</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>247</posY>
+      <width>124</width>
+      <height>187</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#latestMediaHandler.movingpicture.latest2.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover3</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1752</posX>
+      <posY>247</posY>
+      <width>124</width>
+      <height>187</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#latestMediaHandler.movingpicture.latest3.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 1 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>442</posY>
+      <width>455</width>
+      <font>font12tc</font>
+      <textcolor>ivory</textcolor>
+      <label>#latestMediaHandler.movingpicture.latest1.title</label>
+      <visible>control.hasfocus(91919991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <type>image</type>
+      <id>0</id>
+      <width>277</width>
+      <height>27</height>
+      <posX>1447</posX>
+      <posY>475</posY>
+      <align>right</align>
+      <texture>star#latestMediaHandler.movingpicture.latest1.roundedRating.png</texture>
+      <visible>control.hasfocus(91919991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 1 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>495</posY>
+      <font>font12</font>
+      <textcolor>ffB9CFC4</textcolor>
+      <label>#(L(299)) #latestMediaHandler.movingpicture.latest1.runtime #(L(3004))</label>
+      <visible>control.hasfocus(91919991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 1 Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>530</posY>
+      <width>455</width>
+      <height>160</height>
+      <font>font12</font>
+      <textcolor>Ivory</textcolor>
+      <lineSpacing>0.62</lineSpacing>
+      <label>#latestMediaHandler.movingpicture.latest1.plot</label>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <visible>control.hasfocus(91919991)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 2 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>442</posY>
+      <width>455</width>
+      <font>font12tc</font>
+      <textcolor>ivory</textcolor>
+      <label>#latestMediaHandler.movingpicture.latest2.title</label>
+      <visible>control.hasfocus(91919992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <type>image</type>
+      <id>0</id>
+      <width>277</width>
+      <height>27</height>
+      <posX>1447</posX>
+      <posY>475</posY>
+      <align>right</align>
+      <texture>star#latestMediaHandler.movingpicture.latest2.roundedRating.png</texture>
+      <visible>control.hasfocus(91919992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 2 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>495</posY>
+      <font>font12</font>
+      <textcolor>ffB9CFC4</textcolor>
+      <label>#(L(299)) #latestMediaHandler.movingpicture.latest2.runtime #(L(3004))</label>
+      <visible>control.hasfocus(91919992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 2 Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>530</posY>
+      <width>455</width>
+      <height>160</height>
+      <font>font12</font>
+      <textcolor>Ivory</textcolor>
+      <lineSpacing>0.62</lineSpacing>
+      <label>#latestMediaHandler.movingpicture.latest2.plot</label>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <visible>control.hasfocus(91919992)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 3 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>442</posY>
+      <width>455</width>
+      <font>font12tc</font>
+      <textcolor>ivory</textcolor>
+      <label>#latestMediaHandler.movingpicture.latest3.title</label>
+      <visible>control.hasfocus(91919993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <type>image</type>
+      <id>0</id>
+      <width>277</width>
+      <height>27</height>
+      <posX>1447</posX>
+      <posY>475</posY>
+      <align>right</align>
+      <texture>star#latestMediaHandler.movingpicture.latest2.roundedRating.png</texture>
+      <visible>control.hasfocus(91919993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 3 Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>495</posY>
+      <font>font12</font>
+      <textcolor>ffB9CFC4</textcolor>
+      <label>#(L(299)) #latestMediaHandler.movingpicture.latest3.runtime #(L(3004))</label>
+      <visible>control.hasfocus(91919993)</visible>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Movies 3 Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>530</posY>
+      <width>455</width>
+      <height>160</height>
+      <font>font12</font>
+      <textcolor>Ivory</textcolor>
+      <lineSpacing>0.62</lineSpacing>
+      <label>#latestMediaHandler.movingpicture.latest3.plot</label>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <visible>control.hasfocus(91919993)</visible>
+    </control>
+
+    <control>
+      <description>Recent movies 1 Button</description>
+      <type>button</type>
+      <id>91919991</id>
+      <posX>1456</posX>
+      <posY>270</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919992</onright>
+      <onleft>91919993</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+!string.equals(#latestMediaHandler.movingpicture.latest1.title,)</visible>
+    </control>
+    <control>
+      <description>Recent movies 2 Button</description>
+      <type>button</type>
+      <id>91919992</id>
+      <posX>1603</posX>
+      <posY>270</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919993</onright>
+      <onleft>91919991</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+!string.equals(#latestMediaHandler.movingpicture.latest2.title,)</visible>
+    </control>
+    <control>
+      <description>Recent movies 3 Button</description>
+      <type>button</type>
+      <id>91919993</id>
+      <posX>1750</posX>
+      <posY>270</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919991</onright>
+      <onleft>91919992</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100021)|control.isvisible(100022)|control.isvisible(100023)|control.isvisible(100024)|control.isvisible(100025)|control.isvisible(100026)|control.isvisible(100027)|control.isvisible(100028)|control.isvisible(100029)|control.isvisible(100030)|control.isvisible(1000301)]+!string.equals(#latestMediaHandler.movingpicture.latest3.title,)</visible>
+    </control>
+  </controls>
+</window>

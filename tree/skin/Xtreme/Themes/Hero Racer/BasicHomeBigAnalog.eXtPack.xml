@@ -1,0 +1,651 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+    <!--                Extension Package               -->
+    <!--               Vision 1 Black Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision1B.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision1B_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision1B_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision1B_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 1 Black Clock           -->
+
+    <!--               Vision 1 White Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 1 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 1 White Clock           -->
+
+    <!--               Vision 2 Black Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 2 Black Clock           -->
+
+    <!--               Vision 2 White Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2W.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2W_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2W_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2W_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 2 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 2 White Clock           -->
+
+    <!--               Vision 3 Black Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision3B.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision3B_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision3B_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision3B_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 Black)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 3 Black Clock           -->
+
+    <!--               Vision 3 White Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision2B_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 3 White)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 3 White Clock           -->
+
+    <!--               Vision 4 Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision4.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 4)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision4_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 4)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision4_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 4)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision4_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 4)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 4 Clock           -->
+
+    <!--               Vision 5 Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision5.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 5)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision5_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 5)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision5_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 5)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Vision5_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Vision 5)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Vision 5 Clock           -->
+
+    <!--               Boss Clock               -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Boss.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Boss 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Boss_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Boss 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Boss_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Boss 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Boss_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Boss 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Boss Clock           -->
+
+    <!--               Calibre 1 Clock              -->
+    <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Calibre1.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Calibre 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Calibre1_min.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Calibre 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Calibre1_hour.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Calibre 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Calibre1_sec.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true">Conditional</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Calibre 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>Clock BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>622</posX>
+      <posY>249</posY>
+      <width>352</width>
+      <height>352</height>
+      <texture>AnaClocks\Calibre1_dot.png</texture>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+string.equals(#skin.biganalog.clock,Calibre 1)+!Control.isvisible(77777)</visible>
+    </control>
+    <!--           End Calibre 1 Clock           -->
+
+	</controls>
+</window>

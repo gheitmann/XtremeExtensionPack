@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<!-- OverlayLabel = "Latest added TV Series Episodes" -->
+  <controls>
+    <!--     ***********************************************************************************************************  -->
+    <!--     *************************   INFOS ON BASIC HOME (RECENTLY ADDED)   ************************  -->
+    <!--     ***********************************************************************************************************  -->
+    <!--     ***********************************************************************************************************  -->
+    <!--     ***************************   RECENTLY ADDED - MP TV Series   **********************************  -->
+    <!--     ***********************************************************************************************************  -->
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item1</description>
+      <type>label</type>
+      <id>100041</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1000)|control.isvisible(10000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item2</description>
+      <type>label</type>
+      <id>100042</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1001)|control.isvisible(20000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item3</description>
+      <type>label</type>
+      <id>100043</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1002)|control.isvisible(30000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item4</description>
+      <type>label</type>
+      <id>100044</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1003)|control.isvisible(40000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item5</description>
+      <type>label</type>
+      <id>100045</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1004)|control.isvisible(50000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item6</description>
+      <type>label</type>
+      <id>100046</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1005)|control.isvisible(60000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item7</description>
+      <type>label</type>
+      <id>100047</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item7.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1006)|control.isvisible(70000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item8</description>
+      <type>label</type>
+      <id>100048</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item8.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1007)|control.isvisible(80000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item9</description>
+      <type>label</type>
+      <id>100049</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item9.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1008)|control.isvisible(90000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries visibility on item10</description>
+      <type>label</type>
+      <id>100050</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item10.Overlay,LatestSeries)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[control.isvisible(1009)|control.isvisible(100000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added TVSeries buttons focus</description>
+      <type>label</type>
+      <id>1000501</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)</visible>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>background for recently added files</description>
+      <type>image</type>
+      <id>98765</id>
+      <posX>1420</posX>
+      <posY>185</posY>
+      <width>500</width>
+      <height>525</height>
+      <texture>dialogprogressbg3.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[!string.equals(#latestMediaHandler.tvseries.latest1.serieName,)|!string.equals(#latestMediaHandler.tvseries.latest2.serieName,)|!string.equals(#latestMediaHandler.tvseries.latest3.serieName,)]</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Updates label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1410</posX>
+      <posY>217</posY>
+      <width>510</width>
+      <label>4558</label>
+      <align>center</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[!string.equals(#latestMediaHandler.tvseries.latest1.serieName,)|!string.equals(#latestMediaHandler.tvseries.latest2.serieName,)|!string.equals(#latestMediaHandler.tvseries.latest3.serieName,)]</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1432</posX>
+      <posY>442</posY>
+      <width>450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+[!string.equals(#latestMediaHandler.tvseries.latest1.serieName,)|!string.equals(#latestMediaHandler.tvseries.latest2.serieName,)|!string.equals(#latestMediaHandler.tvseries.latest3.serieName,)]</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVSeries updates 1</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>446</posY>
+      <width>450</width>
+      <label>#latestMediaHandler.tvseries.latest1.serieName - #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex:</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+!string.equals(#latestMediaHandler.tvseries.latest1.serieName,)+!control.isvisible(1000501)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVSeries updates 1</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>468</posY>
+      <width>450</width>
+      <height>140</height>
+      <lineSpacing>0.5</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <label>#latestMediaHandler.tvseries.latest1.episodeName  (#latestMediaHandler.tvseries.latest1.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+!string.equals(#latestMediaHandler.tvseries.latest1.serieName,)+!control.isvisible(1000501)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>TVSeries updates 2</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>528</posY>
+      <width>450</width>
+      <label>#latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex:</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+!string.equals(#latestMediaHandler.tvseries.latest2.serieName,)+!control.isvisible(1000501)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVSeries updates 2</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>551</posY>
+      <width>450</width>
+      <height>140</height>
+      <lineSpacing>0.5</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <label>#latestMediaHandler.tvseries.latest2.episodeName  (#latestMediaHandler.tvseries.latest2.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+!string.equals(#latestMediaHandler.tvseries.latest2.serieName,)+!control.isvisible(1000501)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>TVSeries updates 3</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>611</posY>
+      <width>450</width>
+      <label>#latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex:</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+!string.equals(#latestMediaHandler.tvseries.latest3.serieName,)+!control.isvisible(1000501)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVSeries updates 3</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>633</posY>
+      <width>450</width>
+      <height>140</height>
+      <label>#latestMediaHandler.tvseries.latest3.episodeName  (#latestMediaHandler.tvseries.latest3.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <lineSpacing>0.5</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)+!string.equals(#latestMediaHandler.tvseries.latest3.serieName,)+!control.isvisible(1000501)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Cover1</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1458</posX>
+      <posY>247</posY>
+      <width>124</width>
+      <height>187</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#latestMediaHandler.tvseries.latest1.serieThumb</texture>
+      <shouldCache>true</shouldCache>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover2</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>247</posY>
+      <width>124</width>
+      <height>187</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#latestMediaHandler.tvseries.latest2.serieThumb</texture>
+      <shouldCache>true</shouldCache>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Cover3</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1752</posX>
+      <posY>247</posY>
+      <width>124</width>
+      <height>187</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>#latestMediaHandler.tvseries.latest3.serieThumb</texture>
+      <shouldCache>true</shouldCache>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+string.equals(#latestMediaHandler.tvseries.latest.enabled,true)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 1 Series and Season</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>442</posY>
+      <width>435</width>
+      <font>font13</font>
+      <textcolor>gainsboro</textcolor>
+      <label>#latestMediaHandler.tvseries.latest1.serieName - S#latestMediaHandler.tvseries.latest1.seasonIndexE#latestMediaHandler.tvseries.latest1.episodeIndex</label>
+      <visible>control.hasfocus(91919994)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 1 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>480</posY>
+      <width>435</width>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#latestMediaHandler.tvseries.latest1.episodeName</label>
+      <visible>control.hasfocus(91919994)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 1 Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>517</posY>
+      <width>435</width>
+      <height>156</height>
+      <font>font12</font>
+      <lineSpacing>0.6</lineSpacing>
+      <textcolor>Ivory</textcolor>
+      <label>#latestMediaHandler.tvseries.latest1.plot</label>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <seperator>---------------------------------------------------------------------------------------------------------</seperator>
+      <visible>control.hasfocus(91919994)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 2 Series and Season</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>442</posY>
+      <width>435</width>
+      <font>font13</font>
+      <textcolor>gainsboro</textcolor>
+      <label>#latestMediaHandler.tvseries.latest2.serieName - S#latestMediaHandler.tvseries.latest2.seasonIndexE#latestMediaHandler.tvseries.latest2.episodeIndex</label>
+      <visible>control.hasfocus(91919995)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 2 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>480</posY>
+      <width>435</width>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#latestMediaHandler.tvseries.latest2.episodeName</label>
+      <visible>control.hasfocus(91919995)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 2 Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>517</posY>
+      <width>435</width>
+      <height>156</height>
+      <font>font12</font>
+      <lineSpacing>0.6</lineSpacing>
+      <textcolor>Ivory</textcolor>
+      <label>#latestMediaHandler.tvseries.latest2.plot</label>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <seperator>---------------------------------------------------------------------------------------------------------</seperator>
+      <visible>control.hasfocus(91919995)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 3 Series and Season</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>442</posY>
+      <width>435</width>
+      <font>font13</font>
+      <textcolor>gainsboro</textcolor>
+      <label>#latestMediaHandler.tvseries.latest3.serieName - S#latestMediaHandler.tvseries.latest3.seasonIndexE#latestMediaHandler.tvseries.latest3.episodeIndex</label>
+      <visible>control.hasfocus(91919996)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 3 Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>480</posY>
+      <width>435</width>
+      <font>font11tc</font>
+      <textcolor>khaki</textcolor>
+      <label>#latestMediaHandler.tvseries.latest3.episodeName</label>
+      <visible>control.hasfocus(91919996)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Recent Episodes 3 Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>517</posY>
+      <width>435</width>
+      <height>156</height>
+      <font>font12</font>
+      <lineSpacing>0.6</lineSpacing>
+      <textcolor>Ivory</textcolor>
+      <label>#latestMediaHandler.tvseries.latest3.plot</label>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <seperator>---------------------------------------------------------------------------------------------------------</seperator>
+      <visible>control.hasfocus(91919996)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control>
+      <description>Recent Episodes 1 Button</description>
+      <type>button</type>
+      <id>91919994</id>
+      <posX>1456</posX>
+      <posY>270</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919995</onright>
+      <onleft>91919996</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+!string.equals(#latestMediaHandler.tvseries.latest1.episodeName,)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Recent Episodes 2 Button</description>
+      <type>button</type>
+      <id>91919995</id>
+      <posX>1603</posX>
+      <posY>270</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919996</onright>
+      <onleft>91919994</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+!string.equals(#latestMediaHandler.tvseries.latest2.episodeName,)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Recent Episodes 3 Button</description>
+      <type>button</type>
+      <id>91919996</id>
+      <posX>1750</posX>
+      <posY>270</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919994</onright>
+      <onleft>91919995</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100041)|control.isvisible(100042)|control.isvisible(100043)|control.isvisible(100044)|control.isvisible(100045)|control.isvisible(100046)|control.isvisible(100047)|control.isvisible(100048)|control.isvisible(100049)|control.isvisible(100050)|control.isvisible(1000501)]+!string.equals(#latestMediaHandler.tvseries.latest3.episodeName,)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+  </controls>
+</window>

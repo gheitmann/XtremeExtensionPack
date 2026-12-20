@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1480</posX>
+      <posY>18</posY>
+      <width>435</width>
+      <height>120</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Today Condition Icon</description>
+      <id>43002</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.TodayIconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1485</posX>
+      <posY>0</posY>
+      <height>139</height>
+      <width>150</width>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Time Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1725</posX>
+      <posY>3</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>migenie.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Hour</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1732</posX>
+      <posY>19</posY>
+      <width>90</width>
+      <height>75</height>
+      <label>#SkinInfo.Hour</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Minute</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1807</posX>
+      <posY>19</posY>
+      <width>90</width>
+      <height>75</height>
+      <label>#SkinInfo.MinuteLZ</label>
+      <font>font18</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1725</posX>
+      <posY>13</posY>
+      <width>180</width>
+      <label>#date</label>
+      <font>font8</font>
+      <align>center</align>
+      <textcolor>eeb0b0b0</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>condition</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1630</posX>
+      <posY>96</posY>
+      <width>270</width>
+      <height>75</height>
+      <font>font9</font>
+      <lineSpacing>0.8</lineSpacing>
+      <textalign>center</textalign>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>1</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <label>#WorldWeather.TodayCondition</label>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1635</posX>
+      <posY>22</posY>
+      <width>600</width>
+      <height>75</height>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <label>#WorldWeather.TodayTemperature</label>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Min Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1635</posX>
+      <posY>52</posY>
+      <label>Min</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <visible>plugin.isenabled(World Weather)+control.hasthumb(43002)</visible>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Min</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1680</posX>
+      <posY>52</posY>
+      <width>52</width>
+      <height>75</height>
+      <align>left</align>
+      <font>font9</font>
+      <label>#WorldWeather.ForecastDay0Low</label>
+      <visible>plugin.isenabled(World Weather)+control.hasthumb(43002)</visible>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Max Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1635</posX>
+      <posY>75</posY>
+      <label>Max</label>
+      <font>font9</font>
+      <textcolor>khaki</textcolor>
+      <visible>plugin.isenabled(World Weather)+control.hasthumb(43002)</visible>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Temperature Max</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1680</posX>
+      <posY>75</posY>
+      <width>52</width>
+      <height>75</height>
+      <align>left</align>
+      <font>font9</font>
+      <label>#WorldWeather.ForecastDay0High</label>
+      <textcolor>coral</textcolor>
+      <visible>plugin.isenabled(World Weather)+control.hasthumb(43002)</visible>
+      <animation effect="slide" start="400,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="400,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:247cc5a99427097705ef2782d3f81cc7-->
+

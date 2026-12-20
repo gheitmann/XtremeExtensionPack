@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>0</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#Skin.ActionNoFocus.texture:#(iif(#skin.topbar.transparent,'Action_nofocus_tr.png','Action_nofocus.png'))</define>
+  <define>#Skin.BarbackMyHome.texture:#(iif(#skin.topbar.transparent,'Barback_myhome_tr.png','Barback_myhome.png'))</define>
+  <autohidetopbar>yes</autohidetopbar>
+  <disabletopbar>true</disabletopbar>
+  <controls>
+    <control>
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1083</height>
+      <texture>background5.jpg</texture>
+    </control>
+    <control>
+      <description>BACKGROUND LOADING</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>LoadingBackdrop.png</texture>
+	    <animation effect="fade" start="0" end="150" time="500" delay="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Topbar background</description>
+      <type>image</type>
+      <id>1</id>
+      <width>495</width>
+      <height>160</height>
+      <texture>#Skin.BarbackMyHome.texture</texture>
+      <visible>string.equals(#skin.smallAnaclock.show,True)</visible>
+      <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Topbar background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>-170</posX>
+      <posY>0</posY>
+      <width>495</width>
+      <height>160</height>
+      <texture>#Skin.BarbackMyHome.texture</texture>
+      <visible>string.equals(#skin.smallAnaclock.show,False)</visible>
+      <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Topbar logo</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>4</posY>
+      <width>270</width>
+      <height>64</height>
+      <texture>myhome_logo.png</texture>
+      <visible>string.equals(#skin.smallAnaclock.show,True)</visible>
+      <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Topbar logo</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>4</posY>
+      <width>270</width>
+      <height>64</height>
+      <texture>myhome_logo.png</texture>
+      <visible>string.equals(#skin.smallAnaclock.show,False)</visible>
+      <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Background overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>30</posY>
+      <width>1922</width>
+      <height>1083</height>
+      <texture>Filmstrip_overlay2.png</texture>
+      <shouldCache>true</shouldCache>
+      <animation effect="fade" start="300" end="150" time="400" delay="1000">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="960,540" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Menu Background</description>
+      <type>image</type>
+      <id>99003</id>
+      <posX>-90</posX>
+      <posY>840</posY>
+      <width>2175</width>
+      <height>120</height>
+      <texture>Dock3.png</texture>
+      <shouldCache>true</shouldCache>
+      <animation effect="slide" end="0,300" time=" 250" acceleration=" -0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>Menu Sub Menu</description>
+      <type>image</type>
+      <id>99004</id>
+      <posX>0</posX>
+      <posY>958</posY>
+      <width>1920</width>
+      <height>126</height>
+      <texture>carbonfiber5.png</texture>
+      <animation effect="slide" end="0,300" time=" 250" acceleration=" -0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>TV LCD Background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>450</posX>
+      <posY>160</posY>
+      <width>1020</width>
+      <height>664</height>
+      <texture flipY="true" diffuse="Thumb_Mask2.png">Settings\LCD_TV2.png</texture>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="zoom" start="50,50" end="100,100" center="960,540" time="500">WindowOpen</animation>
+      <animation effect="zoom" start="100,100" end="1,1" center="960,540" time="500">WindowClose</animation>
+      <colordiffuse>eeffffff</colordiffuse>
+      <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(79999)</visible>
+    </control>
+    <control>
+      <description>Menu</description>
+      <type>menu</type>
+      <animation effect="fade" time="400" delay="400">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <id>50</id>
+      <posX>0</posX>
+      <posY>777</posY>
+      <width>1920</width>
+		  <horizontal>yes</horizontal>
+      <textcolor>ffffffff</textcolor>
+      <textColorNoFocus>60ffffff</textColorNoFocus>
+      <textAlign>center</textAlign>
+      <dimColor>80ffffff</dimColor>
+		  <buttonTextXOff>0</buttonTextXOff>
+		  <buttonTextYOff>67</buttonTextYOff>
+		  <buttonHeight>304</buttonHeight>
+		  <buttonWidth>384</buttonWidth>		
+		  <buttonOffset>0</buttonOffset>
+      <buttonFont>font14tc</buttonFont>
+      <spaceBetweenButtons>0</spaceBetweenButtons>
+      <numberOfButtons>5</numberOfButtons>
+      <textureButtonFocus>button_empty.png</textureButtonFocus>
+      <textureButtonNoFocus>buttonNF_empty.png</textureButtonNoFocus>
+      <hoverX>460</hoverX>
+      <hoverY>170</hoverY>
+      <hoverWidth>999</hoverWidth>
+      <hoverHeight>557</hoverHeight>
+      <hoverKeepAspectratio>no</hoverKeepAspectratio>
+      <scrollTime>100</scrollTime>
+      <scrollTimeMin>60</scrollTimeMin>
+      <textureBackground>-</textureBackground>
+      <onright>200</onright>
+      <onleft>200</onleft>
+      <onup>200</onup>
+      <ondown>200</ondown>
+      <hover/>
+      <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(79999)</visible>
+    </control>
+    <control>
+      <description>background overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>750</posY>
+      <width>1920</width>
+      <height>333</height>
+      <texture>Fanart_overlay2.png</texture>
+    </control>
+    <control>
+      <type>image</type>
+      <posX>90</posX>
+      <posY>697</posY>
+      <width>253</width>
+      <height>87</height>
+      <texture>mplogo.png</texture>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Skin Logo</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>735</posX>
+      <posY>2</posY>
+      <width>450</width>
+      <height>130</height>
+      <texture>Xtreme_Logo.png</texture>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>172</posX>
+      <posY>30</posY>
+      <width>270</width>
+      <height>45</height>
+      <label>#(iif(and(neq(L(102012), #currentmodule), neq(L(102002), #currentmodule), neq(L(100100), #currentmodule), neq(L(102015), #currentmodule)), #currentmodule, ' '))</label>
+      <font>font16tc</font>
+      <align>center</align>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#skin.smallAnaclock.show,True)</visible>
+      <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>30</posY>
+      <width>270</width>
+      <height>45</height>
+      <label>#(iif(and(neq(L(102012), #currentmodule), neq(L(102002), #currentmodule), neq(L(100100), #currentmodule), neq(L(102015), #currentmodule)), #currentmodule, ' '))</label>
+      <font>font16tc</font>
+      <align>center</align>
+      <textcolor>khaki</textcolor>
+      <visible>string.equals(#skin.smallAnaclock.show,False)</visible>
+      <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+    </control>
+
+		<!-- TOP BUTTONS -->
+    <control>
+      <description>Exit Menu Indicator</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>480</posX>
+      <posY>0</posY>
+      <width>960</width>
+      <height>33</height>
+      <texture>ExitMenu_Indicator.png</texture>
+      <visible>!Control.HasFocus(200)+!Control.HasFocus(16)+!Control.HasFocus(17)+!Control.HasFocus(18)+!Control.HasFocus(19)</visible>
+      <animation effect="slide" start="0,-600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,-600" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+			<animation effect="slide" tween="circle" easing="out" time="250" start="0,-45" reversible="false">visible</animation>
+			<animation effect="slide" tween="circle" easing="out" time="250" end="0,-45" reversible="false">hidden</animation>
+    </control>
+		<control>
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<defaultcontrol>200</defaultcontrol>
+			<onexit>0</onexit>
+			<buttonX>890</buttonX>
+			<buttonY>0</buttonY>
+      <buttonwidth>140</buttonwidth>
+      <buttonheight>20</buttonheight>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+      <width>1920</width>
+      <height>135</height>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="slide" tween="circle" easing="out" time="250" start="0,-45" reversible="false">visible</animation>
+			<animation effect="fade" time="250" start="75" reversible="false">visible</animation>
+			<animation effect="slide" tween="circle" easing="out" time="250" end="0,-45" reversible="false">hidden</animation>
+			<animation effect="fade" time="250" end="75" reversible="false">hidden</animation>
+      <animation effect="slide" start="0,-600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,-600" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+			<control>
+				<type>image</type>
+				<id>0</id>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>1920</width>
+        <height>160</height>
+				<texture>ExitMenu_backslide.png</texture>
+				<colordiffuse>d0ffffff</colordiffuse>
+        <visible>[Control.HasFocus(200)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)]+!Control.HasFocus(50)</visible>
+			  <animation effect="slide" tween="circle" easing="out" time="250" start="0,-45" reversible="false">visible</animation>
+			  <animation effect="fade" time="250" start="75" reversible="false">visible</animation>
+			  <animation effect="slide" tween="circle" easing="out" time="250" end="0,-45" reversible="false">hidden</animation>
+			  <animation effect="fade" time="250" end="75" reversible="false">hidden</animation>
+        <animation effect="slide" start="0,-600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+        <animation effect="slide" end="0,-600" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+			</control>
+			<control>
+				<description>group element</description>
+				<type>group</type>
+        <visible>[Control.HasFocus(200)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)]</visible>
+				<control>
+					<description>exit button</description>
+					<type>button</type>
+					<id>200</id>
+					<posX>675</posX>
+					<posY>27</posY>
+					<width>90</width>
+					<height>90</height>
+					<textureFocus>exit_button_focus.png</textureFocus>
+					<textureNoFocus>exit_button.png</textureNoFocus>
+					<label>4517</label>
+					<textXOff>4500</textXOff>
+					<action>97</action>
+					<onleft>19</onleft>
+					<onright>16</onright>
+					<onup>200</onup>
+					<ondown>50</ondown>
+          <animation effect="fade" time="400">WindowOpen</animation>
+          <animation effect="fade" time="50">WindowClose</animation>
+          <animation effect="zoom" start="100,100" end="125,125" center="0,0" time="400" acceleration="-0.9" reversible="false">focus</animation>
+          <animation effect="zoom" start="125,125" end="100,100" center="0,0" time="400" acceleration="-0.9" reversible="false">unfocus</animation>
+				</control>
+				<control>
+					<description>shutdown button</description>
+					<type>button</type>
+					<id>16</id>
+					<posX>795</posX>
+					<posY>27</posY>
+					<width>90</width>
+					<height>90</height>
+					<textureFocus>shutdown_button_focus.png</textureFocus>
+					<textureNoFocus>shutdown_button.png</textureNoFocus>
+					<label>1030</label>
+					<textXOff>4500</textXOff>
+					<action>99</action>
+					<onleft>200</onleft>
+					<onright>17</onright>
+					<onup>16</onup>
+					<ondown>50</ondown>
+          <animation effect="fade" time="400">WindowOpen</animation>
+          <animation effect="fade" time="50">WindowClose</animation>
+          <animation effect="zoom" start="100,100" end="125,125" center="0,0" time="400" acceleration="-0.9" reversible="false">focus</animation>
+          <animation effect="zoom" start="125,125" end="100,100" center="0,0" time="400" acceleration="-0.9" reversible="false">unfocus</animation>
+				</control>
+				<control>
+					<description>restart button</description>
+					<type>button</type>
+					<id>17</id>
+					<posX>915</posX>
+					<posY>27</posY>
+					<width>90</width>
+					<height>90</height>
+					<textureFocus>restart_button_focus.png</textureFocus>
+					<textureNoFocus>restart_button.png</textureNoFocus>
+					<label>200087</label>
+					<textXOff>4500</textXOff>
+					<action>196250</action>
+					<onleft>16</onleft>
+					<onright>18</onright>
+					<onup>17</onup>
+					<ondown>50</ondown>
+          <animation effect="fade" time="400">WindowOpen</animation>
+          <animation effect="fade" time="50">WindowClose</animation>
+          <animation effect="zoom" start="100,100" end="125,125" center="0,0" time="400" acceleration="-0.9" reversible="false">focus</animation>
+          <animation effect="zoom" start="125,125" end="100,100" center="0,0" time="400" acceleration="-0.9" reversible="false">unfocus</animation>
+				</control>
+				<control>
+					<description>home button</description>
+					<type>button</type>
+					<id>18</id>
+					<posX>1035</posX>
+					<posY>27</posY>
+					<width>90</width>
+					<height>90</height>
+					<textureFocus>home_button_focus.png</textureFocus>
+					<textureNoFocus>home_button.png</textureNoFocus>
+					<label>2143</label>
+					<textXOff>6750</textXOff>
+					<action>115</action>
+					<onleft>17</onleft>
+					<onright>19</onright>
+					<onup>18</onup>
+					<ondown>50</ondown>
+          <animation effect="fade" time="400">WindowOpen</animation>
+          <animation effect="fade" time="50">WindowClose</animation>
+          <animation effect="zoom" start="100,100" end="125,125" center="0,0" time="400" acceleration="-0.9" reversible="false">focus</animation>
+          <animation effect="zoom" start="125,125" end="100,100" center="0,0" time="400" acceleration="-0.9" reversible="false">unfocus</animation>
+				</control>
+				<control>
+					<description>settings button</description>
+					<type>button</type>
+					<id>19</id>
+					<posX>1155</posX>
+					<posY>27</posY>
+					<width>90</width>
+					<height>90</height>
+					<textureFocus>settings_button_focus.png</textureFocus>
+					<textureNoFocus>settings_button.png</textureNoFocus>
+					<textXOff>4500</textXOff>
+          <hyperlink>4</hyperlink>
+					<onleft>18</onleft>
+					<onright>200</onright>
+					<onup>19</onup>
+					<ondown>50</ondown>
+          <animation effect="fade" time="400">WindowOpen</animation>
+          <animation effect="fade" time="50">WindowClose</animation>
+          <animation effect="zoom" start="100,100" end="125,125" center="0,0" time="400" acceleration="-0.9" reversible="false">focus</animation>
+          <animation effect="zoom" start="125,125" end="100,100" center="0,0" time="400" acceleration="-0.9" reversible="false">unfocus</animation>
+				</control>
+			</control>
+		</control>
+
+
+    <control>
+      <description>Exit Overlay</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>black.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <animation effect="fade" start="200" end="100" time="50">WindowClose</animation>
+      <animation effect="fade" start="30" end="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="100" end="0" time="400" reversible="false">Hidden</animation>
+      <visible>Control.HasFocus(200)|Control.HasFocus(16)|Control.HasFocus(17)|Control.HasFocus(18)|Control.HasFocus(19)</visible>
+    </control>
+    <control>
+      <description>Exit Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>440</posY>
+      <width>1920</width>
+      <height>20</height>
+      <align>center</align>
+      <font>font24tc</font>
+      <label>#(L(1057))</label>
+      <visible allowhiddenfocus="true">Control.HasFocus(200)</visible>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="fade" time="250" delay="100">Visible</animation>
+    </control>
+    <control>
+      <description>Restart Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>440</posY>
+      <width>1920</width>
+      <height>20</height>
+      <align>center</align>
+      <font>font24tc</font>
+      <label>#SkinTranslation.Translations.SystemRestart.Label</label>
+      <visible>Control.HasFocus(16)</visible>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="fade" time="250" delay="100">Visible</animation>
+    </control>
+    <control>
+      <description>Shutdown Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>440</posY>
+      <width>1920</width>
+      <height>20</height>
+      <align>center</align>
+      <font>font24tc</font>
+      <label>#SkinTranslation.Translations.ExitShutdownMenu.Label</label>
+      <visible>Control.HasFocus(17)</visible>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="fade" time="250" delay="100">Visible</animation>
+    </control>
+    <control>
+      <description>Chage Home Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>440</posY>
+      <width>1920</width>
+      <height>20</height>
+      <align>center</align>
+      <font>font24tc</font>
+      <label>#SkinTranslation.Translations.SwitchToBasicMenu.Label</label>
+      <visible>Control.HasFocus(18)</visible>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="fade" time="250" delay="100">Visible</animation>
+    </control>
+    <control>
+      <description>Settings Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>440</posY>
+      <width>1920</width>
+      <height>20</height>
+      <align>center</align>
+      <font>font24tc</font>
+      <label>#(L(100004))</label>
+      <visible>Control.HasFocus(19)</visible>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="fade" time="250" delay="100">Visible</animation>
+    </control>
+
+    <include condition="#(eq(#skin.smallAnaclock.show,'True'))">myHome.common.time.xml</include>
+    <include condition="#(eq(#skin.smallAnaclock.show,'True'))">myHome.common.time.eXtPack.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Hero Style')))">common.weather.topright.hero.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'LG 3D Style')))">common.weather.topright.lg3d.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Samurize Style')))">common.weather.topright.samurize.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Galaxy Style')))">common.weather.topright.galaxy.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'Ascend Style')))">common.weather.topright.ascend.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP1 Style')))">common.weather.topright.XXP1.xml</include>
+    <include condition="#(and(eq(#skin.toprightWclock.show,'True'),eq(#skin.topright.wclockType,'XXP2 Style')))">common.weather.topright.XXP2.xml</include>
+
+    <control>
+      <description>Rss background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>37</posX>
+      <posY>1020</posY>
+      <width>1882</width>
+      <height>60</height>
+      <texture>rss_background2.png</texture>
+      <animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,100" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <visible>plugin.isenabled(InfoService)+!string.equals(#infoservice.feed.titles,)</visible>
+    </control>
+    <control>
+      <description>RSS Items</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <width>1797</width>
+      <height>75</height>
+      <posY>1035</posY>
+      <posX>122</posX>
+      <font>font14b</font>
+      <textcolor>ff414141</textcolor>
+      <label>#infoservice.feed.titles</label>
+      <wrapString> *** </wrapString>
+      <animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,100" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <visible>plugin.isenabled(InfoService)</visible>
+    </control>
+    <control>
+      <description>Rss Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>7</posX>
+      <posY>1018</posY>
+      <width>117</width>
+      <height>67</height>
+      <texture>newspaper.png</texture>
+      <animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,100" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <visible>plugin.isenabled(InfoService)+!string.equals(#infoservice.feed.titles,)</visible>
+    </control>
+    <import>common.overlays.myhome.xml</import>
+  </controls>
+ </window>

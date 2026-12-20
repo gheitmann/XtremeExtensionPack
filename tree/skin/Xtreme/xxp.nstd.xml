@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <disabletopbar>true</disabletopbar>
+  <autohidetopbar>yes</autohidetopbar>
+  <define property="true" evaluateNow="true">#Skin.extpack.installed:True</define>
+  <controls>
+    <control>
+      <description>eXtension Pack Text</description>
+      <type>label</type>
+      <id>191919</id>
+      <posX>2000</posX>
+      <posY>2000</posY>
+      <width>360</width>
+      <height>30</height>
+      <label>Xtreme eXtension Pack v1.3.0.0</label>
+      <font>font13</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+    </control>
+
+    <control>
+      <description>Skin Info Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>555</posX>
+      <posY>237</posY>
+      <label>+ eXtension Pack v1.3.0.0</label>
+      <textcolor>ff99FFDD</textcolor>
+      <visible>window.isvisible(7982)</visible>
+      <animation effect="slide" start="-1200,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-1200,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

@@ -1,0 +1,1721 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+    <control>
+      <description>BG When No Data available</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>630</posX>
+      <posY>90</posY>
+      <width>678</width>
+      <height>414</height>
+      <texture>Weather\LG3DWeather\na.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.Location,)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Forecast BGs Group</description>
+      <type>group</type>
+      <dimColor>0xffffffff</dimColor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+      <control>
+        <description>TODAY BG</description>
+        <posX>630</posX>
+        <posY>90</posY>
+        <type>image</type>
+        <id>6777</id>
+        <width>678</width>
+        <height>414</height>
+        <texture>Weather\LG3DWeather\#WorldWeather.TodayIconNumber.png</texture>
+        <shouldCache>true</shouldCache>
+      </control>
+    <control>
+      <description>Hour</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>640</posX>
+      <posY>217</posY>
+      <width>262</width>
+      <height>247</height>
+      <label>#SkinInfo.Hour</label>
+      <font>font52</font>
+      <align>center</align>
+      <valign>middle</valign>
+      <textcolor>131313</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Minute</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>804</posX>
+      <posY>213</posY>
+      <width>255</width>
+      <height>247</height>
+      <label>#SkinInfo.MinuteLZ</label>
+      <font>font48</font>
+      <align>center</align>
+      <valign>middle</valign>
+      <textcolor>131313</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="rotate" end="1" time="0">WindowOpen</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <!--control>
+      <description>Time</description>
+      <type>label</type>
+      <id>0</id>
+      <id>567</id>
+      <posX>1188</posX>
+      <posY>195</posY>
+      <label>#(string.ltrim(string.ltrim(#time,'0,1,2,3,4,5,6,7,8,9,:,.')))</label>
+      <font>font12tc</font>
+      <align>right</align>
+      <textcolor>131313</textcolor>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control-->
+    <control>
+      <description>TODAY TEMP</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1245</posX>
+      <posY>360</posY>
+      <align>right</align>
+      <label>#WorldWeather.TodayTemperature</label>
+      <font>font28tc</font>
+      <textcolor>white</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>0</id>
+      <id>567</id>
+      <posX>600</posX>
+      <posY>225</posY>
+      <width>495</width>
+      <height>24</height>
+      <label>#date</label>
+      <font>font12</font>
+      <align>center</align>
+      <textcolor>ivory</textcolor>
+      <shadowAngle>180</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+      <control>
+        <description>Current Conditions BG</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>630</posX>
+        <posY>90</posY>
+        <width>678</width>
+        <height>547</height>
+        <texture>CurrentConditionsBackdrop.png</texture>
+        <colordiffuse>ccffffff</colordiffuse>
+        <shouldCache>true</shouldCache>
+      </control>
+      <control>
+        <description>TODAY GENERAL WEATHER</description>
+        <type>textbox</type>
+        <id>0</id>
+        <posX>637</posX>
+        <posY>499</posY>
+        <width>630</width>
+        <height>150</height>
+        <font>font18</font>
+        <lineSpacing>0.8</lineSpacing>
+        <textalign>center</textalign>
+        <textcolor>white</textcolor>
+        <label>#WorldWeather.TodayCondition</label>
+      </control>
+
+      <control>
+        <description>Dashboard BG</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>75</posX>
+        <posY>90</posY>
+        <width>678</width>
+        <height>547</height>
+        <texture>WDashboardBackdrop.png</texture>
+        <colordiffuse>ccffffff</colordiffuse>
+        <shouldCache>true</shouldCache>
+      </control>
+    <control>
+      <description>Feels Like Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>135</posX>
+      <posY>427</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>WorldWeather\FeelsLike.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.Provider,Foreca)|string.equals(#WorldWeather.Provider,accuweather)|string.equals(#WorldWeather.Provider,weather underground)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Feels Like Temperature</description>
+      <type>label</type>
+      <id>28</id>
+      <posX>213</posX>
+      <posY>432</posY>
+      <align>left</align>
+      <label>#WorldWeather.TodayTemperatureFeelsLike</label>
+      <font>font24tc</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.Provider,Foreca)|string.equals(#WorldWeather.Provider,accuweather)|string.equals(#WorldWeather.Provider,weather underground)]</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Dew Point Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>135</posX>
+      <posY>427</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>WorldWeather\DewPoint.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.Provider,Foreca)+!string.equals(#WorldWeather.Provider,accuweather)+!string.equals(#WorldWeather.Provider,weather underground)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Dew Point Temperature</description>
+      <type>label</type>
+      <id>28</id>
+      <posX>213</posX>
+      <posY>432</posY>
+      <align>left</align>
+      <label>#WorldWeather.TodayDewPoint</label>
+      <font>font24tc</font>
+      <textcolor>ff87CEEB</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.Provider,Foreca)+!string.equals(#WorldWeather.Provider,accuweather)+!string.equals(#WorldWeather.Provider,weather underground)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+
+    <control>
+      <description>Humidity Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>135</posX>
+      <posY>525</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>WorldWeather\Humidity.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>current humidity value</description>
+      <type>label</type>
+      <id>28</id>
+      <posX>210</posX>
+      <posY>535</posY>
+      <align>left</align>
+      <label>#WorldWeather.TodayHumidity</label>
+      <font>font16tc</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Barometric Pressure Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>330</posX>
+      <posY>525</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>WorldWeather\Barometer.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.Provider,Foreca)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Dew Point Icon (Foreca)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>330</posX>
+      <posY>525</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>WorldWeather\DewPoint.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.Provider,Foreca)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Barometric Pressure</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>397</posX>
+      <posY>526</posY>
+      <label>#WorldWeather.TodayPressure</label>
+      <width>105</width>
+      <height>90</height>
+      <font>font14</font>
+      <lineSpacing>0.6</lineSpacing>
+      <textcolor>white</textcolor>
+      <textalign>center</textalign>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.Provider,Foreca)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+   </control>
+    <control>
+      <description>Dew Point Value (Foreca)</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>535</posY>
+      <label>#WorldWeather.TodayDewPoint</label>
+      <width>150</width>
+      <height>30</height>
+      <font>font16tc</font>
+      <textcolor>white</textcolor>
+      <textalign>center</textalign>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.Provider,Foreca)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+   </control>
+    <control>
+      <description>Wind Icon (World Weather Lite)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>390</posX>
+      <posY>390</posY>
+      <width>112</width>
+      <height>112</height>
+      <texture>WorldWeather\Condition\stormwarning.png</texture>
+      <visible>plugin.isenabled(World Weather Lite)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>current wind direction label (World Weather Lite)</description>
+      <type>fadelabel</type>
+      <id>26</id>
+      <posX>382</posX>
+      <posY>450</posY>
+	    <width>150</width>
+	    <height>24</height>
+      <align>center</align>
+	    <label>#WorldWeather.TodayWindDirection</label>
+      <font>font14tc</font>
+      <textcolor>White</textcolor>
+      <visible>plugin.isenabled(World Weather Lite)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>current wind speed label (World Weather Lite)</description>
+      <type>fadelabel</type>
+      <id>26</id>
+      <posX>382</posX>
+      <posY>480</posY>
+	    <width>150</width>
+	    <height>24</height>
+      <align>center</align>
+	    <label>#WorldWeather.TodayWindSpeed</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>plugin.isenabled(World Weather Lite)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Wind Direction Compass</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>345</posX>
+      <posY>315</posY>
+      <width>180</width>
+      <height>180</height>
+      <texture>#WorldWeather.TodayWindDirectionImage</texture>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>current wind label</description>
+      <type>fadelabel</type>
+      <id>26</id>
+      <posX>345</posX>
+      <posY>495</posY>
+	    <width>180</width>
+	    <height>24</height>
+      <align>center</align>
+	    <label>#WorldWeather.TodayWindSpeed</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)</visible>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <!-- ***** Day 1 Weather ***** -->
+    <control>
+      <description>Day 1 Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>33</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>aaffffff</colordiffuse>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 ICON</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.ForecastDay0IconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1410</posX>
+      <posY>15</posY>
+      <height>139</height>
+      <width>150</width>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>42</posY>
+      <width>300</width>
+      <height>21</height>
+      <align>center</align>
+      <label>6030</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>66</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>69</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN VALUES</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>69</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay0Low</label>
+      <font>font10</font>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1717</posX>
+      <posY>69</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1777</posX>
+      <posY>69</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay0High</label>
+      <font>font10</font>
+      <textcolor>coral</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>97</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 AM WEATHER</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>99</posY>
+      <width>297</width>
+      <height>75</height>
+      <lineSpacing>0.8</lineSpacing>
+      <label>#WorldWeather.ForecastDay0Condition</label>
+      <font>font10</font>
+      <textalign>center</textalign>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <!-- ***** Day 2 Weather ***** -->
+    <control>
+      <description>Day 2 Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>160</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 ICON</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.ForecastDay1IconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1410</posX>
+      <posY>142</posY>
+      <height>139</height>
+      <width>150</width>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>169</posY>
+      <width>300</width>
+      <height>21</height>
+      <align>center</align>
+      <label>6031</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>193</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>196</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>196</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay1Low</label>
+      <font>font10</font>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1717</posX>
+      <posY>196</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1777</posX>
+      <posY>196</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay1High</label>
+      <font>font10</font>
+      <textcolor>coral</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>225</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 AM WEATHER</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>226</posY>
+      <width>297</width>
+      <height>75</height>
+      <label>#WorldWeather.ForecastDay1Condition</label>
+      <font>font10</font>
+      <textalign>center</textalign>
+      <llineSpacing>0.8</llineSpacing>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <!-- ***** Day 3 Weather ***** -->
+    <control>
+      <description>Day 3 Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>288</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 ICON</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.ForecastDay2IconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1410</posX>
+      <posY>270</posY>
+      <height>139</height>
+      <width>150</width>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>297</posY>
+      <width>300</width>
+      <height>21</height>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay2Day</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>321</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>324</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MIN VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>324</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay2Low</label>
+      <font>font10</font>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1717</posX>
+      <posY>324</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1777</posX>
+      <posY>324</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay2High</label>
+      <font>font10</font>
+      <textcolor>coral</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>352</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 3 AM WEATHER</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>354</posY>
+      <width>297</width>
+      <height>75</height>
+      <label>#WorldWeather.ForecastDay2Condition</label>
+      <font>font10</font>
+      <textalign>center</textalign>
+      <lineSpacing>0.8</lineSpacing>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <!-- ***** Day 4 Weather ***** -->
+    <control>
+      <description>Day 4 Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>415</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 ICON</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.ForecastDay3IconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1410</posX>
+      <posY>397</posY>
+      <height>139</height>
+      <width>150</width>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>424</posY>
+      <width>300</width>
+      <height>21</height>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay3Day</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>448</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>451</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MIN VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>451</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay3Low</label>
+      <font>font11</font>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1717</posX>
+      <posY>451</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1777</posX>
+      <posY>451</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay3High</label>
+      <font>font11</font>
+      <textcolor>coral</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>480</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 4 AM WEATHER</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>481</posY>
+      <width>297</width>
+      <height>90</height>
+      <label>#WorldWeather.ForecastDay3Condition</label>
+      <font>font10</font>
+      <textalign>center</textalign>
+      <lineSpacing>0.8</lineSpacing>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <!-- ***** Day 5 Weather ***** -->
+    <control>
+      <description>Day 5 Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>543</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 5 ICON</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.ForecastDay4IconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1410</posX>
+      <posY>525</posY>
+      <height>139</height>
+      <width>150</width>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 5 LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>552</posY>
+      <width>300</width>
+      <height>21</height>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay4Day</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>576</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 5 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>579</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 5 MIN VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>579</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay4Low</label>
+      <font>font10</font>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 5 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1717</posX>
+      <posY>579</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 5 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1777</posX>
+      <posY>579</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay4High</label>
+      <font>font10</font>
+      <textcolor>coral</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>607</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 5 AM WEATHER</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>609</posY>
+      <width>297</width>
+      <height>90</height>
+      <label>#WorldWeather.ForecastDay4Condition</label>
+      <font>font10</font>
+      <textalign>center</textalign>
+      <lineSpacing>0.8</lineSpacing>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+!string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+
+   <control>
+      <description>MoonPhase Backdrop Banner</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1414</posX>
+      <posY>550</posY>
+      <width>469</width>
+      <height>105</height>
+      <texture>WorldWeather\Moon\BackBanner.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+   </control>
+    <control>
+      <description>Moonphase icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1425</posX>
+      <posY>529</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>#WorldWeather.LocationMoonPhaseImage</texture>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>current moonphase static label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>544</posY>
+      <label>#WorldWeather.TranslationMoonPhase</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1485</posX>
+      <posY>576</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>current moonphase label</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>574</posY>
+      <width>292</width>
+      <label>#WorldWeather.LocationMoonPhase</label>
+      <font>font14</font>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+string.equals(#WorldWeather.ForecastProvider,PreviMeteo)+!string.equals(#WorldWeather.ForecastProvider,weather2)+!string.equals(#WorldWeather.ForecastProvider,Yahoo)</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+    </control>
+
+    <!-- ***** FORECAST DATA FOR WEATHER2 AND YAHOO ***** -->
+    <!-- ***** Day 1 Weather ***** -->
+    <control>
+      <description>Day 1 Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>243</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 ICON</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.ForecastDay0IconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1410</posX>
+      <posY>225</posY>
+      <height>139</height>
+      <width>150</width>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>252</posY>
+      <width>300</width>
+      <height>21</height>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay0Day</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>276</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>279</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MIN VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>279</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay0Low</label>
+      <font>font10</font>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1717</posX>
+      <posY>279</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1777</posX>
+      <posY>279</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay0High</label>
+      <font>font10</font>
+      <textcolor>coral</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>307</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 1 AM WEATHER</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>309</posY>
+      <width>297</width>
+      <height>75</height>
+      <label>#WorldWeather.ForecastDay0Condition</label>
+      <font>font10</font>
+      <textalign>center</textalign>
+      <lineSpacing>0.8</lineSpacing>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <!-- ***** Day 2 Weather ***** -->
+    <control>
+      <description>Day 2 Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>370</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 ICON</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>Weather\SamurizeWeather\#WorldWeather.ForecastDay1IconNumber.png</texture>
+      <shouldCache>true</shouldCache>
+      <posX>1410</posX>
+      <posY>352</posY>
+      <height>139</height>
+      <width>150</width>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>379</posY>
+      <width>300</width>
+      <height>21</height>
+      <align>center</align>
+      <label>#WorldWeather.ForecastDay1Day</label>
+      <font>font11</font>
+      <textcolor>White</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>403</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>406</posY>
+      <label>MIN</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MIN VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>406</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay1Low</label>
+      <font>font11</font>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX LABEL</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1717</posX>
+      <posY>406</posY>
+      <label>MAX</label>
+      <font>font10</font>
+      <textcolor>khaki</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 MAX VALUE</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1777</posX>
+      <posY>406</posY>
+      <align>left</align>
+      <label>#WorldWeather.ForecastDay1High</label>
+      <font>font11</font>
+      <textcolor>coral</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1545</posX>
+      <posY>435</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>DAY 2 AM WEATHER</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>436</posY>
+      <width>297</width>
+      <height>90</height>
+      <label>#WorldWeather.ForecastDay1Condition</label>
+      <font>font10</font>
+      <textalign>center</textalign>
+      <lineSpacing>0.8</lineSpacing>
+      <textcolor>white</textcolor>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <!-- ***** Moon Phase Panel ***** -->
+    <control>
+      <description>Moon Phase Backdrop</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1405</posX>
+      <posY>498</posY>
+      <width>480</width>
+      <height>117</height>
+      <texture>ForecastBackdrop.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+   <control>
+      <description>MoonPhase Backdrop Banner</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1414</posX>
+      <posY>505</posY>
+      <width>469</width>
+      <height>105</height>
+      <texture>WorldWeather\Moon\BackBanner.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+   </control>
+    <control>
+      <description>Moonphase icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1425</posX>
+      <posY>484</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>#WorldWeather.LocationMoonPhaseImage</texture>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>current moonphase static label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>499</posY>
+      <label>#WorldWeather.TranslationMoonPhase</label>
+      <font>font12</font>
+      <textcolor>khaki</textcolor>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>horizontal separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1485</posX>
+      <posY>531</posY>
+      <width>330</width>
+      <height>3</height>
+      <texture>seperator.png</texture>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="400" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>current moonphase label</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>529</posY>
+      <width>292</width>
+      <label>#WorldWeather.LocationMoonPhase</label>
+      <font>font14</font>
+      <visible>plugin.isenabled(World Weather)+[Control.HasFocus(1703)|Control.HasFocus(1803)|control.isvisible(1203)]+!control.isvisible(11111)+[string.equals(#WorldWeather.ForecastProvider,weather2)|string.equals(#WorldWeather.ForecastProvider,Yahoo)]</visible>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">Hidden</animation>
+      <animation effect="fade" start="20" end="100" delay="100" time="200" reversible="false">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="200" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="200" reversible="false">WindowClose</animation>
+    </control>
+   </control>
+	</controls>
+</window>

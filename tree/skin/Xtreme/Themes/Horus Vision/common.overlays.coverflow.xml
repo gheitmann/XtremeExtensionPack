@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<!--  :: DUMMY / BACKGROUND ::  -->
+		<control>
+			<description>dummy (visible when music is playing)</description>
+			<type>label</type>
+			<id>3337</id>
+			<posX>3000</posX>
+			<label>#Play.Current.Album</label>
+			<visible>player.hasmedia+control.hastext(3337)</visible>
+		</control>
+		<control>
+			<description>dummy (visible when there is a next track)</description>
+			<type>label</type>
+			<id>3338</id>
+			<posX>2700</posX>
+			<label>#Play.Next.Title</label>
+			<visible>player.hasmedia+control.hastext(3338)</visible>
+		</control>
+		<control>
+			<description>Overlay bg</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1500</posX>
+			<posY>225</posY>
+			<width>402</width>
+			<height>350</height>
+			<texture>dialogprogressbg3.png</texture>
+			<visible>player.hasmedia+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<!--  :: MUSIC OVERLAY ::  -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1597</posX>
+      <posY>181</posY>
+      <width>207</width>
+      <height>181</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">CDcase1.png</texture>
+      <visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(1203)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+	  <control>
+			<description>music logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1624</posX>
+			<posY>192</posY>
+			<width>171</width>
+			<height>171</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>missing_Coverart.png</texture>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>music logo</description>
+			<type>image</type>
+			<id>723</id>
+			<posX>1624</posX>
+			<posY>192</posY>
+			<width>171</width>
+			<height>171</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>no</zoom>
+			<texture>#Play.Current.Thumb</texture>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1597</posX>
+      <posY>181</posY>
+      <width>207</width>
+      <height>181</height>
+      <texture>CDcase2.png</texture>
+      <visible>player.hasmedia+control.isvisible(3337)+!control.isvisible(1203)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+		<control>
+			<description>Selectable Button</description>
+			<type>button</type>
+			<id>1701</id>
+			<posX>1602</posX>
+			<posY>184</posY>
+			<width>207</width>
+			<height>186</height>
+			<textureFocus>thumbborder5.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>510</hyperlink>
+			<colordiffuse>f1ffffff</colordiffuse>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+   <control>
+      <description>Now Playing background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1476</posX>
+      <posY>277</posY>
+      <width>435</width>
+      <height>121</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">Music_Playing.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+    </control>
+   <control>
+      <description>music rectangle</description>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>1620</posX>
+      <posY>316</posY>
+      <width>58</width>
+      <height>21</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(1203)+player.playing+!player.forwarding+!player.rewinding+[facadeview.coverflow|facadeview.filmstrip]</visible>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>316</posY>
+      <width>58</width>
+      <height>21</height>
+      <texture>logo_pause.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(1203)+player.paused+[facadeview.coverflow|facadeview.filmstrip]</visible>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>316</posY>
+      <width>58</width>
+      <height>21</height>
+      <texture>logo_fastforward.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(1203)+player.forwarding+[facadeview.coverflow|facadeview.filmstrip]</visible>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1620</posX>
+      <posY>316</posY>
+      <width>58</width>
+      <height>21</height>
+      <texture>logo_rewind.png</texture>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <visible>control.isvisible(3337)+!control.isvisible(1203)+player.rewinding+[facadeview.coverflow|facadeview.filmstrip]</visible>
+    </control>
+		<control>
+			<description>artist info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>382</width>
+			<height>60</height>
+			<posX>1515</posX>
+			<posY>394</posY>
+			<label>#Play.Current.Artist</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font12</font>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>title info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>375</width>
+			<height>60</height>
+			<posX>1515</posX>
+			<posY>424</posY>
+			<label>#Play.Current.Title</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11tc</font>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>album info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>375</width>
+			<height>60</height>
+			<posX>1515</posX>
+			<posY>451</posY>
+			<label>#Play.Current.Album</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11</font>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>play time / duration label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>375</width>
+			<height>60</height>
+			<posX>1515</posX>
+			<posY>478</posY>
+			<label>#currentplaytime / #duration</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11</font>
+			<visible>player.hasmedia+control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>next song label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>213</width>
+			<height>60</height>
+			<posX>1515</posX>
+			<posY>505</posY>
+			<label>#(L(209)):</label>
+			<textcolor>khaki</textcolor>
+			<font>font11</font>
+			<visible>player.hasmedia+control.isvisible(3337)+control.isvisible(3338)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>next song info label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1515</posX>
+			<posY>529</posY>
+			<width>375</width>
+			<height>60</height>
+			<label>#Play.Next.Title</label>
+			<textcolor>ffFFFFFF</textcolor>
+			<font>font12</font>
+			<visible>player.hasmedia+control.isvisible(3337)+control.isvisible(3338)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<!--  :: VIDEO OVERLAY ::  -->
+    <control>
+      <description>video rectangle</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1542</posX>
+      <posY>139</posY>
+      <width>319</width>
+      <height>210</height>
+      <texture>LCD_TV3.png</texture>
+			<visible>player.hasmedia+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+      <animation effect="fade" time="500">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+		<control>
+			<description>video preview window</description>
+			<type>videowindow</type>
+			<id>99</id>
+			<posX>1548</posX>
+			<posY>144</posY>
+			<width>307</width>
+			<height>174</height>
+			<action>18</action>
+			<onleft>1701</onleft>
+			<textureFocus>thumbborder5.png</textureFocus>
+			<visible>player.hasmedia+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>Title</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>375</width>
+			<height>24</height>
+			<posX>1515</posX>
+			<posY>357</posY>
+			<label>#Play.Current.Title</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font11</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>Year</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>375</width>
+			<height>24</height>
+			<posX>1515</posX>
+			<posY>382</posY>
+			<label>#Play.Current.Year</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font10</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>Genre</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<width>375</width>
+			<height>24</height>
+			<posX>1515</posX>
+			<posY>406</posY>
+			<label>#Play.Current.Genre</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font10</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+		<control>
+			<description>play time / duration label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>292</width>
+			<height>30</height>
+			<posX>1597</posX>
+			<posY>450</posY>
+			<label>#currentplaytime / #duration</label>
+			<textcolor>FFFFFFFF</textcolor>
+			<font>font14</font>
+			<visible>player.hasmedia+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+    <control>
+      <description>play logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1522</posX>
+      <posY>435</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>play_enabled.png</texture>
+      <visible>player.hasmedia+!control.isvisible(3337)+!player.paused+!player.forwarding+!player.rewinding+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1522</posX>
+      <posY>435</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>pause_enabled.png</texture>
+      <visible>player.paused+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1522</posX>
+      <posY>435</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>fastforward_enabled.png</texture>
+      <visible>player.forwarding+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1522</posX>
+      <posY>435</posY>
+      <width>67</width>
+      <height>67</height>
+      <texture>fastrew_enabled.png</texture>
+      <visible>player.rewinding+!control.isvisible(3337)+[facadeview.coverflow|facadeview.filmstrip]</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+    </control>
+	</controls>
+</window>

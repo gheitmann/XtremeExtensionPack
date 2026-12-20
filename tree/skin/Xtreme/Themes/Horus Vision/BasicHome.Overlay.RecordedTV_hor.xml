@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<!-- OverlayLabel = "Latest added Recorded TV" -->
+  <define evaluateNow="true">#skin.onleft.recordedtv:#(iif(eq(#skin.CustomMenu.Items.Item1.XmlFile,'mytvhomeServer'),1900,iif(eq(#skin.CustomMenu.Items.Item2.XmlFile,'mytvhomeServer'),1901,iif(eq(#skin.CustomMenu.Items.Item3.XmlFile,'mytvhomeServer'),1902,iif(eq(#skin.CustomMenu.Items.Item4.XmlFile,'mytvhomeServer'),1903,iif(eq(#skin.CustomMenu.Items.Item5.XmlFile,'mytvhomeServer'),1904,iif(eq(#skin.CustomMenu.Items.Item6.XmlFile,'mytvhomeServer'),1905,iif(eq(#skin.CustomMenu.Items.Item7.XmlFile,'mytvhomeServer'),1906,iif(eq(#skin.CustomMenu.Items.Item8.XmlFile,'mytvhomeServer'),1907,iif(eq(#skin.CustomMenu.Items.Item9.XmlFile,'mytvhomeServer'),1908,iif(eq(#skin.CustomMenu.Items.Item10.XmlFile,'mytvhomeServer'),1909,1901)))))))))))</define>
+  <define evaluateNow="true">#skin.onup.recordedtv:#(iif(eq(#skin.CustomMenu.Items.Item1.XmlFile,'mytvhomeServer'),1809,iif(eq(#skin.CustomMenu.Items.Item2.XmlFile,'mytvhomeServer'),1800,iif(eq(#skin.CustomMenu.Items.Item3.XmlFile,'mytvhomeServer'),1801,iif(eq(#skin.CustomMenu.Items.Item4.XmlFile,'mytvhomeServer'),1802,iif(eq(#skin.CustomMenu.Items.Item5.XmlFile,'mytvhomeServer'),1803,iif(eq(#skin.CustomMenu.Items.Item6.XmlFile,'mytvhomeServer'),1804,iif(eq(#skin.CustomMenu.Items.Item7.XmlFile,'mytvhomeServer'),1805,iif(eq(#skin.CustomMenu.Items.Item8.XmlFile,'mytvhomeServer'),1806,iif(eq(#skin.CustomMenu.Items.Item9.XmlFile,'mytvhomeServer'),1807,iif(eq(#skin.CustomMenu.Items.Item10.XmlFile,'mytvhomeServer'),1808,1801)))))))))))</define>
+  <define evaluateNow="true">#skin.ondown.recordedtv:#(iif(eq(#skin.CustomMenu.Items.Item1.XmlFile,'mytvhomeServer'),1701,iif(eq(#skin.CustomMenu.Items.Item2.XmlFile,'mytvhomeServer'),1702,iif(eq(#skin.CustomMenu.Items.Item3.XmlFile,'mytvhomeServer'),1703,iif(eq(#skin.CustomMenu.Items.Item4.XmlFile,'mytvhomeServer'),1704,iif(eq(#skin.CustomMenu.Items.Item5.XmlFile,'mytvhomeServer'),1705,iif(eq(#skin.CustomMenu.Items.Item6.XmlFile,'mytvhomeServer'),1706,iif(eq(#skin.CustomMenu.Items.Item7.XmlFile,'mytvhomeServer'),1707,iif(eq(#skin.CustomMenu.Items.Item8.XmlFile,'mytvhomeServer'),1708,iif(eq(#skin.CustomMenu.Items.Item9.XmlFile,'mytvhomeServer'),1709,iif(eq(#skin.CustomMenu.Items.Item10.XmlFile,'mytvhomeServer'),1700,1701)))))))))))</define>
+  <controls>
+    <!--     ***********************************************************************************************************  -->
+    <!--     *************************   INFOS ON BASIC HOME (RECENTLY ADDED)   ************************  -->
+    <!--     ***********************************************************************************************************  -->
+    <!--     *******************************************************************************************************  -->
+    <!--     *************************   RECENTLY ADDED - TV RECORDINGS  ****************************  -->
+    <!--     *******************************************************************************************************  -->
+    <!--             Latest Added Recorded TV Visibility Code            -->
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item1</description>
+      <type>label</type>
+      <id>100061</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item1.Overlay,RecordedTV)+[control.isvisible(1000)|control.isvisible(10000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item2</description>
+      <type>label</type>
+      <id>100062</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item2.Overlay,RecordedTV)+[control.isvisible(1001)|control.isvisible(20000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item3</description>
+      <type>label</type>
+      <id>100063</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item3.Overlay,RecordedTV)+[control.isvisible(1002)|control.isvisible(30000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item4</description>
+      <type>label</type>
+      <id>100064</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item4.Overlay,RecordedTV)+[control.isvisible(1003)|control.isvisible(40000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item5</description>
+      <type>label</type>
+      <id>100065</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item5.Overlay,RecordedTV)+[control.isvisible(1004)|control.isvisible(50000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item6</description>
+      <type>label</type>
+      <id>100066</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item6.Overlay,RecordedTV)+[control.isvisible(1005)|control.isvisible(60000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item7</description>
+      <type>label</type>
+      <id>100067</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item7.Overlay,RecordedTV)+[control.isvisible(1006)|control.isvisible(70000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item8</description>
+      <type>label</type>
+      <id>100068</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item8.Overlay,RecordedTV)+[control.isvisible(1007)|control.isvisible(80000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item9</description>
+      <type>label</type>
+      <id>100069</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item9.Overlay,RecordedTV)+[control.isvisible(1008)|control.isvisible(90000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility on item10</description>
+      <type>label</type>
+      <id>100070</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#skin.CustomMenu.Items.Item10.Overlay,RecordedTV)+[control.isvisible(1009)|control.isvisible(100000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Recorded TV visibility</description>
+      <type>label</type>
+      <id>1000701</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(91919984)|Control.HasFocus(91919985)|Control.HasFocus(91919986)</visible>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>background for recently added files</description>
+      <type>image</type>
+      <id>98763</id>
+      <posX>270</posX>
+      <posY>155</posY>
+      <width>1380</width>
+      <height>200</height>
+      <texture>ForecastBackdrop2.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+[!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Updates label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>885</posX>
+      <posY>179</posY>
+      <width>735</width>
+      <label>4558</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+[!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)]</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>835</posX>
+      <posY>213</posY>
+      <width>785</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+[!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVRecordings updates</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>885</posX>
+      <posY>220</posY>
+      <width>735</width>
+      <label>#latestMediaHandler.tvrecordings.latest1.title - #latestMediaHandler.tvrecordings.latest1.genre  (#latestMediaHandler.tvrecordings.latest1.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVRecordings updates</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>885</posX>
+      <posY>257</posY>
+      <width>735</width>
+      <label>#latestMediaHandler.tvrecordings.latest2.title - #latestMediaHandler.tvrecordings.latest2.genre  (#latestMediaHandler.tvrecordings.latest2.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVRecordings updates</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>885</posX>
+      <posY>295</posY>
+      <width>735</width>
+      <label>#latestMediaHandler.tvrecordings.latest3.title - #latestMediaHandler.tvrecordings.latest3.genre  (#latestMediaHandler.tvrecordings.latest3.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>TVRecordings Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>315</posX>
+      <posY>187</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>#latestMediaHandler.tvrecordings.latest1.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVRecordings Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>502</posX>
+      <posY>187</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>#latestMediaHandler.tvrecordings.latest2.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVRecordings Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>690</posX>
+      <posY>187</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>#latestMediaHandler.tvrecordings.latest3.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>TVRecordings Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>315</posX>
+      <posY>187</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>Picture_cover2.png</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+string.equals(#latestMediaHandler.tvrecordings.latest1.thumb,)+[!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)]</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVRecordings Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>502</posX>
+      <posY>187</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>Picture_cover2.png</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+string.equals(#latestMediaHandler.tvrecordings.latest2.thumb,)+[!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)]</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>TVRecordings Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>690</posX>
+      <posY>187</posY>
+      <width>180</width>
+      <height>120</height>
+      <texture>Picture_cover2.png</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+string.equals(#latestMediaHandler.tvrecordings.latest3.thumb,)+[!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)|!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control>
+      <description>Recent TVRec 1 Button</description>
+      <type>button</type>
+      <id>91919984</id>
+      <posX>343</posX>
+      <posY>183</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>#skin.onup.recordedtv</onup>
+      <ondown>#skin.ondown.recordedtv</ondown>
+      <onright>91919985</onright>
+      <onleft>#skin.onleft.recordedtv</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+!string.equals(#latestMediaHandler.tvrecordings.latest1.title,)</visible>
+    </control>
+    <control>
+      <description>Recent TVRec 2 Button</description>
+      <type>button</type>
+      <id>91919985</id>
+      <posX>530</posX>
+      <posY>183</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>#skin.onup.recordedtv</onup>
+      <ondown>#skin.ondown.recordedtv</ondown>
+      <onright>91919986</onright>
+      <onleft>91919984</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+!string.equals(#latestMediaHandler.tvrecordings.latest2.title,)</visible>
+    </control>
+    <control>
+      <description>Recent TVRec 3 Button</description>
+      <type>button</type>
+      <id>91919986</id>
+      <posX>717</posX>
+      <posY>183</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>#skin.onup.recordedtv</onup>
+      <ondown>#skin.ondown.recordedtv</ondown>
+      <onright>91919984</onright>
+      <onleft>91919985</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100061)|control.isvisible(100062)|control.isvisible(100063)|control.isvisible(100064)|control.isvisible(100065)|control.isvisible(100066)|control.isvisible(100067)|control.isvisible(100068)|control.isvisible(100069)|control.isvisible(100070)|control.isvisible(1000701)]+!player.hasmedia+!string.equals(#latestMediaHandler.tvrecordings.latest3.title,)</visible>
+    </control>
+
+  </controls>
+</window>

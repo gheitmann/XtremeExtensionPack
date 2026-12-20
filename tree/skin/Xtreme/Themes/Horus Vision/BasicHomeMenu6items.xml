@@ -1,0 +1,3604 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <define evaluateNow="true">#skin.onup.item1:#(iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item1.Overlay,'LatestVideosFilmstrip'),919198710,7777))))))))))</define>
+  <define evaluateNow="true">#skin.onup.item2:#(iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item2.Overlay,'LatestVideosFilmstrip'),919198710,7777))))))))))</define>
+  <define evaluateNow="true">#skin.onup.item3:#(iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item3.Overlay,'LatestVideosFilmstrip'),919198710,7777))))))))))</define>
+  <define evaluateNow="true">#skin.onup.item4:#(iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item4.Overlay,'LatestVideosFilmstrip'),919198710,7777))))))))))</define>
+  <define evaluateNow="true">#skin.onup.item5:#(iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item5.Overlay,'LatestVideosFilmstrip'),919198710,7777))))))))))</define>
+  <define evaluateNow="true">#skin.onup.item6:#(iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMusic'),91919997,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestVideos'),91915991,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestSeries'),91919994,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMovingPictures'),91919991,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMyFilms'),91919988,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'RecordedTV'),91919984,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestMovingPicturesFilmstrip'),919199910,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestSeriesFilmstrip'),919199940,iif(eq(#skin.CustomMenu.Items.Item6.Overlay,'LatestVideosFilmstrip'),919198710,7777))))))))))</define>
+	<controls>
+    <!--             Dummy Controls for Latest Added Focus Visibility            -->
+    <!--             ITEM 1            -->
+    <control>
+      <description>dummy for Latest added Music focus on item1</description>
+      <type>label</type>
+      <id>110101</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestMusic)+[Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos focus on item1</description>
+      <type>label</type>
+      <id>110102</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestVideos)+[Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures focus on item1</description>
+      <type>label</type>
+      <id>110103</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestMovingPictures)+[Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MyFilms focus on item1</description>
+      <type>label</type>
+      <id>110104</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestMyFilms)+[Control.HasFocus(91919988)|Control.HasFocus(91919989)|Control.HasFocus(91919990)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries focus on item1</description>
+      <type>label</type>
+      <id>110105</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestSeries)+[Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Recorded TV focus on item1</description>
+      <type>label</type>
+      <id>110106</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,RecordedTV)+[Control.HasFocus(91919984)|Control.HasFocus(91919985)|Control.HasFocus(91919986)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures Filmstrip focus on item1</description>
+      <type>label</type>
+      <id>110107</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestMovingPicturesFilmstrip)+Control.HasFocus(919199910)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries Filmstrip focus on item1</description>
+      <type>label</type>
+      <id>110108</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestSeriesFilmstrip)+Control.HasFocus(919199940)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos Filmstrip focus on item1</description>
+      <type>label</type>
+      <id>110109</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestVideosFilmstrip)+Control.HasFocus(919198710)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added focus on item1</description>
+      <type>label</type>
+      <id>110100</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>control.isvisible(110101)|control.isvisible(110102)|control.isvisible(110103)|control.isvisible(110104)|control.isvisible(110105)|control.isvisible(110106)|control.isvisible(110107)|control.isvisible(110108)|control.isvisible(110109)</visible>
+    </control>
+    <!--             ITEM 2            -->
+    <control>
+      <description>dummy for Latest added Music focus on item2</description>
+      <type>label</type>
+      <id>110201</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestMusic)+[Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos focus on item2</description>
+      <type>label</type>
+      <id>110202</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestVideos)+[Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures focus on item2</description>
+      <type>label</type>
+      <id>110203</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestMovingPictures)+[Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MyFilms focus on item2</description>
+      <type>label</type>
+      <id>110204</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestMyFilms)+[Control.HasFocus(91919988)|Control.HasFocus(91919989)|Control.HasFocus(91919990)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries focus on item2</description>
+      <type>label</type>
+      <id>110205</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestSeries)+[Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Recorded TV focus on item2</description>
+      <type>label</type>
+      <id>110206</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,RecordedTV)+[Control.HasFocus(91919984)|Control.HasFocus(91919985)|Control.HasFocus(91919986)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures Filmstrip focus on item2</description>
+      <type>label</type>
+      <id>110207</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestMovingPicturesFilmstrip)+Control.HasFocus(919199910)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries Filmstrip focus on item2</description>
+      <type>label</type>
+      <id>110208</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestSeriesFilmstrip)+Control.HasFocus(919199940)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos Filmstrip focus on item2</description>
+      <type>label</type>
+      <id>110209</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestVideosFilmstrip)+Control.HasFocus(919198710)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added focus on item2</description>
+      <type>label</type>
+      <id>110200</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>control.isvisible(110201)|control.isvisible(110202)|control.isvisible(110203)|control.isvisible(110204)|control.isvisible(110205)|control.isvisible(110206)|control.isvisible(110207)|control.isvisible(110208)|control.isvisible(110209)</visible>
+    </control>
+    <!--             ITEM 3            -->
+    <control>
+      <description>dummy for Latest added Music focus on item3</description>
+      <type>label</type>
+      <id>110301</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestMusic)+[Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos focus on item3</description>
+      <type>label</type>
+      <id>110302</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestVideos)+[Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures focus on item3</description>
+      <type>label</type>
+      <id>110303</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestMovingPictures)+[Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MyFilms focus on item3</description>
+      <type>label</type>
+      <id>110304</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestMyFilms)+[Control.HasFocus(91919988)|Control.HasFocus(91919989)|Control.HasFocus(91919990)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries focus on item3</description>
+      <type>label</type>
+      <id>110305</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestSeries)+[Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Recorded TV focus on item3</description>
+      <type>label</type>
+      <id>110306</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,RecordedTV)+[Control.HasFocus(91919984)|Control.HasFocus(91919985)|Control.HasFocus(91919986)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures Filmstrip focus on item3</description>
+      <type>label</type>
+      <id>110307</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestMovingPicturesFilmstrip)+Control.HasFocus(919199910)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries Filmstrip focus on item3</description>
+      <type>label</type>
+      <id>110308</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestSeriesFilmstrip)+Control.HasFocus(919199940)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos Filmstrip focus on item3</description>
+      <type>label</type>
+      <id>110309</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestVideosFilmstrip)+Control.HasFocus(919198710)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added focus on item3</description>
+      <type>label</type>
+      <id>110300</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>control.isvisible(110301)|control.isvisible(110302)|control.isvisible(110303)|control.isvisible(110304)|control.isvisible(110305)|control.isvisible(110306)|control.isvisible(110307)|control.isvisible(110308)|control.isvisible(110309)</visible>
+    </control>
+    <!--             ITEM 4            -->
+    <control>
+      <description>dummy for Latest added Music focus on item4</description>
+      <type>label</type>
+      <id>110401</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestMusic)+[Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos focus on item4</description>
+      <type>label</type>
+      <id>110402</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestVideos)+[Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures focus on item4</description>
+      <type>label</type>
+      <id>110403</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestMovingPictures)+[Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MyFilms focus on item4</description>
+      <type>label</type>
+      <id>110404</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestMyFilms)+[Control.HasFocus(91919988)|Control.HasFocus(91919989)|Control.HasFocus(91919990)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries focus on item4</description>
+      <type>label</type>
+      <id>110405</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestSeries)+[Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Recorded TV focus on item4</description>
+      <type>label</type>
+      <id>110406</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,RecordedTV)+[Control.HasFocus(91919984)|Control.HasFocus(91919985)|Control.HasFocus(91919986)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures Filmstrip focus on item4</description>
+      <type>label</type>
+      <id>110407</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestMovingPicturesFilmstrip)+Control.HasFocus(919199910)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries Filmstrip focus on item4</description>
+      <type>label</type>
+      <id>110408</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestSeriesFilmstrip)+Control.HasFocus(919199940)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos Filmstrip focus on item4</description>
+      <type>label</type>
+      <id>110409</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestVideosFilmstrip)+Control.HasFocus(919198710)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added focus on item4</description>
+      <type>label</type>
+      <id>110400</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>control.isvisible(110401)|control.isvisible(110402)|control.isvisible(110403)|control.isvisible(110404)|control.isvisible(110405)|control.isvisible(110406)|control.isvisible(110407)|control.isvisible(110408)|control.isvisible(110409)</visible>
+    </control>
+    <!--             ITEM 5            -->
+    <control>
+      <description>dummy for Latest added Music focus on item5</description>
+      <type>label</type>
+      <id>110501</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestMusic)+[Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos focus on item5</description>
+      <type>label</type>
+      <id>110502</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestVideos)+[Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures focus on item5</description>
+      <type>label</type>
+      <id>110503</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestMovingPictures)+[Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MyFilms focus on item5</description>
+      <type>label</type>
+      <id>110504</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestMyFilms)+[Control.HasFocus(91919988)|Control.HasFocus(91919989)|Control.HasFocus(91919990)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries focus on item5</description>
+      <type>label</type>
+      <id>110505</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestSeries)+[Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Recorded TV focus on item5</description>
+      <type>label</type>
+      <id>110506</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,RecordedTV)+[Control.HasFocus(91919984)|Control.HasFocus(91919985)|Control.HasFocus(91919986)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures Filmstrip focus on item5</description>
+      <type>label</type>
+      <id>110507</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestMovingPicturesFilmstrip)+Control.HasFocus(919199910)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries Filmstrip focus on item5</description>
+      <type>label</type>
+      <id>110508</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestSeriesFilmstrip)+Control.HasFocus(919199940)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos Filmstrip focus on item5</description>
+      <type>label</type>
+      <id>110509</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestVideosFilmstrip)+Control.HasFocus(919198710)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added focus on item5</description>
+      <type>label</type>
+      <id>110500</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>control.isvisible(110501)|control.isvisible(110502)|control.isvisible(110503)|control.isvisible(110504)|control.isvisible(110505)|control.isvisible(110506)|control.isvisible(110507)|control.isvisible(110508)|control.isvisible(110509)</visible>
+    </control>
+    <!--             ITEM 6            -->
+    <control>
+      <description>dummy for Latest added Music focus on item6</description>
+      <type>label</type>
+      <id>110601</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestMusic)+[Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos focus on item6</description>
+      <type>label</type>
+      <id>110602</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestVideos)+[Control.HasFocus(91915991)|Control.HasFocus(91915992)|Control.HasFocus(91915993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures focus on item6</description>
+      <type>label</type>
+      <id>110603</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestMovingPictures)+[Control.HasFocus(91919991)|Control.HasFocus(91919992)|Control.HasFocus(91919993)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MyFilms focus on item6</description>
+      <type>label</type>
+      <id>110604</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestMyFilms)+[Control.HasFocus(91919988)|Control.HasFocus(91919989)|Control.HasFocus(91919990)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries focus on item6</description>
+      <type>label</type>
+      <id>110605</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestSeries)+[Control.HasFocus(91919994)|Control.HasFocus(91919995)|Control.HasFocus(91919996)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Recorded TV focus on item6</description>
+      <type>label</type>
+      <id>110606</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,RecordedTV)+[Control.HasFocus(91919984)|Control.HasFocus(91919985)|Control.HasFocus(91919986)]</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added MovingPictures Filmstrip focus on item6</description>
+      <type>label</type>
+      <id>110607</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestMovingPicturesFilmstrip)+Control.HasFocus(919199910)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added TVSeries Filmstrip focus on item6</description>
+      <type>label</type>
+      <id>110608</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestSeriesFilmstrip)+Control.HasFocus(919199940)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added Videos Filmstrip focus on item6</description>
+      <type>label</type>
+      <id>110609</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestVideosFilmstrip)+Control.HasFocus(919198710)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest added focus on item6</description>
+      <type>label</type>
+      <id>110600</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>control.isvisible(110601)|control.isvisible(110602)|control.isvisible(110603)|control.isvisible(110604)|control.isvisible(110605)|control.isvisible(110606)|control.isvisible(110607)|control.isvisible(110608)|control.isvisible(110609)</visible>
+    </control>
+    <!--             End Dummy Controls for Latest Added Focus Visibility            -->
+
+    <control>
+      <description>Dummy label indicating item1 visibility when submen open</description>
+      <id>1000</id>
+      <type>label</type>
+      <posX>150</posX>
+      <posY>-150</posY>
+      <width>750</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(1700)|Control.HasFocus(1800)|Control.HasFocus(1900)|control.isvisible(1100)</visible>
+    </control>
+    <control>
+      <description>item1 0</description>
+      <type>button</type>
+      <id>1700</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item1.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1805</onleft>
+      <onright>1701</onright>
+      <onup>#skin.onup.item1</onup>
+      <ondown>10001</ondown>
+      <visible>control.isvisible(1700)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1900))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 1</description>
+      <type>button</type>
+      <id>1800</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item1.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1805</onleft>
+      <onright>1701</onright>
+      <onup>#skin.onup.item1</onup>
+      <ondown>10001</ondown>
+      <visible>control.isvisible(1800)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1900))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 2</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 3</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 4</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 5</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 6</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 6</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 6</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="381,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 7</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="283,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 8</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 9</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="slide" end="-332,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 10</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 11</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 12</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 13</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 13</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 13</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 14</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 15</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>Dummy label indicating item2 visibility when submen open</description>
+      <id>1001</id>
+      <type>label</type>
+      <posX>150</posX>
+      <posY>-150</posY>
+      <width>750</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(1701)|Control.HasFocus(1801)|Control.HasFocus(1901)|control.isvisible(1101)</visible>
+    </control>
+    <control>
+      <description>item2 0</description>
+      <type>button</type>
+      <id>1701</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item2.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1800</onleft>
+      <onright>1702</onright>
+      <onup>#skin.onup.item2</onup>
+      <ondown>20001</ondown>
+      <visible>control.isvisible(1701)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1901))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 1</description>
+      <type>button</type>
+      <id>1801</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item2.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1800</onleft>
+      <onright>1702</onright>
+      <onup>#skin.onup.item2</onup>
+      <ondown>20001</ondown>
+      <visible>control.isvisible(1801)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1901))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 2</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 3</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 4</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 5</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 6</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 6</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 6</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="381,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 7</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="283,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 8</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 9</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="slide" end="-332,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 10</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 11</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 12</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 13</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 13</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 13</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 14</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 15</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>Dummy label indicating item3 visibility when submen open</description>
+      <id>1002</id>
+      <type>label</type>
+      <posX>150</posX>
+      <posY>-150</posY>
+      <width>750</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(1702)|Control.HasFocus(1802)|Control.HasFocus(1902)|control.isvisible(1102)</visible>
+    </control>
+    <control>
+      <description>item3 0</description>
+      <type>button</type>
+      <id>1702</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item3.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1801</onleft>
+      <onright>1703</onright>
+      <onup>#skin.onup.item3</onup>
+      <ondown>30001</ondown>
+      <visible>control.isvisible(1702)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1902))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 1</description>
+      <type>button</type>
+      <id>1802</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item3.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1801</onleft>
+      <onright>1703</onright>
+      <onup>#skin.onup.item3</onup>
+      <ondown>30001</ondown>
+      <visible>control.isvisible(1802)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1902))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 2</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 3</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 4</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 5</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 6</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 6</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 6</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.3" reversible="false">visible</animation>
+      <animation effect="slide" start="381,0" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 7</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="283,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 8</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 9</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="slide" end="-332,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 10</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 11</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 12</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 13</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 13</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 13</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 14</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 15</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>Dummy label indicating item4 visibility when submen open</description>
+      <id>1003</id>
+      <type>label</type>
+      <posX>150</posX>
+      <posY>-150</posY>
+      <width>750</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(1703)|Control.HasFocus(1803)|Control.HasFocus(1903)|control.isvisible(1103)</visible>
+    </control>
+    <control>
+      <description>item4 0</description>
+      <type>button</type>
+      <id>1703</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item4.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1802</onleft>
+      <onright>1704</onright>
+      <onup>#skin.onup.item4</onup>
+      <ondown>40001</ondown>
+      <visible>control.isvisible(1703)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1903))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 1</description>
+      <type>button</type>
+      <id>1803</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item4.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1802</onleft>
+      <onright>1704</onright>
+      <onup>#skin.onup.item4</onup>
+      <ondown>40001</ondown>
+      <visible>control.isvisible(1803)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1903))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 2</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 3</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 4</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 5</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 6</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 6</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 6</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="381,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 7</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="283,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 8</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 9</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="slide" end="-332,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 10</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 11</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="331,0" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 12</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 13</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 13</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#labelFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 13</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 14</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 15</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>Dummy label indicating item5 visibility when submen open</description>
+      <id>1004</id>
+      <type>label</type>
+      <posX>150</posX>
+      <posY>-150</posY>
+      <width>750</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(1704)|Control.HasFocus(1804)|Control.HasFocus(1904)|control.isvisible(1104)</visible>
+    </control>
+    <control>
+      <description>item5 0</description>
+      <type>button</type>
+      <id>1704</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item5.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1803</onleft>
+      <onright>1705</onright>
+      <onup>#skin.onup.item5</onup>
+      <ondown>50001</ondown>
+      <visible>control.isvisible(1704)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1904))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 1</description>
+      <type>button</type>
+      <id>1804</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item5.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1803</onleft>
+      <onright>1705</onright>
+      <onup>#skin.onup.item5</onup>
+      <ondown>50001</ondown>
+      <visible>control.isvisible(1804)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1904))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 2</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 3</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 4</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 5</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 6</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 6</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 6</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="381,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 7</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="283,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 8</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 9</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="slide" end="-332,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 10</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 11</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="slide" end="331,0" time="1">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 12</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 13</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 13</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 13</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 14</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 15</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>Dummy label indicating item6 visibility when submen open</description>
+      <id>1005</id>
+      <type>label</type>
+      <posX>150</posX>
+      <posY>-150</posY>
+      <width>750</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(1705)|Control.HasFocus(1805)|Control.HasFocus(1905)|control.isvisible(1105)</visible>
+    </control>
+    <control>
+      <description>item6 0</description>
+      <type>button</type>
+      <id>1705</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item6.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1804</onleft>
+      <onright>1700</onright>
+      <onup>#skin.onup.item6</onup>
+      <ondown>60001</ondown>
+      <visible>control.isvisible(1705)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1905))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 1</description>
+      <type>button</type>
+      <id>1805</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <width>480</width>
+      <height>108</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item6.HyperlinkParameter</hyperlinkParameter>
+      <hover>-</hover>
+      <onleft>1804</onleft>
+      <onright>1700</onright>
+      <onup>#skin.onup.item6</onup>
+      <ondown>60001</ondown>
+      <visible>control.isvisible(1805)</visible>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1905))</onfocus>
+      <animation effect="slide" end="0,450" time="250" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 2</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 3</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 4</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1703)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 5</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1704)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 6</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 6</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 6</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1705)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="381,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 7</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1700)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="283,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 8</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1701)</visible>
+      <animation effect="slide" start="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 9</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1702)</visible>
+      <animation effect="slide" end="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 10</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1802)</visible>
+      <animation effect="slide" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 11</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1803)</visible>
+      <animation effect="slide" start="0,0" end="331,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 12</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1804)</visible>
+      <animation effect="zoom" start="150,150" end="100,100" time="300" acceleration="-0.2" reversible="false">Visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 13</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 13</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 13</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1805)</visible>
+      <animation effect="zoom" start="67,67" end="100,100" time="300" acceleration="-0.2" reversible="false">visible</animation>
+      <animation effect="slide" start="-284,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 14</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1800)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 15</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1801)</visible>
+      <animation effect="slide" start="-332,0" time="300" acceleration="-0.3" reversible="false">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <!--            Crowding Fix                   -->
+    <control>
+      <description>home item1</description>
+      <type>button</type>
+      <id>1900</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>-</label>
+      <width>1920</width>
+      <height>1125</height>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item1.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item1.HyperlinkParameter</hyperlinkParameter>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hover>-</hover>
+      <onleft>1805</onleft>
+      <onright>1701</onright>
+      <onup>#skin.onup.item1</onup>
+      <ondown>10001</ondown>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1900))</onfocus>
+      <animation effect="slide" start="0,-150" time=" 250" acceleration=" -0.4" reversible="false">Visible</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <align>center</align>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="-332,0" end="0,0" time="4" acceleration="-0.0" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <!-- needed to display item at negative offset -->
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 Label</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item1 Label</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item1.Caption</label>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item1</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1900)|control.isvisible(10000)|control.isvisible(110100)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>button</type>
+      <id>1901</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>-</label>
+      <width>480</width>
+      <height>108</height>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item2.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item2.HyperlinkParameter</hyperlinkParameter>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hover>-</hover>
+      <onleft>1800</onleft>
+      <onright>1702</onright>
+      <onup>#skin.onup.item2</onup>
+      <ondown>20001</ondown>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1901))</onfocus>
+      <animation effect="slide" start="0,-150" time=" 250" acceleration=" -0.4" reversible="false">Visible</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <align>center</align>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="-332,0" end="0,0" time="4" acceleration="-0.0" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <!-- needed to display item at negative offset -->
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item1</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 Label</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item2 Label</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item2.Caption</label>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1901)|control.isvisible(20000)|control.isvisible(110200)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>button</type>
+      <id>1902</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>-</label>
+      <width>480</width>
+      <height>108</height>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item3.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item3.HyperlinkParameter</hyperlinkParameter>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hover>-</hover>
+      <onleft>1801</onleft>
+      <onright>1703</onright>
+      <onup>#skin.onup.item3</onup>
+      <ondown>30001</ondown>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1902))</onfocus>
+      <animation effect="slide" start="0,-150" time=" 250" acceleration=" -0.4" reversible="false">Visible</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <align>center</align>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="-332,0" end="0,0" time="4" acceleration="-0.0" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <!-- needed to display item at negative offset -->
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item1</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 Label</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item3 Label</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item3.Caption</label>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1902)|control.isvisible(30000)|control.isvisible(110300)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>button</type>
+      <id>1903</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>-</label>
+      <width>480</width>
+      <height>108</height>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item4.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item4.HyperlinkParameter</hyperlinkParameter>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hover>-</hover>
+      <onleft>1802</onleft>
+      <onright>1704</onright>
+      <onup>#skin.onup.item4</onup>
+      <ondown>40001</ondown>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1903))</onfocus>
+      <animation effect="slide" start="0,-150" time=" 250" acceleration=" -0.4" reversible="false">Visible</animation>
+    </control>
+    <control>
+      <description>home item1</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <align>center</align>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="-332,0" end="0,0" time="4" acceleration="-0.0" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <!-- needed to display item at negative offset -->
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 Label</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item4 Label</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item4.Caption</label>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item1</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1903)|control.isvisible(40000)|control.isvisible(110400)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>button</type>
+      <id>1904</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>-</label>
+      <width>480</width>
+      <height>108</height>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item5.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item5.HyperlinkParameter</hyperlinkParameter>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hover>-</hover>
+      <onleft>1803</onleft>
+      <onright>1705</onright>
+      <onup>#skin.onup.item5</onup>
+      <ondown>50001</ondown>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1904))</onfocus>
+      <animation effect="slide" start="0,-150" time=" 250" acceleration=" -0.4" reversible="false">Visible</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <align>center</align>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="-332,0" end="0,0" time="4" acceleration="-0.0" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <!-- needed to display item at negative offset -->
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 Label</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item5 Label</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item5.Caption</label>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item1</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1904)|control.isvisible(50000)|control.isvisible(110500)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>button</type>
+      <id>1905</id>
+      <posX>0</posX>
+      <posY>-45</posY>
+      <label>-</label>
+      <width>480</width>
+      <height>108</height>
+      <hyperlink>#(cint(#skin.CustomMenu.Items.Item6.Hyperlink))</hyperlink>
+      <hyperlinkParameter>#skin.CustomMenu.Items.Item6.HyperlinkParameter</hyperlinkParameter>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <hover>-</hover>
+      <onleft>1804</onleft>
+      <onright>1700</onright>
+      <onup>#skin.onup.item6</onup>
+      <ondown>60001</ondown>
+      <onfocus>#(skin.setstring('#skin.currentbutton',1905))</onfocus>
+      <animation effect="slide" start="0,-150" time=" 250" acceleration=" -0.4" reversible="false">Visible</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>image</type>
+      <posX>-132</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <align>center</align>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="-332,0" end="0,0" time="4" acceleration="-0.0" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <!-- needed to display item at negative offset -->
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item4</description>
+      <type>image</type>
+      <posX>199</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item4.Icon</texture>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item5</description>
+      <type>image</type>
+      <posX>531</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item5.Icon</texture>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 Label</description>
+      <type>label</type>
+      <posX>961</posX>
+      <posY>862</posY>
+      <height>108</height>
+      <textcolor>FF1d1f1b</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>item6 Label</description>
+      <type>label</type>
+      <posX>960</posX>
+      <posY>861</posY>
+      <height>108</height>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>#selectedFont</font>
+      <align>center</align>
+      <label>#skin.CustomMenu.Items.Item6.Caption</label>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="300">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item6</description>
+      <type>image</type>
+      <posX>814</posX>
+      <posY>597</posY>
+      <width>288</width>
+      <height>288</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item6.Icon</texture>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item1</description>
+      <type>image</type>
+      <posX>1195</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item1.Icon</texture>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item2</description>
+      <type>image</type>
+      <posX>1527</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item2.Icon</texture>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <control>
+      <description>home item3</description>
+      <type>image</type>
+      <posX>1858</posX>
+      <posY>720</posY>
+      <width>192</width>
+      <height>192</height>
+      <align>center</align>
+      <texture>#skin.CustomMenu.Items.Item3.Icon</texture>
+      <visible>Control.HasFocus(1905)|control.isvisible(60000)|control.isvisible(110600)</visible>
+      <animation effect="fade" delay="300" time="0">Visible</animation>
+      <animation effect="slide" start="0,600" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="0,600" time="400" delay="200" acceleration="-0.1" reversible="false">windowclose</animation>
+    </control>
+    <!--             Lateral Blade Submenu Code            -->
+    <control>
+      <description>Level 1 - Lateral blade control item</description>
+      <type>label</type>
+      <id>4242</id>
+      <label>
+      </label>
+      <!-- Set 'visible' to YES if you wanna have home labels displayed when lateral blade is active  -->
+      <!-- Set 'visible' to FALSE if you don't wanna have inactive home labels displayed when lateral blade is active  -->
+      <visible>yes</visible>
+    </control>
+
+    <control>
+      <description>dummy for Weather location label visibility on item1</description>
+      <type>label</type>
+      <id>120001</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>[string.equals(#skin.CustomMenu.Items.Item1.XmlFile,WorldWeather)|string.equals(#skin.CustomMenu.Items.Item1.XmlFile,WorldWeatherLite)]+[Control.isvisible(1000)|Control.isvisible(10000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather location label visibility on item2</description>
+      <type>label</type>
+      <id>120002</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>[string.equals(#skin.CustomMenu.Items.Item2.XmlFile,WorldWeather)|string.equals(#skin.CustomMenu.Items.Item1.XmlFile,WorldWeatherLite)]+[Control.isvisible(1001)|Control.isvisible(20000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather location label visibility on item3</description>
+      <type>label</type>
+      <id>120003</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>[string.equals(#skin.CustomMenu.Items.Item3.XmlFile,WorldWeather)|string.equals(#skin.CustomMenu.Items.Item1.XmlFile,WorldWeatherLite)]+[Control.isvisible(1002)|Control.isvisible(30000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather location label visibility on item4</description>
+      <type>label</type>
+      <id>120004</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>[string.equals(#skin.CustomMenu.Items.Item4.XmlFile,WorldWeather)|string.equals(#skin.CustomMenu.Items.Item1.XmlFile,WorldWeatherLite)]+[Control.isvisible(1003)|Control.isvisible(40000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather location label visibility on item5</description>
+      <type>label</type>
+      <id>120005</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>[string.equals(#skin.CustomMenu.Items.Item5.XmlFile,WorldWeather)|string.equals(#skin.CustomMenu.Items.Item1.XmlFile,WorldWeatherLite)]+[Control.isvisible(1004)|Control.isvisible(50000)]</visible>
+    </control>
+    <control>
+      <description>dummy for Weather location label visibility on item6</description>
+      <type>label</type>
+      <id>120006</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>[string.equals(#skin.CustomMenu.Items.Item6.XmlFile,WorldWeather)|string.equals(#skin.CustomMenu.Items.Item1.XmlFile,WorldWeatherLite)]+[Control.isvisible(1005)|Control.isvisible(60000)]</visible>
+    </control>
+    <control>
+      <description>Weather Location Label</description>
+      <type>label</type>
+      <posX>630</posX>
+      <posY>554</posY>
+      <width>678</width>
+      <height>93</height>
+      <label>#WorldWeather.Location</label>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>center</align>
+      <animation effect="fade" delay="350" time="250">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(110000)+[control.isvisible(120001)|control.isvisible(120002)|control.isvisible(120003)|control.isvisible(120004)|control.isvisible(120005)|control.isvisible(120006)]</visible>
+    </control>
+    <control>
+      <description>Weather Location Label</description>
+      <type>label</type>
+      <posX>278</posX>
+      <posY>574</posY>
+      <width>1365</width>
+      <height>93</height>
+      <label>#WorldWeather.Location</label>
+      <textcolor>#menuitemFocus</textcolor>
+      <font>font11tc</font>
+      <textcolor>ff1F1F1F</textcolor>
+      <align>center</align>
+      <animation effect="fade" delay="350" time="250">Visible</animation>
+      <animation effect="fade" start="0" end="100" delay="100" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" delay="100" time="400" reversible="false">WindowClose</animation>
+      <visible>[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+control.isvisible(210000)+[control.isvisible(120001)|control.isvisible(120002)|control.isvisible(120003)|control.isvisible(120004)|control.isvisible(120005)|control.isvisible(120006)]</visible>
+    </control>
+	</controls>
+</window>

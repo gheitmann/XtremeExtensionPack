@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<!-- OverlayLabel = "Latest added Music Albums" -->
+  <controls>
+    <!--     ***********************************************************************************************************  -->
+    <!--     *************************   INFOS ON BASIC HOME (RECENTLY ADDED)   ************************  -->
+    <!--     ***********************************************************************************************************  -->
+    <!--     ****************************************************************************************  -->
+    <!--     *************************   RECENTLY ADDED - MUSIC   *************************  -->
+    <!--     ****************************************************************************************  -->
+    <!--             Latest Added Music Visibility Code            -->
+    <control>
+      <description>dummy for Latest Added Music visibility on item1</description>
+      <type>label</type>
+      <id>100001</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item1.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1000)|control.isvisible(10000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item2</description>
+      <type>label</type>
+      <id>100002</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item2.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1001)|control.isvisible(20000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item3</description>
+      <type>label</type>
+      <id>100003</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item3.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1002)|control.isvisible(30000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item4</description>
+      <type>label</type>
+      <id>100004</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item4.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1003)|control.isvisible(40000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item5</description>
+      <type>label</type>
+      <id>100005</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item5.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1004)|control.isvisible(50000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item6</description>
+      <type>label</type>
+      <id>100006</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item6.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1005)|control.isvisible(60000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item7</description>
+      <type>label</type>
+      <id>100007</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item7.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1006)|control.isvisible(70000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item8</description>
+      <type>label</type>
+      <id>100008</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item8.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1007)|control.isvisible(80000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item9</description>
+      <type>label</type>
+      <id>100009</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item9.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1008)|control.isvisible(90000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music visibility on item10</description>
+      <type>label</type>
+      <id>100010</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>string.equals(#skin.CustomMenu.Items.Item10.Overlay,LatestMusic)+string.equals(#latestMediaHandler.music.latest.enabled,true)+[control.isvisible(1009)|control.isvisible(100000)]+!control.isvisible(77777)</visible>
+    </control>
+    <control>
+      <description>dummy for Latest Added Music buttons focus</description>
+      <type>label</type>
+      <id>1000101</id>
+      <posX>100</posX>
+      <posY>-150</posY>
+      <width>10</width>
+      <height>0</height>
+      <label>-</label>
+      <visible>Control.HasFocus(91919997)|Control.HasFocus(91919998)|Control.HasFocus(91919999)</visible>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>background for recently added files</description>
+      <type>image</type>
+      <id>98762</id>
+      <posX>1410</posX>
+      <posY>185</posY>
+      <width>510</width>
+      <height>493</height>
+      <texture>dialogprogressbg3.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+[!string.equals(#latestMediaHandler.music.latest1.album,)|!string.equals(#latestMediaHandler.music.latest2.album,)|!string.equals(#latestMediaHandler.music.latest3.album,)]</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Updates label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1410</posX>
+      <posY>217</posY>
+      <width>510</width>
+      <label>4558</label>
+      <align>center</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+[!string.equals(#latestMediaHandler.music.latest1.artist,)|!string.equals(#latestMediaHandler.music.latest2.artist,)|!string.equals(#latestMediaHandler.music.latest3.artist,)]</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1432</posX>
+      <posY>235</posY>
+      <width>450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+[!string.equals(#latestMediaHandler.music.latest1.album,)|!string.equals(#latestMediaHandler.music.latest2.album,)|!string.equals(#latestMediaHandler.music.latest3.album,)]</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1432</posX>
+      <posY>395</posY>
+      <width>450</width>
+      <height>4</height>
+      <texture>seperator.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+[!string.equals(#latestMediaHandler.music.latest1.album,)|!string.equals(#latestMediaHandler.music.latest2.album,)|!string.equals(#latestMediaHandler.music.latest3.album,)]</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Music updates 1</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>400</posY>
+      <width>435</width>
+      <label>#latestMediaHandler.music.latest1.artist</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+!string.equals(#latestMediaHandler.music.latest1.artist,)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Music updates 1</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>422</posY>
+      <width>435</width>
+      <height>127</height>
+      <label>#latestMediaHandler.music.latest1.album - (#latestMediaHandler.music.latest1.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <lineSpacing>0.55</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+!string.equals(#latestMediaHandler.music.latest1.artist,)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Music updates 2</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>487</posY>
+      <width>435</width>
+      <label>#latestMediaHandler.music.latest2.artist</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+!string.equals(#latestMediaHandler.music.latest2.artist,)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Music updates 2</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>510</posY>
+      <width>435</width>
+      <height>107</height>
+      <label>#latestMediaHandler.music.latest2.album - (#latestMediaHandler.music.latest2.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <lineSpacing>0.55</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+!string.equals(#latestMediaHandler.music.latest2.artist,)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Music updates 3</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>572</posY>
+      <width>435</width>
+      <label>#latestMediaHandler.music.latest3.artist</label>
+      <align>left</align>
+      <font>font11tc</font>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+!string.equals(#latestMediaHandler.music.latest3.artist,)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Music updates 3</description>
+      <type>textbox</type>
+      <id>0</id>
+      <posX>1447</posX>
+      <posY>594</posY>
+      <width>435</width>
+      <height>105</height>
+      <label>#latestMediaHandler.music.latest3.album - (#latestMediaHandler.music.latest3.dateAdded)</label>
+      <align>left</align>
+      <font>font12</font>
+      <lineSpacing>0.55</lineSpacing>
+      <spinPosX>4626</spinPosX>
+      <spinPosY>5493</spinPosY>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)+!string.equals(#latestMediaHandler.music.latest3.artist,)</visible>
+      <textcolor>khaki</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control Style="BasicHomeFade">
+      <description>Music Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1444</posX>
+      <posY>247</posY>
+      <width>142</width>
+      <height>142</height>
+      <texture>#latestMediaHandler.music.latest1.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Music Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1594</posX>
+      <posY>247</posY>
+      <width>142</width>
+      <height>142</height>
+      <texture>#latestMediaHandler.music.latest2.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)</visible>
+      <textcolor>gainsboro</textcolor>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control Style="BasicHomeFade">
+      <description>Music Updates</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1744</posX>
+      <posY>247</posY>
+      <width>142</width>
+      <height>142</height>
+      <texture>#latestMediaHandler.music.latest3.thumb</texture>
+      <shouldCache>true</shouldCache>
+      <align>left</align>
+      <font>font10</font>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+string.equals(#latestMediaHandler.music.latest.enabled,true)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+
+    <control>
+      <description>Recent Albums 1 Button</description>
+      <type>button</type>
+      <id>91919997</id>
+      <posX>1450</posX>
+      <posY>253</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919998</onright>
+      <onleft>91919999</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+!string.equals(#latestMediaHandler.music.latest1.artist,)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Recent Albums 2 Button</description>
+      <type>button</type>
+      <id>91919998</id>
+      <posX>1600</posX>
+      <posY>253</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919999</onright>
+      <onleft>91919997</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+!string.equals(#latestMediaHandler.music.latest2.artist,)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+    <control>
+      <description>Recent Albums 3 Button</description>
+      <type>button</type>
+      <id>91919999</id>
+      <posX>1750</posX>
+      <posY>253</posY>
+      <width>127</width>
+      <height>127</height>
+      <textureFocus>recently_added_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onup>7777</onup>
+      <ondown>#skin.currentbutton</ondown>
+      <onright>91919997</onright>
+      <onleft>91919998</onleft>
+      <label>-</label>
+      <visible>[control.isvisible(100001)|control.isvisible(100002)|control.isvisible(100003)|control.isvisible(100004)|control.isvisible(100005)|control.isvisible(100006)|control.isvisible(100007)|control.isvisible(100008)|control.isvisible(100009)|control.isvisible(100010)|control.isvisible(1000101)]+!string.equals(#latestMediaHandler.music.latest3.artist,)</visible>
+      <animation effect="slide" start="600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="600">WindowOpen</animation>
+      <animation effect="slide" end="600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+      <animation effect="fade" time="250">visible</animation>
+      <animation effect="fade" time="250">hidden</animation>
+    </control>
+  </controls>
+</window>
